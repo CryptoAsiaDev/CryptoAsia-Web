@@ -1,6 +1,8 @@
 {
-  "updated": "2026-11-28T04:28:15.940Z",
+  "updated": "2026-11-28T18:46:28.992Z",
   "skipped": [
+    "ef1cb3f847f39da4",
+    "8c617ee63814f8c3",
     "e5085a87b429c89f",
     "cecb6bf917300215",
     "37c5422d3b90b07c",
@@ -298,11 +300,57 @@
     "1406f5c70f6458db",
     "e35d997654073e5b",
     "01765e01090b8e3c",
-    "14cdf5b43829db24",
-    "d8cf8eb11972f711",
-    "2d8db9690ad4f40f"
+    "14cdf5b43829db24"
   ],
   "items": [
+    {
+      "id": "2131d4eae239416d",
+      "headline": "Bank of Japan Studies Linking Stablecoins to Traditional Banking",
+      "summary": "Japan's central bank is examining how blockchain-based money could work alongside conventional payment systems. Officials are weighing stablecoin risks against possible faster settlement between banks.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "published": "2026-11-28T17:01:02.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg",
+      "sourceTitle": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
+    },
+    {
+      "id": "5ffd8be852e090a8",
+      "headline": "Large Share of Bitcoin Supply Now Trades Below Cost Basis",
+      "summary": "Reports say about 11.1 million BTC are trading below their cost basis, a level described as historic for losses on the network. The figures come from a Kriptofoni report.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Google News: NFT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93RHhXdUhXUVItemE3NlpYQ3lXbHd6MWRGeEZHV0lnbThUajg4RDhWanVCQ3VUOTVTcEhXV2duWWN2NFUwT3Zoc3kyM1dJcUsxQWgtd3h2WUZBYjJ6T2RTWXpOWFZEMXJEaXRraEJfR2dLcGhhUzdj?oc=5",
+      "published": "2026-11-28T15:22:00.000Z",
+      "image": "https://www.kriptofoni.com/crop/16x9/uploads/2026/11/bitcoin-hits-historic-loss-levels-as-11-1-million-btc-trade-below-their-cost-bas.webp",
+      "sourceTitle": "Bitcoin Hits Historic Loss Levels as 11.1 Million BTC Trade Below Their Cost Basis - Kriptofoni"
+    },
+    {
+      "id": "49ca6834659f3ce5",
+      "headline": "World Liberty Blames Binance for WLFI Futures Trader Losses",
+      "summary": "World Liberty says Binance is responsible for losses traders suffered on WLFI futures. Justin Sun has called on exchanges to delist WLFI and USD1.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/world-liberty-blames-binance-wlfi-delist/",
+      "published": "2026-11-28T15:10:53.000Z",
+      "image": "https://assets.beincrypto.com/img/XDRknxUggeSrbZuKvqNR2RUXqHc=/smart/16930e75f64345eab274f7a0d31db292",
+      "sourceTitle": "World Liberty Financial Blames Binance for Its 50% Crash Overnight"
+    },
+    {
+      "id": "e4d94c07fed09481",
+      "headline": "Low-cost Bitcoin ETF put option seen as crash protection",
+      "summary": "A March put option on the iShares Bitcoin ETF (IBIT) was priced at about 12 cents and offers a hedge against severe downside in the fund. The excerpt also raises an unclear question about AI-driven risks to Bitcoin's signature.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/",
+      "published": "2026-11-28T14:40:50.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-options-risk-gauge.webp",
+      "sourceTitle": "What a 12-cent Bitcoin ETF option reveals about crash protection"
+    },
     {
       "id": "4a4d55a3d4c2a6cd",
       "headline": "Binance resumes withdrawals after October suspension; some users may still be blocked",
@@ -1215,54 +1263,6 @@
       "published": "2026-11-19T18:09:32.000Z",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XP9EEWDQ84ZSGS1X5SFP19/hi-sbuidl-blackrocks-tokenized-treasury-fund.jpg",
       "sourceTitle": "Why higher rates could slow Bitcoin buying at treasury firms"
-    },
-    {
-      "id": "24f0ef4d3ad1b51d",
-      "headline": "Kraken parent Payward agrees to buy Tribe Capital",
-      "summary": "Payward, the parent company of Kraken, is acquiring Tribe Capital to broaden its private-market offerings. The move adds private-market sourcing, underwriting and fund management capabilities to Payward's platform.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-11-18-kraken-parent-payward-tribe-capital-443522",
-      "published": "2026-11-19T03:18:53.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/kraken-unsplash-crop.jpg",
-      "sourceTitle": "Kraken parent Payward to acquire Tribe Capital to expand private-market offerings"
-    },
-    {
-      "id": "6599f16d4a11fa36",
-      "headline": "Bitcoin Testnet5 launches so miners can trial four proposed fixes",
-      "summary": "A new Bitcoin test network lets mining pools check the blocks their software builds while Bitcoin Core and Sparrow Wallet prepare support.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-launches-testnet5-and-gives-miners-a-real-trial-of-four-proposed-fixes/",
-      "published": "2026-11-19T02:30:49.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-mining-proving-ground.webp",
-      "sourceTitle": "Bitcoin launches Testnet5 and gives miners a real trial of four proposed fixes"
-    },
-    {
-      "id": "99564e662c0dae33",
-      "headline": "Three firms finish trial of tokenized deposit interoperability",
-      "summary": "Standard Chartered, StraitsX and OCBC have completed a trial focused on interoperability for tokenized deposits. The companies argue that cross-platform compatibility is needed for such deposits to reach their full potential.",
-      "category": "Asia",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/web3/2026-11-18-standard-chartered-straitsx-ocbc-tokenized-deposit-poc-442964",
-      "published": "2026-11-19T02:30:00.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/standard-chartered.png",
-      "sourceTitle": "Standard Chartered, StraitsX, OCBC complete trial of tokenized deposit interoperability"
-    },
-    {
-      "id": "0009673c913337ea",
-      "headline": "Ondo Finance Joins MAS Project Guardian on Asset Tokenisation",
-      "summary": "Ondo Finance has joined Singapore's Monetary Authority of Singapore initiative Project Guardian, which focuses on developing tokenised assets in financial markets. The firm will contribute its experience bringing tokenised assets to investors.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Fintech News Singapore",
-      "url": "https://fintechnews.sg/141505/digitalassets/ondo-finance-mas-guardian-tokenisation/",
-      "published": "2026-11-18T03:44:00.000Z",
-      "image": "https://fintechnewssg-22e90.kxcdn.com/wp-content/uploads/2026/11/Allison-Parent-150x150.jpg",
-      "sourceTitle": "Ondo Finance Joins MAS’ Project Guardian to Support Asset Tokenisation"
     }
   ]
 }
