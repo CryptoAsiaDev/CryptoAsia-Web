@@ -1,6 +1,8 @@
 {
-  "updated": "2026-11-29T03:26:36.011Z",
+  "updated": "2026-11-29T19:06:01.419Z",
   "skipped": [
+    "32811a98f813bc80",
+    "fc9fe829ca485193",
     "0bf677df8b7f40d9",
     "2288ede8641e219a",
     "a13e203d94353f5e",
@@ -298,11 +300,21 @@
     "a9e813f80b178392",
     "a3f6765a4f228ba3",
     "6d576f661b906531",
-    "9dbb8f89ef729a82",
-    "ac9e55ea5fddfe82",
-    "20ed9aa240c3ddd2"
+    "9dbb8f89ef729a82"
   ],
   "items": [
+    {
+      "id": "55759c869e099db6",
+      "headline": "Bitcoin ETFs Post Record Monthly Outflows in November",
+      "summary": "U.S. spot Bitcoin ETFs have lost roughly $5.5 billion in November, passing June's previous record. The outflows extended to an eighth consecutive day on Friday.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "published": "2026-11-29T17:01:02.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
+      "sourceTitle": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
+    },
     {
       "id": "3002bef5e7a4620e",
       "headline": "Binance Swaps 7,500 BTC From Emergency Fund for $500M USDC",
@@ -1251,18 +1263,6 @@
       "published": "2026-11-20T02:23:20.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/9fc00354bdaad8ad42f22dfbd56c8ff600737b8d-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Bitcoin Sets New Selloff Low of $61,220 on Coinbase"
-    },
-    {
-      "id": "25fc1f78b8bbadfa",
-      "headline": "Coinbase reportedly plans its own US prediction markets",
-      "summary": "Bloomberg reports that Coinbase is planning in-house prediction market contracts in the US, which currently rely on Kalshi. The offering would target retail and institutional customers, with a launch aimed at the first half of 2027.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/cefi/coinbase-plans-in-house-us-prediction-markets-bloomberg",
-      "published": "2026-11-20T02:15:05.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/df8a468bc2e7dd0f43a204f69ba8af534caecc31-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Coinbase Plans In-House US Prediction Markets: Bloomberg"
     }
   ]
 }
