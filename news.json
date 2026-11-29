@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T18:46:28.992Z",
+  "updated": "2026-11-29T03:26:36.011Z",
   "skipped": [
+    "0bf677df8b7f40d9",
+    "2288ede8641e219a",
+    "a13e203d94353f5e",
+    "4e2458290cf6a272",
+    "24576602b75d054c",
+    "24a98b66399f62ed",
+    "624da5512ee54877",
     "ef1cb3f847f39da4",
     "8c617ee63814f8c3",
     "e5085a87b429c89f",
@@ -293,16 +300,45 @@
     "6d576f661b906531",
     "9dbb8f89ef729a82",
     "ac9e55ea5fddfe82",
-    "20ed9aa240c3ddd2",
-    "1d86220321ffc825",
-    "f6b5d603baeb28bb",
-    "aa731226c3b8e867",
-    "1406f5c70f6458db",
-    "e35d997654073e5b",
-    "01765e01090b8e3c",
-    "14cdf5b43829db24"
+    "20ed9aa240c3ddd2"
   ],
   "items": [
+    {
+      "id": "3002bef5e7a4620e",
+      "headline": "Binance Swaps 7,500 BTC From Emergency Fund for $500M USDC",
+      "summary": "Binance is moving 7,500 bitcoin from its emergency fund to its corporate treasury, replacing it with 500 million USDC. The excerpt was cut off before the exchange's stated reason.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/exchanges/binance-moves-7500-bitcoin-out-of-emergency-fund-in-500m-usdc-swap/",
+      "published": "2026-11-29T01:30:50.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-suspending-crypto-services-in-eu-markets-mica.jpg",
+      "sourceTitle": "Binance Moves 7,500 Bitcoin Out of Emergency Fund in $500M USDC Swap"
+    },
+    {
+      "id": "deb443f8b7967552",
+      "headline": "SKY token gives up three-hour rally on Coinbase and Gate",
+      "summary": "Sky's governance token dropped about 11% over 24 hours on Coinbase, falling further than Ethena's token and bitcoin. Its lending app still showed no cash available for direct withdrawals.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
+      "published": "2026-11-29T01:14:44.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0c6d08275ac42a3c6d8ee18023c419b257a5ac15-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "SKY Erases Its Three-Hour Rally on Coinbase and Gate"
+    },
+    {
+      "id": "d37ced7fa5a71e8c",
+      "headline": "Ukraine passes crypto tax bill, stablecoin recipient rules unclear",
+      "summary": "Ukraine has passed a bill that would tax annual crypto gains and place providers under oversight. How the rules apply to stablecoin recipients remains unclear.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/",
+      "published": "2026-11-28T23:30:29.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil.webp",
+      "sourceTitle": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients"
+    },
     {
       "id": "2131d4eae239416d",
       "headline": "Bank of Japan Studies Linking Stablecoins to Traditional Banking",
@@ -1227,42 +1263,6 @@
       "published": "2026-11-20T02:15:05.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/df8a468bc2e7dd0f43a204f69ba8af534caecc31-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Coinbase Plans In-House US Prediction Markets: Bloomberg"
-    },
-    {
-      "id": "79d85497c831fbbb",
-      "headline": "Bitcoin forms death cross as Anthropic IPO fails to lift stocks",
-      "summary": "Bitcoin slipped after Anthropic's shares jumped on their Nasdaq debut while broader stocks fell. Bitcoin's daily chart shows deeply oversold momentum and a strong downtrend.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383655/bitcoin-enters-death-cross-anthropic-ipo",
-      "published": "2026-11-19T19:08:24.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
-      "sourceTitle": "Bitcoin Enters Death Cross as Anthropic IPO Fails to Lift Wall Street"
-    },
-    {
-      "id": "16afea967046de4b",
-      "headline": "Sky lifts stUSDS yield; app shows zero withdrawal liquidity",
-      "summary": "Sky raised the stUSDS yield to 24.74%, and a later app snapshot showed no withdrawal liquidity. A borrower's repayment and a bot's redemption came just before the rate change.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/sky-raises-stusds-yield-to-24-74-app-shows-0-liquidity",
-      "published": "2026-11-19T18:10:29.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e8a706db63c0b289e141ecda097edd78c590e793-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Sky Raises stUSDS Yield to 24.74%; App Shows $0 Liquidity"
-    },
-    {
-      "id": "ce1d147e5b6f5af2",
-      "headline": "Higher rates may curb Bitcoin buying by treasury firms",
-      "summary": "Treasury companies holding Bitcoin could find it harder to issue new shares on terms that justify further purchases, even when dividends are well covered. The excerpt suggests rising interest rates as the pressure point.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/why-higher-rates-could-slow-bitcoin-buying-at-treasury-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-19T18:09:32.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XP9EEWDQ84ZSGS1X5SFP19/hi-sbuidl-blackrocks-tokenized-treasury-fund.jpg",
-      "sourceTitle": "Why higher rates could slow Bitcoin buying at treasury firms"
     }
   ]
 }
