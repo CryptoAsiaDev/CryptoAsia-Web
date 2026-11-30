@@ -1,6 +1,10 @@
 {
-  "updated": "2026-11-30T03:53:39.599Z",
+  "updated": "2026-11-30T23:59:09.857Z",
   "skipped": [
+    "5287a72a4b8fd173",
+    "c49adc8bd8693a12",
+    "6e97e0dd071d8e7a",
+    "445917e40bc1c924",
     "ca225256851b777a",
     "cd6b60bf11c69931",
     "7a5d8f80aebfd59a",
@@ -296,13 +300,81 @@
     "52ba2992147681d7",
     "b421cb0894aee24d",
     "a893b3e73a3c0faf",
-    "6f9bb62e3bfc0cb0",
-    "f0023788e745307b",
-    "fb5c8b5839950d0b",
-    "48145066042f4170",
-    "56bfcf546e00dd47"
+    "6f9bb62e3bfc0cb0"
   ],
   "items": [
+    {
+      "id": "aefb73e44570dac1",
+      "headline": "Researchers propose post-quantum method for Bitcoin wallet and privacy protection",
+      "summary": "Localhost has put forward a post-quantum signature scheme intended to keep Bitcoin's watch-only wallets and stealth addresses working. The proposal targets protection against future quantum computing threats.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/bitcoins-quantum-future-researchers-propose-way-protect-wallets-privacy/",
+      "published": "2026-11-30T23:40:20.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoins-quantum-future-researchers-propose-new-way-to-protect-wallets-and-privacy.png",
+      "sourceTitle": "Bitcoin’s Quantum Future: Researchers Propose New Way to Protect Wallets and Privacy"
+    },
+    {
+      "id": "496ebc6a49dc2117",
+      "headline": "Trump Media Uses Bitcoin-Backed Borrowing to Repay 2028 Notes",
+      "summary": "Truth Social operator Trump Media says it used cash on hand and about $450 million in new financing to retire $883.5 million of notes. It plans to sell unpledged bitcoin to help fund its planned combination with TAE Technologies.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-borrows-against-bitcoin-to-retire-2028-notes",
+      "published": "2026-11-30T23:36:39.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/a72a988fe0204760e58d2b6baa8e79bc80926722-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes"
+    },
+    {
+      "id": "2c1e0d72d1905a74",
+      "headline": "Researchers Propose Quantum-Resistant Bitcoin Signatures Keeping Wallet Features",
+      "summary": "A new signature scheme could let Bitcoin users monitor funds without exposing spending keys and receive payments more privately. The trade-off is significantly larger transactions on the blockchain.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "published": "2026-11-30T23:26:02.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png",
+      "sourceTitle": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features"
+    },
+    {
+      "id": "4f8eabd04c2e228d",
+      "headline": "Senate panel moves CFTC nominees toward a full floor vote",
+      "summary": "A U.S. Senate committee has advanced two nominees to the Commodity Futures Trading Commission, which currently operates with a single member. The nominees still need a final confirmation vote.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "published": "2026-11-30T23:14:31.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "U.S. Senate committee advances CFTC nominees to final vote"
+    },
+    {
+      "id": "6c080e3f05cab17c",
+      "headline": "Gate customers face delayed USD1 withdrawals as lending pool runs low",
+      "summary": "Gate had said users could withdraw USD1 a day after requesting it, but the lending pool behind its yield product now has very few tokens left to pay out.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-11-30T22:42:35.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
+      "sourceTitle": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?"
+    },
+    {
+      "id": "c7bf96dcba2226e8",
+      "headline": "XRP Ledger lending upgrade backed by validators, launch possible December 11",
+      "summary": "Validators have supported an XRP Ledger upgrade that would bring fixed-term loans without collateral to the network. The feature could go live as early as December 11.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/xrp-ledger-lending-vote-holds-steady-could-launch-11-days/",
+      "published": "2026-11-30T22:25:58.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/xrp-5.jpg",
+      "sourceTitle": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days"
+    },
     {
       "id": "ea393ee17459b3f7",
       "headline": "Hoskinson warns crypto could face 2027 probes over Trump ties",
@@ -1191,78 +1263,6 @@
       "published": "2026-11-20T18:54:17.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/73e52890db59a1341da97905da3484ef76af1323-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "BENQI Plans New Queue to Shorten sAVAX Unstaking Waits"
-    },
-    {
-      "id": "04b987ace09ab679",
-      "headline": "Sky disputes illicit fund claims amid $2B stablecoin outflows",
-      "summary": "Sky says its USDS stablecoin kept its $1 peg despite over $2 billion in withdrawals. The protocol is also contesting a report that links it to illicit activity.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/sky-protocol-sees-2b-in-stablecoin-withdrawals-disputes-illicit-fund-claims?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-20T18:37:10.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7X2CXDXB4B5SGSAMFZAXXE0/hi-kraken-ipo-1.png",
-      "sourceTitle": "Sky Protocol sees $2 billion in stablecoin withdrawals, disputes illicit fund claims"
-    },
-    {
-      "id": "badbd3469a1100bd",
-      "headline": "JPMorgan says bitcoin's drop widens gap to production cost",
-      "summary": "JPMorgan estimates bitcoin's production cost at $86,000, and a recent price decline has increased the distance between that figure and the market price. The excerpt gives no further detail.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-11-20-jpmorgan-bitcoin-price-correction-gap-86000-production-cost-444763",
-      "published": "2026-11-20T18:17:39.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-880121294.jpg",
-      "sourceTitle": "JPMorgan says bitcoin price correction widens gap to estimated $86,000 production cost"
-    },
-    {
-      "id": "ff849ab3bc43e519",
-      "headline": "Bitcoin falls under $59,000 as crypto liquidations exceed $1.5 billion",
-      "summary": "Bitcoin dropped below $59,000 on Friday, touching a multi-month low of $58,701. The decline extends a sharp November sell-off and leaves the asset down more than 30% for the year so far.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-crashes-below-59k-crypto-liquidations-top-1-5b/",
-      "published": "2026-11-20T17:21:01.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-price-nov20-2026-768x432.png",
-      "sourceTitle": "Bitcoin Price Crashes Below $59K as Crypto Liquidations Top $1.5B"
-    },
-    {
-      "id": "995467f4d076f38f",
-      "headline": "Bitcoin dips under $60,000 in live market update",
-      "summary": "Bitcoin's price has fallen below $60,000, according to a live market report. The excerpt provides no further details on the cause or scope of the decline.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Google News: Ordinals",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XQUU5ZVBYUHRfalJxSUFUTzEzeE0xalF1OWo5R3otY0NZTWN5NndRNmIyX1FDN1ZOMVdELXFuUjNjZnJTLWlBVkNDM242bFFnTnozWDZPSkRiZXJaNFJndTlFekM?oc=5",
-      "published": "2026-11-20T17:15:51.000Z",
-      "image": "https://d2jq4jjbn1fq59.cloudfront.net/bitcoin_crash_live_updates_1_495464045f.webp",
-      "sourceTitle": "Bitcoin crash live: price below $60,000 - CryptoTicker.io"
-    },
-    {
-      "id": "d856328f01cb0f09",
-      "headline": "Bitcoin falls to four-month low as tech stocks weaken",
-      "summary": "Bitcoin remains under pressure following Anthropic's IPO, while Nasdaq futures have slipped below their 200-day average.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/20/bitcoin-hits-four-month-low-after-anthropic-s-ipo-as-tech-stocks-wilt",
-      "published": "2026-11-20T03:32:30.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/fb21374687550e965340d083e61b5214aabddd3c-2182x1213.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Bitcoin hits four-month low after Anthropic's IPO as tech stocks wilt"
-    },
-    {
-      "id": "2be273a9b30596e3",
-      "headline": "Bitcoin Drops to Mining Cost as Hashrate Nears Peak",
-      "summary": "Bitcoin has reached roughly $62,000, a level tied to mining costs, while network hashrate approaches a record. On-chain data is cited as still pointing to further downside.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-mining-cost-hashrate-bearish/",
-      "published": "2026-11-20T02:39:51.000Z",
-      "image": "https://assets.beincrypto.com/img/ZiyWw1xyTem2NE_biZhxedEOn1A=/smart/1aea29b12a69423a81ade56413ad7897",
-      "sourceTitle": "Bitcoin Falls to Mining Cost Level as Hashrate Nears Record and Indicators Flip Bearish"
     }
   ]
 }
