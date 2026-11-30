@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-29T19:06:01.419Z",
+  "updated": "2026-11-30T03:53:39.599Z",
   "skipped": [
+    "ca225256851b777a",
+    "cd6b60bf11c69931",
+    "7a5d8f80aebfd59a",
+    "e1e15eaf1b542bcc",
+    "bf1449e86bf03c12",
+    "915fca6aaf24f780",
     "32811a98f813bc80",
     "fc9fe829ca485193",
     "0bf677df8b7f40d9",
@@ -294,15 +300,33 @@
     "f0023788e745307b",
     "fb5c8b5839950d0b",
     "48145066042f4170",
-    "56bfcf546e00dd47",
-    "e8744639a7b2d98a",
-    "7803b92e5112aec7",
-    "a9e813f80b178392",
-    "a3f6765a4f228ba3",
-    "6d576f661b906531",
-    "9dbb8f89ef729a82"
+    "56bfcf546e00dd47"
   ],
   "items": [
+    {
+      "id": "ea393ee17459b3f7",
+      "headline": "Hoskinson warns crypto could face 2027 probes over Trump ties",
+      "summary": "Cardano founder Charles Hoskinson says the crypto sector may come under investigation in 2027 because of its links to Trump, should Democrats gain control of Congress. The excerpt is brief and gives few further details.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/hoskinson-warns-crypto-2027-probes-trump/",
+      "published": "2026-11-30T02:29:00.000Z",
+      "image": "https://assets.beincrypto.com/img/dbBxAoaEfIr2BWxBu7I6yLajGlM=/smart/f73a0801eda24b70bbf0e372dd64a686",
+      "sourceTitle": "Hoskinson Warns Crypto of 2027 Probes Over Trump's ‘Unending Graft and Corruption'"
+    },
+    {
+      "id": "f6f9d10a8a667bad",
+      "headline": "Franklin Templeton to add HYPE token to crypto index ETF",
+      "summary": "Franklin Templeton plans to include Hyperliquid (HYPE) in its crypto index ETF on Dec. 1, bringing the fund to eight digital assets.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/finance/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf/",
+      "published": "2026-11-30T01:40:27.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf.png",
+      "sourceTitle": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF"
+    },
     {
       "id": "55759c869e099db6",
       "headline": "Bitcoin ETFs Post Record Monthly Outflows in November",
@@ -1239,30 +1263,6 @@
       "published": "2026-11-20T02:39:51.000Z",
       "image": "https://assets.beincrypto.com/img/ZiyWw1xyTem2NE_biZhxedEOn1A=/smart/1aea29b12a69423a81ade56413ad7897",
       "sourceTitle": "Bitcoin Falls to Mining Cost Level as Hashrate Nears Record and Indicators Flip Bearish"
-    },
-    {
-      "id": "8f2a8979a3537c84",
-      "headline": "Optimism's OP token falls 25% weekly, lagging Bitcoin",
-      "summary": "The Optimism governance token has dropped about 39% over 28 days, erasing its October gains. Ether declined less steeply across both time windows.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/optimism-s-op-drops-25-in-a-week-trailing-bitcoin",
-      "published": "2026-11-20T02:28:51.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/df6c12d30dd9fbba57b562c8ba041dc7cfe66bd8-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Optimism’s OP Drops 25% in a Week, Trailing Bitcoin"
-    },
-    {
-      "id": "a65c77c43564e985",
-      "headline": "Bitcoin hits new selloff low at $61,220 on Coinbase",
-      "summary": "Bitcoin fell to a fresh low of $61,220 on Coinbase, with its losses over roughly four weeks reaching 24.6% according to CoinGecko. Most tokens on a watchlist also declined over the past day.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/bitcoin-sets-new-selloff-low-of-61-220-on-coinbase",
-      "published": "2026-11-20T02:23:20.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9fc00354bdaad8ad42f22dfbd56c8ff600737b8d-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Bitcoin Sets New Selloff Low of $61,220 on Coinbase"
     }
   ]
 }
