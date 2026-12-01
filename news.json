@@ -1,6 +1,9 @@
 {
-  "updated": "2026-11-30T23:59:09.857Z",
+  "updated": "2026-12-01T11:26:20.533Z",
   "skipped": [
+    "b8cd91cf29ebca2d",
+    "7a93b3b2278a69f5",
+    "61187ed520af8ad9",
     "5287a72a4b8fd173",
     "c49adc8bd8693a12",
     "6e97e0dd071d8e7a",
@@ -297,12 +300,33 @@
     "6adc7071f1d0f452",
     "9a00076a65db0c2a",
     "5745dbfd3302765f",
-    "52ba2992147681d7",
-    "b421cb0894aee24d",
-    "a893b3e73a3c0faf",
-    "6f9bb62e3bfc0cb0"
+    "52ba2992147681d7"
   ],
   "items": [
+    {
+      "id": "08a384c8dc41ab18",
+      "headline": "Russia restricts crypto buys by investors from unfriendly nations",
+      "summary": "Russia will block crypto purchases by investors from so-called unfriendly countries for six months, starting December 1. The move comes as Moscow permits regulated crypto trading, with exceptions for foreigners working in Russia.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+      "published": "2026-12-01T10:46:47.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months"
+    },
+    {
+      "id": "de98eff17c9479a2",
+      "headline": "Solana's Agave 4.5 Marks Six Account-Scan Calls as Deprecated",
+      "summary": "Six account-scan calls remain functional in Agave 4.5 but are now deprecated. Anza is advising RPC operators to shift clients to indexers ahead of their planned removal in Agave 5.0.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/infrastructure/solana-s-agave-4-5-deprecates-six-account-scan-calls",
+      "published": "2026-12-01T10:03:18.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/99c7f2feef5d13b1cb05d5f164f8f0337d3eb7c6-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Solana’s Agave 4.5 Deprecates Six Account-Scan Calls"
+    },
     {
       "id": "aefb73e44570dac1",
       "headline": "Researchers propose post-quantum method for Bitcoin wallet and privacy protection",
@@ -1239,30 +1263,6 @@
       "published": "2026-11-21T02:47:09.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/71fdf9126a5dd6a7a5b27992f5439cfe0ef2e3f2-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Bitquery Traces at Least $1.58 Million in Fluidkey Hack"
-    },
-    {
-      "id": "72d60e25e9dae677",
-      "headline": "Aave V4 proposal would route idle USDC into Circle Gateway",
-      "summary": "A proposed Aave V4 plan would let idle USDC be swept into Circle Gateway, with exposure capped at 10 million USDC and 25% of supply. Cash would still be kept available for withdrawals and loans.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/aave-v4-plan-would-put-idle-usdc-into-circle-gateway",
-      "published": "2026-11-20T22:54:45.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0429332c24542d97c068c86dac1ddc5e9312a03a-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Aave V4 Plan Would Put Idle USDC Into Circle Gateway"
-    },
-    {
-      "id": "39c3162163e92213",
-      "headline": "BENQI Proposes Queue to Cut sAVAX Unstaking Delays",
-      "summary": "BENQI plans a new queue system to shorten waits for sAVAX unstaking. Pending requests will carry over with their elapsed time preserved, and existing holders won't need to move or swap tokens.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/benqi-plans-new-queue-to-shorten-savax-unstaking-waits",
-      "published": "2026-11-20T18:54:17.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/73e52890db59a1341da97905da3484ef76af1323-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "BENQI Plans New Queue to Shorten sAVAX Unstaking Waits"
     }
   ]
 }
