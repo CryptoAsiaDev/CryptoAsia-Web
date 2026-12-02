@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-01T11:26:20.533Z",
+  "updated": "2026-12-02T08:41:59.019Z",
   "skipped": [
+    "1347d54bbc8e2515",
+    "10bf2d30b0a97485",
     "b8cd91cf29ebca2d",
     "7a93b3b2278a69f5",
     "61187ed520af8ad9",
@@ -298,11 +300,57 @@
     "14b68aeaf346fd73",
     "0558c7de93186fa2",
     "6adc7071f1d0f452",
-    "9a00076a65db0c2a",
-    "5745dbfd3302765f",
-    "52ba2992147681d7"
+    "9a00076a65db0c2a"
   ],
   "items": [
+    {
+      "id": "9be2c23f7d5c150e",
+      "headline": "Bitcoin ETF outflows approach record streak amid losses",
+      "summary": "US spot Bitcoin ETFs have recorded $4.18 billion in outflows over 10 trading days. Glassnode suggests hedge funds may be exiting positions.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T08:32:09.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg",
+      "sourceTitle": "Bitcoin ETF outflow streak nears record as holders face 25% losses"
+    },
+    {
+      "id": "1e5b381108294245",
+      "headline": "Strategy Shares Rise 7% After MSCI Exit; Saylor Cites Buying",
+      "summary": "Strategy's stock climbed 7.3% following its exit from the MSCI index. Michael Saylor said the firm acquired 180,000 BTC this year, while miners produced roughly 150,000.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/mstr-jumps-7-outside-msci-saylor-strategy-180000-btc-miners/",
+      "published": "2026-12-02T08:30:55.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/mstr-price.png",
+      "sourceTitle": "MSTR Jumps 7% Outside MSCI as Saylor Claims Strategy Outbought Miners"
+    },
+    {
+      "id": "602fd88e124e1ca3",
+      "headline": "Perpetuals exchange opens sign-ups for VAR token distribution",
+      "summary": "Variational has opened registration for its upcoming VAR token airdrop. The move comes as interest in decentralized exchanges grows.",
+      "category": "Airdrops",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "published": "2026-12-02T08:14:35.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop"
+    },
+    {
+      "id": "d7a4529f9cfdbe66",
+      "headline": "Binance to list Monad after token hits record low",
+      "summary": "Monad (MON) fell to its lowest price on record on Dec. 2, and Binance announced a listing about four hours later. The token rose 16% briefly before giving back nearly half of that gain.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/binance-lists-an-altcoin-at-all-time-low/",
+      "published": "2026-12-02T07:52:46.000Z",
+      "image": "https://assets.beincrypto.com/img/Tm6LhtWpKlFRXqMJqpoWRnMmLXM=/smart/3568877402ab4edba535ff72a6e0aac8",
+      "sourceTitle": "Binance Listed an Altcoin Hours After It Hit Its Lowest Price Ever"
+    },
     {
       "id": "08a384c8dc41ab18",
       "headline": "Russia restricts crypto buys by investors from unfriendly nations",
@@ -1214,55 +1262,6 @@
       "published": "2026-11-21T17:01:02.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
       "sourceTitle": "Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges"
-    },
-    {
-      "id": "b01de8e999b959a0",
-      "headline": "Bitwise CIO Says Washington Politics Are Hurting Crypto Growth",
-      "summary": "Bitwise CIO Matt Hougan argues that regulatory constraints are preventing crypto from delivering on its promise to upgrade the financial system. He says current rules block changes needed for innovation.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/washington-politics-are-crushing-crypto-industry-ambitions-warns-bitwise-cio/",
-      "published": "2026-11-21T16:55:27.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/bitwise-cio-says-bitcoin-can-win-whether-ai-booms-or-crashes-768x432.png",
-      "sourceTitle": "Washington Politics Are Crushing Crypto Industry Ambitions, Warns Bitwise CIO"
-    },
-    {
-      "id": "5046d0209d4049e8",
-      "headline": "Coins.ph restricts transfers to self-custody wallets",
-      "summary": "The Philippine exchange now allows external crypto transfers only to regulated exchanges and requires counterparty details for every amount. The change limits withdrawals to self-custody wallets.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/coins-ph-halts-transfers-with-self-custody-wallets",
-      "published": "2026-11-21T15:20:19.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7b56849ce55deb14f3a8cbcf119e57e4f986c1fc-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Coins.ph Halts Transfers With Self-Custody Wallets"
-    },
-    {
-      "id": "b1d92e36843180cd",
-      "headline": "Bitcoin dips under $60,000 as crypto liquidations hit $1.57B",
-      "summary": "Bitcoin fell below $60,000, and crypto liquidations totaled $1.57 billion over 24 hours. The excerpt offers no further detail on the cause.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Google News: airdrops",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wc3JXWm1yeW5rNFhONGRSRTNwaFhVcjY5T0R1aktDSVM4TER5NDhUQ3VEX0k1ODc2bjdVZjJsY2lUS3JxSnl0SDJRZ0hlc0g1UkktQmo4ZzdJc2dyUkJsZDdjaGlFRms3YW5PQy03ZXdqVHB3MzB6SGMyeTVrQQ?oc=5",
-      "published": "2026-11-21T14:46:00.000Z",
-      "image": "",
-      "sourceTitle": "Bitcoin Falls Below $60,000 as Crypto Liquidations Reach $1.57 Billion in 24 Hours - Hokanews",
-      "imgRetry": 1
-    },
-    {
-      "id": "d1e203cec4021969",
-      "headline": "Bitquery Tracks Over $1.58M Stolen in Fluidkey Exploit",
-      "summary": "Fluidkey says a flaw in a logging tool let an attacker trigger transfers when users opened the app. Private keys remained on users' devices.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/hacks/bitquery-traces-at-least-1-58-million-in-fluidkey-hack",
-      "published": "2026-11-21T02:47:09.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/71fdf9126a5dd6a7a5b27992f5439cfe0ef2e3f2-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Bitquery Traces at Least $1.58 Million in Fluidkey Hack"
     }
   ]
 }
