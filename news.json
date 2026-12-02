@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-02T08:41:59.019Z",
+  "updated": "2026-12-02T17:58:07.574Z",
   "skipped": [
+    "8044e54923362119",
+    "66fa1095df1d84a7",
+    "d9e2d9865a2bd3cf",
+    "2dad8e6291b72eac",
+    "5f5e3e76ec2a7bf0",
     "1347d54bbc8e2515",
     "10bf2d30b0a97485",
     "b8cd91cf29ebca2d",
@@ -295,14 +300,45 @@
     "315bb5e8ce92e179",
     "5aace7b18720344c",
     "2859fa7a125de6e0",
-    "1c02e5f03a336cda",
-    "893cde68fa6060a4",
-    "14b68aeaf346fd73",
-    "0558c7de93186fa2",
-    "6adc7071f1d0f452",
-    "9a00076a65db0c2a"
+    "1c02e5f03a336cda"
   ],
   "items": [
+    {
+      "id": "74518ea01dc189c6",
+      "headline": "Bitcoin slides under $60,000 as tech stocks open lower",
+      "summary": "Bitcoin dropped to an intraday low of $59,165 as technology shares opened weaker, with traders responding to developments at Nvidia. Price moves were tied to broader equity weakness.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-02T17:10:07.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp",
+      "sourceTitle": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks"
+    },
+    {
+      "id": "f82c94ac88a7ccc8",
+      "headline": "GoMining acquires its first fully owned US bitcoin mine in Texas",
+      "summary": "GoMining has paid $7 million for a 17 MW bitcoin mining site in Reeves County, Texas. The facility is the company's first wholly owned mine in the United States.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+      "published": "2026-12-02T17:10:01.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image.jpeg",
+      "sourceTitle": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million"
+    },
+    {
+      "id": "457d4eebbaf2c14f",
+      "headline": "US regulator to examine USD1 depeg amid congressional scrutiny",
+      "summary": "The Office of the Comptroller of the Currency plans to look into a depeg of World Liberty Financial's USD1 stablecoin. Congress is also questioning the firm's Dolomite loans and foreign ownership.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/occ-probe-usd1-depeg-congress-scrutinizes-world-liberty-charter/",
+      "published": "2026-12-02T16:37:34.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/occ-to-probe-usd1-depeg-as-congress-scrutinizes-world-liberty-charter.png",
+      "sourceTitle": "OCC to Probe USD1 Depeg as Congress Scrutinizes World Liberty Charter"
+    },
     {
       "id": "9be2c23f7d5c150e",
       "headline": "Bitcoin ETF outflows approach record streak amid losses",
@@ -1226,42 +1262,6 @@
       "published": "2026-11-21T18:51:14.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2021/04/20210402_Cybercrime_Generic_G.jpg",
       "sourceTitle": "Cyber investigating suspected $1 million bridge exploit as Upbit, Bithumb freeze transfers"
-    },
-    {
-      "id": "50a435182dc39976",
-      "headline": "Bitcoin rebounds 9% from two-year low back above $60,000",
-      "summary": "Bitcoin climbed about 9% off a two-year low to reclaim the $60,000 level, as traders look ahead to Monday's stock market open. A sell-off had erased $1.8 billion in leveraged crypto positions, mostly long bets on rising prices.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-      "published": "2026-11-21T17:50:00.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/6a50d7f76698cadd3cc56a5abf007eb4039d9d74-1163x450.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Bitcoin bounces 9% from two-year low to retake $60,000 as traders eye Monday’s stock open"
-    },
-    {
-      "id": "b9f2def683d8687a",
-      "headline": "Singapore plans sandbox for AI agents making stablecoin payments",
-      "summary": "A planned sandbox would examine how banks and payment providers confirm an AI agent's authority before it carries out stablecoin payments. The excerpt gives few further details.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/singapore-wants-to-test-stablecoin-payments-by-ai-agents/",
-      "published": "2026-11-21T17:40:11.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bank-agent-payment-clearance.webp",
-      "sourceTitle": "Singapore wants to test stablecoin payments by AI agents"
-    },
-    {
-      "id": "79f4104b0e57176f",
-      "headline": "SEC Says Fake Crypto Exchanges Defrauded US Investors of $37M",
-      "summary": "The SEC alleges eight Colorado-registered entities, likely operated from overseas, impersonated legitimate advisers and crypto platforms, including faking SEC certificates and filings. The scheme reportedly defrauded U.S. investors of more than $37 million.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-      "published": "2026-11-21T17:01:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
-      "sourceTitle": "Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges"
     }
   ]
 }
