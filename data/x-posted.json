@@ -688,5 +688,14 @@
   "kl_day": "2026-12-02",
   "at": "2026-12-02T02:50:43.501Z",
   "text": "Solana's Agave 4.5 marks six account-scan RPC calls as deprecated. They still work for now, but Anza advises RPC operators to move clients to indexers before removal in Agave 5.0. via The Defiant #Solana #Web3"
+ },
+ {
+  "story_id": "9be2c23f7d5c150e",
+  "tweet_id": "2128076006057558233",
+  "fb_id": "886346204857351_1599058532029395",
+  "tg_id": "2781",
+  "kl_day": "2026-12-02",
+  "at": "2026-12-02T10:37:09.966Z",
+  "text": "US spot Bitcoin ETFs have recorded $4.18B in outflows over 10 trading days, approaching a record streak amid losses. Glassnode suggests hedge funds may be exiting positions. via Cointelegraph #Bitcoin #ETF"
  }
 ]
