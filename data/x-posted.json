@@ -679,5 +679,14 @@
   "kl_day": "2026-12-01",
   "at": "2026-12-01T15:55:16.783Z",
   "text": "Russia will block crypto purchases by investors from so-called unfriendly countries for six months from December 1, while permitting regulated crypto trading. via CoinDesk #Crypto #Russia"
+ },
+ {
+  "story_id": "de98eff17c9479a2",
+  "tweet_id": "2127958622269227377",
+  "fb_id": "886346204857351_1598738938728021",
+  "tg_id": "2780",
+  "kl_day": "2026-12-02",
+  "at": "2026-12-02T02:50:43.501Z",
+  "text": "Solana's Agave 4.5 marks six account-scan RPC calls as deprecated. They still work for now, but Anza advises RPC operators to move clients to indexers before removal in Agave 5.0. via The Defiant #Solana #Web3"
  }
 ]
