@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-03T13:14:03.341Z",
+  "updated": "2026-12-03T21:56:27.448Z",
   "skipped": [
+    "cf3193f8645bcc00",
     "b9116135091de528",
     "2cba47b4397e6a0b",
     "8044e54923362119",
@@ -299,10 +300,57 @@
     "e3634ad536d0496a",
     "a81bb215bb981748",
     "836e345c4cbde584",
-    "315bb5e8ce92e179",
-    "5aace7b18720344c"
+    "315bb5e8ce92e179"
   ],
   "items": [
+    {
+      "id": "89a541c1c515f71b",
+      "headline": "Bitcoin Core developers aim to deliver quantum-resistance proposals by January 2027",
+      "summary": "A group of Bitcoin Core developers says making post-quantum signatures available on Bitcoin is now their top priority. The excerpt provides no further details.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "published": "2026-12-03T21:42:27.000Z",
+      "image": "",
+      "sourceTitle": "Bitcoin Core developers promise quantum fix proposals by end of January 2027"
+    },
+    {
+      "id": "1730097ebdfe8120",
+      "headline": "JPMorgan sees bitcoin short covering starting after heavy bearish bets",
+      "summary": "JPMorgan says short covering has begun following extreme bearish positioning, and that easing ETF outflows could support a near-term recovery in bitcoin and gold.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "published": "2026-12-03T20:46:17.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2230977903-e1796330034724.jpg",
+      "sourceTitle": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning"
+    },
+    {
+      "id": "8919ba3d0ad8a93e",
+      "headline": "Major blockchains push forward post-quantum security plans",
+      "summary": "Several large blockchain networks are accelerating work to shield users and assets from emerging cryptographic threats. The excerpt links these threats to AI-driven developments.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "published": "2026-12-03T20:25:42.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287888150-1.jpg",
+      "sourceTitle": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares"
+    },
+    {
+      "id": "c8cbaa5b9328deb1",
+      "headline": "Which Major Cryptocurrencies Stand Firm Against Quantum Threats",
+      "summary": "Algorand and NEAR have launched quantum-resistant accounts. The piece compares where Bitcoin, Ethereum, XRP and Solana stand on the issue.",
+      "category": "Tech",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/cryptocurrencies-safe-quantum-ai-breakthrough/",
+      "published": "2026-12-03T20:08:22.000Z",
+      "image": "https://assets.beincrypto.com/img/kFEeyMIpzfVQ7grbB5VZDNiBAjc=/smart/fe4ceb8d71be421eae1c7e31221ad8b7",
+      "sourceTitle": "Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?"
+    },
     {
       "id": "b6e991f374f217c3",
       "headline": "Algorand, Starknet and QRL gain while Bitcoin falls",
@@ -1214,54 +1262,6 @@
       "published": "2026-11-22T14:30:34.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-crosscurrent-breakout.webp",
       "sourceTitle": "Bitcoin reclaims $61,000 before giving back a third of the weekend rally"
-    },
-    {
-      "id": "12e7ff8bbc61e515",
-      "headline": "Deribit outage affects Bitcoin hedgers; Coinbase US derivatives unaffected",
-      "summary": "Two trading interruptions disrupted global Bitcoin and Ether perpetuals that share Deribit execution. Coinbase said its US derivatives were not affected.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/deribit-outage-hit-bitcoin-hedgers-on-coinbase/",
-      "published": "2026-11-22T14:00:44.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/deribit-shared-switchboard.webp",
-      "sourceTitle": "Deribit outage hit Bitcoin hedgers on Coinbase"
-    },
-    {
-      "id": "ffae009bc0b11ae7",
-      "headline": "Quantum threat to Bitcoin security may outlast upgrade timelines",
-      "summary": "Quantum computers cannot currently break Bitcoin's network security, but Leo Fan cautions that upgrading the network and moving funds could take longer than expected.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-      "published": "2026-11-22T14:00:00.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/aeeabe28669425a95b4918b55a4680c3e968c1c7-6002x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins"
-    },
-    {
-      "id": "6f1ef3f436f81ce0",
-      "headline": "Bitcoin Miners Squeezed as Hashrate Climbs Back Above 1 ZH/s",
-      "summary": "Bitcoin's hashrate has recovered to above 1,000 EH/s after a drop of about 100 EH/s, even as the price fell to levels not seen since early September 2024. Miner profitability has become tighter.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/mining/bitcoin-mining-profits-turn-ugly-despite-hashrates-return-above-1-zh-s/",
-      "published": "2026-11-22T02:14:34.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-mining-profits-turn-ugly-despite-hashrates-return-above-1-zhs-768x432.png",
-      "sourceTitle": "Bitcoin Mining Profits Turn Ugly Despite Hashrate’s Return Above 1 ZH/s"
-    },
-    {
-      "id": "6a88aae7f7311427",
-      "headline": "AI-assisted research uncovers medium-severity Bitcoin Core node flaw",
-      "summary": "Bitcoin Core disclosed a medium-severity vulnerability that let malicious peers temporarily stall nodes via repeated transaction announcements. The flaw was found using AI-assisted security research.",
-      "category": "Tech",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/security/ai-finds-bitcoin-core-security-flaw-that-could-temporarily-freeze-nodes/",
-      "published": "2026-11-22T00:17:40.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/ai-finds-bitcoin-core-security-flaw-that-could-temporarily-freeze-nodes-768x432.png",
-      "sourceTitle": "AI Finds Bitcoin Core Security Flaw That Could Temporarily Freeze Nodes"
     }
   ]
 }
