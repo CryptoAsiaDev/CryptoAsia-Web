@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-02T17:58:07.574Z",
+  "updated": "2026-12-03T13:14:03.341Z",
   "skipped": [
+    "b9116135091de528",
+    "2cba47b4397e6a0b",
     "8044e54923362119",
     "66fa1095df1d84a7",
     "d9e2d9865a2bd3cf",
@@ -298,11 +300,33 @@
     "a81bb215bb981748",
     "836e345c4cbde584",
     "315bb5e8ce92e179",
-    "5aace7b18720344c",
-    "2859fa7a125de6e0",
-    "1c02e5f03a336cda"
+    "5aace7b18720344c"
   ],
   "items": [
+    {
+      "id": "b6e991f374f217c3",
+      "headline": "Algorand, Starknet and QRL gain while Bitcoin falls",
+      "summary": "Algorand, Starknet and Quantum Resistant Ledger rose as Bitcoin declined. QRL posted the largest gain of the three on modest reported trading volume.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
+      "published": "2026-12-03T13:09:32.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/56cd83ef990eec67ecd0cd9a280203799244df04-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Algorand, Starknet and QRL Rally as Bitcoin Slides"
+    },
+    {
+      "id": "d2bba972901a03bc",
+      "headline": "Bitrue Report Says XRP Funds Held Up Better Than Bitcoin",
+      "summary": "A Bitrue Research monthly outlook reports U.S. spot XRP fund holdings fell 1.8% in November, while Bitcoin fund holdings dropped about 7.6% over the same month.",
+      "category": "Markets",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bitrue-research-xrp-december-outlook/",
+      "published": "2026-12-03T12:19:02.000Z",
+      "image": "https://assets.beincrypto.com/img/DRkxx94yrdduZU9PpU7r-EpuINc=/smart/3312cf4b27b8499d9e6e051248906b5c",
+      "sourceTitle": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off"
+    },
     {
       "id": "74518ea01dc189c6",
       "headline": "Bitcoin slides under $60,000 as tech stocks open lower",
@@ -1238,30 +1262,6 @@
       "published": "2026-11-22T00:17:40.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/ai-finds-bitcoin-core-security-flaw-that-could-temporarily-freeze-nodes-768x432.png",
       "sourceTitle": "AI Finds Bitcoin Core Security Flaw That Could Temporarily Freeze Nodes"
-    },
-    {
-      "id": "2d7ee3624efb7aba",
-      "headline": "Central Banks Privately Weigh Bitcoin Alongside Gold Holdings",
-      "summary": "Central bank officials reportedly say gold and bitcoin share a key appeal in self-custody, and that at least one central bank is known to hold bitcoin. The excerpt also notes that 7% of surveyed central banks were considering digital assets.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/finance/behind-closed-doors-central-banks-build-case-bitcoin-gold/",
-      "published": "2026-11-21T22:55:12.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/btc_gold_2026-768x432.png",
-      "sourceTitle": "Behind Closed Doors, Central Banks Build a Case for Bitcoin—But With Gold"
-    },
-    {
-      "id": "0ca86751b6f257a1",
-      "headline": "Cyber probes suspected bridge exploit as Korean exchanges pause transfers",
-      "summary": "Upbit and Bithumb have both suspended deposits and withdrawals for the CYBER token due to a suspected security incident. The project is reportedly investigating a possible bridge exploit.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-11-21-cyber-investigating-suspected-1-million-bridge-exploit-as-upbit-bithumb-freeze-transfers-444810",
-      "published": "2026-11-21T18:51:14.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2021/04/20210402_Cybercrime_Generic_G.jpg",
-      "sourceTitle": "Cyber investigating suspected $1 million bridge exploit as Upbit, Bithumb freeze transfers"
     }
   ]
 }
