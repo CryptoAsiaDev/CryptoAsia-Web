@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-03T21:56:27.448Z",
+  "updated": "2026-12-04T11:24:16.987Z",
   "skipped": [
+    "1028b468e65a7a81",
+    "5d4fe0ed4dc5b430",
+    "d3328bceeb7f1fec",
     "cf3193f8645bcc00",
     "b9116135091de528",
     "2cba47b4397e6a0b",
@@ -297,12 +300,21 @@
     "b04109321b071bba",
     "fb5f130bcfbe9628",
     "39d7d032f4750ad1",
-    "e3634ad536d0496a",
-    "a81bb215bb981748",
-    "836e345c4cbde584",
-    "315bb5e8ce92e179"
+    "e3634ad536d0496a"
   ],
   "items": [
+    {
+      "id": "344fdcaa3431cb18",
+      "headline": "Glassnode Flags Record $4B in Bitcoin Realized Losses",
+      "summary": "Analytics firm Glassnode reported a record $4 billion in realized Bitcoin losses. Recently acquired coins accounted for nearly all of Thursday's losses.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
+      "published": "2026-12-04T08:31:37.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/194b647b7cd578b1702072c646c951e1e8d41c40-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Glassnode Reports Record $4B in Bitcoin Realized Losses"
+    },
     {
       "id": "89a541c1c515f71b",
       "headline": "Bitcoin Core developers aim to deliver quantum-resistance proposals by January 2027",
@@ -1250,18 +1262,6 @@
       "published": "2026-11-22T17:01:11.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/peter-brandt-75-pct-crash-768x432.jpg",
       "sourceTitle": "Peter Brandt Links 75% Bitcoin Drops to Parabolic Rallies"
-    },
-    {
-      "id": "d34bb5fa21bfd71c",
-      "headline": "Bitcoin climbs above $61,000, then surrenders part of weekend gains",
-      "summary": "Bitcoin moved above $61,000 on Sunday, with Binance perpetual futures recording far more net buying than its spot market. The price later gave back about a third of the weekend rally.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-reclaims-61000-before-giving-back-a-third-of-that-rally/",
-      "published": "2026-11-22T14:30:34.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-crosscurrent-breakout.webp",
-      "sourceTitle": "Bitcoin reclaims $61,000 before giving back a third of the weekend rally"
     }
   ]
 }
