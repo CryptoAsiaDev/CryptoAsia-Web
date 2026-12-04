@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:24:16.987Z",
+  "updated": "2026-12-04T19:40:17.382Z",
   "skipped": [
     "1028b468e65a7a81",
     "5d4fe0ed4dc5b430",
@@ -303,6 +303,66 @@
     "e3634ad536d0496a"
   ],
   "items": [
+    {
+      "id": "fa3272bc3326d404",
+      "headline": "Standard Chartered cuts bitcoin forecasts for 2027-2030 over AI, quantum concerns",
+      "summary": "Standard Chartered has lowered its bitcoin price forecasts for 2027 through 2030 by half. The bank points to progress in AI and quantum computing as the reasons.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "published": "2026-12-04T18:22:11.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg",
+      "sourceTitle": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks"
+    },
+    {
+      "id": "ee1a58a12fd70e74",
+      "headline": "Cayman Finance Says Tokenised Asset Value Tops $1.5bn",
+      "summary": "Cayman Finance reports that real-world assets tokenised by Cayman Islands-domiciled issuers have passed $1.5 billion, according to data from RWA.xyz. The figure is grouped by the domicile of each asset's issuer.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/press-releases/cayman-finance-surpasses-us1-5bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation/",
+      "published": "2026-12-04T18:18:28.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/ca_nwmk-768x432.png",
+      "sourceTitle": "Cayman Finance Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation"
+    },
+    {
+      "id": "fe56e679bbbd59ad",
+      "headline": "Bitcoin Dips Under $50,000 for First Time Since 2024",
+      "summary": "Bitcoin fell below $50,000 on Friday afternoon, its first drop under that level since August 2024. Reported drivers include quantum security concerns, an AI-related stock selloff and a weak jobs report.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+      "published": "2026-12-04T18:13:21.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
+      "sourceTitle": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024"
+    },
+    {
+      "id": "ba4278eaa69b5485",
+      "headline": "CFTC proposes broker requirement for Bitcoin derivatives traders, even fully funded ones",
+      "summary": "A December 3 proposal from the CFTC would require a registered intermediary to handle customer checks and orders for Bitcoin derivatives. Collateral would be held by the clearinghouse or its custodian.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+      "published": "2026-12-04T18:00:01.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/proposed-broker-bridge.webp",
+      "sourceTitle": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades"
+    },
+    {
+      "id": "24b14885fb6993ca",
+      "headline": "Mark Cuban Sours on Bitcoin but Keeps a Stake",
+      "summary": "Billionaire investor Mark Cuban says crypto has not produced the applications he expected. He still holds a smaller position in case his view proves wrong.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "published": "2026-12-04T17:36:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg",
+      "sourceTitle": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'"
+    },
     {
       "id": "344fdcaa3431cb18",
       "headline": "Glassnode Flags Record $4B in Bitcoin Realized Losses",
@@ -1202,66 +1262,6 @@
       "published": "2026-11-24T05:00:00.000Z",
       "image": "https://assets.beincrypto.com/img/0X0ic7NuPe8fuh41yMVQv_We25c=/smart/d6881b515b584b28bc3bf5598b4bccb5",
       "sourceTitle": "Fidelity Analyst Says Bitcoin Quantum Threat Is Largely Solved: Will Holders Upgrade?"
-    },
-    {
-      "id": "ab3eccaa15523507",
-      "headline": "Strive Makes No Bitcoin Purchases Last Week, Holds 43,404 BTC",
-      "summary": "Strive neither bought bitcoin nor sold stock last week, keeping its holdings at 43,404 BTC, according to a Monday 8-K filing. Its ASST shares traded near $15.55.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/strive-asst-no-bitcoin-purchases-holdings",
-      "published": "2026-11-23T21:09:15.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg",
-      "sourceTitle": "Strive (ASST) Buys No Bitcoin Last Week, Holdings Stay at 43,404 BTC"
-    },
-    {
-      "id": "ba38869b7ea0bdf0",
-      "headline": "Solana memory checks may cause some older app transactions to fail",
-      "summary": "New memory checks on Solana could make certain older application transactions fail. A replay surfaced an Anchor account handoff issue, and a separate change removes validator data copies.",
-      "category": "Tech",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/solanas-new-memory-checks-could-make-some-older-app-transactions-fail/",
-      "published": "2026-11-23T03:05:58.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/solana-code-go-gauge.webp",
-      "sourceTitle": "Solana’s new memory checks could make some older app transactions fail"
-    },
-    {
-      "id": "862567f020e91545",
-      "headline": "Bithumb suspends CYBER deposits and withdrawals, trading continues",
-      "summary": "Bithumb halted CYBER deposits and withdrawals over a suspected security issue, while trading remains open. Kraken separately warned of possible delays for CYBER deposits sent via Optimism.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bithumb-halts-cyber-deposits-and-withdrawals-while-trading-stays-open/",
-      "published": "2026-11-22T23:05:26.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bithumb-cyber-transfer-shutter.webp",
-      "sourceTitle": "Bithumb halts CYBER deposits and withdrawals while trading stays open"
-    },
-    {
-      "id": "aa34dfa422071888",
-      "headline": "UK plans to bar exchanges from market-making on own platforms",
-      "summary": "Under UK proposals, firms that make markets in spot Bitcoin on qualifying platforms would be exempt from principal-dealing permission for that activity, with separate venue rules also applying.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/uk-to-ban-crypto-exchanges-from-making-markets-on-their-own-platforms-as-bitcoin-rules-change/",
-      "published": "2026-11-22T18:05:49.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/uk-bitcoin-market-carveout.webp",
-      "sourceTitle": "UK to ban crypto exchanges from making markets on their own platforms as Bitcoin rules change"
-    },
-    {
-      "id": "127803cb0c365d40",
-      "headline": "Peter Brandt Compares Bitcoin Sell-Off to Past Steep Drops",
-      "summary": "Veteran trader Peter Brandt noted that bitcoin previously fell at least 75% after parabolic rallies. He questioned whether the current decline from the record high is following that same pattern.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/peter-brandt-links-75-bitcoin-drops-to-parabolic-rallies/",
-      "published": "2026-11-22T17:01:11.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/peter-brandt-75-pct-crash-768x432.jpg",
-      "sourceTitle": "Peter Brandt Links 75% Bitcoin Drops to Parabolic Rallies"
     }
   ]
 }
