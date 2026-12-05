@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-04T19:40:17.382Z",
+  "updated": "2026-12-05T04:01:36.469Z",
   "skipped": [
+    "2e46236fb30426d2",
     "1028b468e65a7a81",
     "5d4fe0ed4dc5b430",
     "d3328bceeb7f1fec",
@@ -299,10 +300,69 @@
     "7dd873d0ecf5049e",
     "b04109321b071bba",
     "fb5f130bcfbe9628",
-    "39d7d032f4750ad1",
-    "e3634ad536d0496a"
+    "39d7d032f4750ad1"
   ],
   "items": [
+    {
+      "id": "94c92a6121102dc9",
+      "headline": "Bitcoin developers outline three upgrades for quantum-resistant transactions",
+      "summary": "Bitcoin developers, acting individually, plan proposals covering a new signature scheme, Bitcoin Script rule changes and at least one new output type. The changes aim to enable quantum-resistant transactions.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+      "published": "2026-12-05T03:30:42.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-signature-drafting.webp",
+      "sourceTitle": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions"
+    },
+    {
+      "id": "386a71f051e95247",
+      "headline": "Bitwise outlines redemption plan for Solana ETF with nearly all assets staked",
+      "summary": "Bitwise's BSOL normally settles accepted redemptions within two business days. If unstaking threatens that timeline, the fund can seek a third-party SOL swap.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+      "published": "2026-12-05T02:10:22.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-staking-cooldown.webp",
+      "sourceTitle": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked"
+    },
+    {
+      "id": "368937fb5042bdad",
+      "headline": "Hyperliquid Sets Post-Quantum Security Roadmap for Its Blockchain",
+      "summary": "Hyperliquid has named a move to post-quantum cryptography on its Layer 1 blockchain a top priority. The plan starts with a formal technical proposal targeted for Q1 2027, followed by testnet and mainnet releases.",
+      "category": "Tech",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/security/hyperliquid-unveils-post-quantum-plan-security-fears-shake-crypto-market/",
+      "published": "2026-12-05T02:00:19.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2025/05/hhhyp-768x432.png",
+      "sourceTitle": "Hyperliquid Unveils Post-Quantum Plan as Security Fears Shake Crypto Market"
+    },
+    {
+      "id": "ab31356438b0468e",
+      "headline": "Trump Media pays $25M to meet Blockchain.com margin call",
+      "summary": "Trump Media reportedly sent $25 million to cover a margin call from Blockchain.com on a loan backed by bitcoin, after bitcoin's price decline. The report cites Reuters.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "published": "2026-12-05T01:48:30.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg",
+      "sourceTitle": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters"
+    },
+    {
+      "id": "0ae24d7f17b68b42",
+      "headline": "Maple Finance reports margin calls spreading as bitcoin drops sharply",
+      "summary": "Crypto asset manager Maple Finance says margin calls are being issued across the industry during a sharp bitcoin sell-off. Its institutional borrowers have so far all responded.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "published": "2026-12-05T01:33:03.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says"
+    },
     {
       "id": "fa3272bc3326d404",
       "headline": "Standard Chartered cuts bitcoin forecasts for 2027-2030 over AI, quantum concerns",
@@ -1202,66 +1262,6 @@
       "published": "2026-11-24T18:55:27.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/cftc-decrypt-style-01-gID_7.jpg",
       "sourceTitle": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t"
-    },
-    {
-      "id": "9dc0938b088ac63a",
-      "headline": "BlackRock fund in Hong Kong adds stablecoin payment option",
-      "summary": "BlackRock's HKD Digital Liquidity Fund now offers tokenized units starting at HK$10. Stablecoin payments through the fund are limited to professional investors.",
-      "category": "Asia",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/blackrock-opens-hong-kong-fund-to-stablecoin-payments",
-      "published": "2026-11-24T06:32:21.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/51252d4e73db37a31a08d8a3daecb0a97a62054c-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "BlackRock Opens Hong Kong Fund to Stablecoin Payments"
-    },
-    {
-      "id": "291bf6a3657e3ad2",
-      "headline": "Bitcoin dips near $60,000 as Nvidia-driven rally fades",
-      "summary": "Bitcoin slipped back toward $60,000 after a brief lift tied to Jensen Huang's return to Nvidia. Analysts say the move was a short-lived reflex that did not ease macro pressures on bitcoin as a risk asset.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-11-24-bitcoin-60000-jensen-huang-fizzles-445472",
-      "published": "2026-11-24T06:21:34.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/Jensen-Huang-1-scaled.jpg",
-      "sourceTitle": "Bitcoin slips back toward $60,000 as Jensen Huang’s Nvidia return rally fizzles"
-    },
-    {
-      "id": "52b3f6c173c03a10",
-      "headline": "LendingUSA and Cross River Bank launch bitcoin-backed loan platform",
-      "summary": "LendingUSA and Cross River Bank have rolled out a lending platform secured by bitcoin, letting eligible borrowers get cash without selling their holdings. Loans range from $10,000 to $250,000.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/finance/lendingusa-cross-river-bank-bitcoin-backed-loans-250k/",
-      "published": "2026-11-24T05:30:00.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-holders-can-borrow-up-to-70-of-their-collaterals-value-under-new-lending-program-768x432.jpg",
-      "sourceTitle": "LendingUSA, Cross River Bank Debut Bitcoin-Backed Loans Up to $250K"
-    },
-    {
-      "id": "f1a8ac77e2ee1d6f",
-      "headline": "UK Rules Bar Crypto Venues From Market-Making on Their Own Platforms",
-      "summary": "Under new UK rules, market making in qualifying cryptoassets on qualifying platforms will fall outside principal-dealing permission. Separate final FCA rules prohibit firms from making markets on UK platforms they operate from October 25, 2027.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/uk-qualifying-crypto-venues-face-own-platform-market-making-ban",
-      "published": "2026-11-24T05:01:51.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/de6e809fc78a81db357458278c0a4b903d142dda-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "UK Qualifying Crypto Venues Face Own-Platform Market-Making Ban"
-    },
-    {
-      "id": "09a583c18595cc07",
-      "headline": "Fidelity Analyst Sees Bitcoin Quantum Risk as Mostly Addressed",
-      "summary": "A Fidelity analyst says the quantum threat to Bitcoin is largely solved, though a decentralized network may be slow to adopt the fixes. The piece asks whether holders will upgrade.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/fidelity-analyst-bitcoin-quantum-threat-solved/",
-      "published": "2026-11-24T05:00:00.000Z",
-      "image": "https://assets.beincrypto.com/img/0X0ic7NuPe8fuh41yMVQv_We25c=/smart/d6881b515b584b28bc3bf5598b4bccb5",
-      "sourceTitle": "Fidelity Analyst Says Bitcoin Quantum Threat Is Largely Solved: Will Holders Upgrade?"
     }
   ]
 }
