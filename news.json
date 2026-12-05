@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-05T04:01:36.469Z",
+  "updated": "2026-12-05T19:11:12.456Z",
   "skipped": [
+    "e433944bb59f4783",
+    "7212b8f298dbf3eb",
+    "13bd78576b9a39b7",
     "2e46236fb30426d2",
     "1028b468e65a7a81",
     "5d4fe0ed4dc5b430",
@@ -297,12 +300,21 @@
     "d6e734a47e284881",
     "6435bccea6761d2f",
     "75cf2d28b3df2103",
-    "7dd873d0ecf5049e",
-    "b04109321b071bba",
-    "fb5f130bcfbe9628",
-    "39d7d032f4750ad1"
+    "7dd873d0ecf5049e"
   ],
   "items": [
+    {
+      "id": "f1caadf005185fbb",
+      "headline": "Eclair Lightning release fixes crash, requires Bitcoin Core 32.x",
+      "summary": "Eclair 0.14.8 addresses a crash during payment cleanup after a restart, following an earlier patch for bugs that could force channels to close. The update is tied to Bitcoin Core 32.x.",
+      "category": "Tech",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+      "published": "2026-12-05T18:20:37.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-core-upgrade.webp",
+      "sourceTitle": "Eclair’s Lightning security patch requires Bitcoin Core 32.x"
+    },
     {
       "id": "94c92a6121102dc9",
       "headline": "Bitcoin developers outline three upgrades for quantum-resistant transactions",
@@ -1250,18 +1262,6 @@
       "published": "2026-11-24T19:00:30.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/hong-kong-custody-key.webp",
       "sourceTitle": "Hong Kong wants banks to secure new approval before holding customers’ crypto"
-    },
-    {
-      "id": "c3a5e833a6d2ccda",
-      "headline": "CFTC Guidance Lets Crypto Count Toward Reserve Buffers",
-      "summary": "Staff guidance from the CFTC allows swap venues and clearinghouses to count Bitcoin, Ethereum and stablecoins toward a 12-month operating-cost buffer, with certain conditions attached.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383906/cftc-new-crypto-reserves-guidance-actually-allows-what-it-doesnt",
-      "published": "2026-11-24T18:55:27.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/cftc-decrypt-style-01-gID_7.jpg",
-      "sourceTitle": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t"
     }
   ]
 }
