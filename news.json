@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-06T03:39:38.655Z",
+  "updated": "2026-12-06T19:08:51.966Z",
   "skipped": [
+    "74f3b1f436f0dc07",
+    "163f6756edcac901",
     "e433944bb59f4783",
     "7212b8f298dbf3eb",
     "13bd78576b9a39b7",
@@ -298,11 +300,45 @@
     "87d849ddd072cd34",
     "f8ab70b055d02931",
     "d6e734a47e284881",
-    "6435bccea6761d2f",
-    "75cf2d28b3df2103",
-    "7dd873d0ecf5049e"
+    "6435bccea6761d2f"
   ],
   "items": [
+    {
+      "id": "be42d6c99094535d",
+      "headline": "Saylor Hints at Further Bitcoin Purchase, Clarifies Stance on Freezing Coins",
+      "summary": "Strategy's Michael Saylor posted a teaser about more bitcoin accumulation as the company's unrealized losses neared $24.8 billion. He also said he does not back freezing coins or specific quantum-resistant changes to the Bitcoin protocol.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
+      "published": "2026-12-06T19:00:08.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance-768x432.png",
+      "sourceTitle": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance"
+    },
+    {
+      "id": "d99659c218df1f9c",
+      "headline": "Fidelity files for US spot Hyperliquid and NEAR funds",
+      "summary": "Fidelity has filed proposals for Nasdaq-listed funds that would hold HYPE and NEAR directly and seek staking rewards. Neither registration is yet effective, and neither fund has launched.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds",
+      "published": "2026-12-06T17:21:15.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f68247067b269be120c4284e533564afaa6d5972-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Fidelity Files for US Spot Hyperliquid and NEAR Funds"
+    },
+    {
+      "id": "0257368f16c7b2ac",
+      "headline": "TON Core Eyes Two-Week Timeline for Quantum-Resistant Wallet Keys",
+      "summary": "The TON core team is aiming to roll out an opt-in feature that lets users register backup keys on the live network. The change would not require the blockchain to adopt new cryptography.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
+      "published": "2026-12-06T17:12:43.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/bb60525e59c5494d793e2bc3ab29396e736fe22c-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "TON Core Targets Two Weeks for Post-Quantum Wallet Keys"
+    },
     {
       "id": "9f9d36b621a75ac6",
       "headline": "Few wallets hold most seized cbBTC in a Morpho lending market",
@@ -1226,42 +1262,6 @@
       "published": "2026-11-25T02:50:52.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-operating-buffer-headroom.webp",
       "sourceTitle": "The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch"
-    },
-    {
-      "id": "54660523431aa159",
-      "headline": "SEC staff grants Molecule no-action relief for research tokens",
-      "summary": "SEC staff said it would not recommend enforcement against Molecule over utility tokens that let people back scientific research. The relief covers the company's token model as described.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067",
-      "published": "2026-11-24T20:53:14.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/gettyimages-2212002201-594x594-1.jpg",
-      "sourceTitle": "SEC staff gives Molecule no-action relief for scientific research tokens"
-    },
-    {
-      "id": "ac564b69812efd28",
-      "headline": "Ethereum Foundation Ranks AI Risk Above Quantum Computing Threat",
-      "summary": "The Ethereum Foundation has expanded its protocol security team and is focusing on a cryptographic overhaul. It cites AI advances as a threat to the mathematical assumptions protecting crypto assets.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383927/ethereum-foundation-ai-more-urgent-threat-quantum-computing",
-      "published": "2026-11-24T20:36:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png",
-      "sourceTitle": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing"
-    },
-    {
-      "id": "33eda6c8ecc65876",
-      "headline": "Kraken's Krak Plans US Credit Cards Supporting USDC",
-      "summary": "Kraken's Krak is planning credit cards in the US with a USDC option. The top cashback tier requires a $150,000 Krak balance and Krakpass membership, while a secured card locks USDC and earns variable yield.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/cefi/kraken-s-krak-plans-us-credit-cards-with-usdc-option",
-      "published": "2026-11-24T20:35:38.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/bacaaa3f34cba91db6957bda505059025b0c471d-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Kraken’s Krak Plans US Credit Cards With USDC Option"
     }
   ]
 }
