@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-08T00:25:29.633Z",
+  "updated": "2026-12-08T07:59:20.655Z",
   "skipped": [
+    "45ba2a02c741c0b0",
+    "b431ea497743c593",
     "71129d98b1810693",
     "db2333d3298ebb9c",
     "35b79825775b83e3",
@@ -298,11 +300,33 @@
     "c4016f72c621e922",
     "039dc1ff57b71769",
     "4605b960dcab92b3",
-    "c0a73325517b420a",
-    "59a817f4a9e6147b",
-    "820aea6e6b070621"
+    "c0a73325517b420a"
   ],
   "items": [
+    {
+      "id": "b7595b4aace51646",
+      "headline": "Accounting board draft keeps some loaned crypto on balance sheets",
+      "summary": "A draft from the FASB would keep certain loaned crypto on company balance sheets, with fair value reflecting borrowers' risk of not meeting obligations. It would also apply fair-value accounting to some wrapped and receipt tokens.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets",
+      "published": "2026-12-08T07:14:47.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/c55c52eb4847a0c26d59fcff6a0feebf7bde6430-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets"
+    },
+    {
+      "id": "63be741d12d49ee8",
+      "headline": "Bitcoin quantum security push shifts from developers to Wall Street firms",
+      "summary": "Nine firms have offered to work with vendors on rolling out changes that gain consensus, while developers aim for January for draft proposals. The story covers Bitcoin's quantum-resistance efforts moving into institutional infrastructure.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+      "published": "2026-12-08T06:30:54.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-custody-rehearsal.webp",
+      "sourceTitle": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure"
+    },
     {
       "id": "bf7eb977f3aeb8fe",
       "headline": "JPMorgan's Kinexys trails rivals in tokenization ranking",
@@ -1238,30 +1262,6 @@
       "published": "2026-11-25T20:10:29.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/yapi-kredi-vault-gate.webp",
       "sourceTitle": "Ripple’s latest banking partnership opens another route to XRP adoption in Turkey"
-    },
-    {
-      "id": "676a93d5845b1c5d",
-      "headline": "Attack redirects Bitcoin miners' compute power to steal rewards",
-      "summary": "Braiins has warned that an attacker is diverting miners' computing power to take bitcoin mining rewards. The attack reportedly exploits unencrypted connections.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-      "published": "2026-11-25T19:37:10.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1371375644-scaled.jpg",
-      "sourceTitle": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections"
-    },
-    {
-      "id": "2251a529757bac21",
-      "headline": "Bit Digital Sells ETH to Repay $50M Galaxy Loan",
-      "summary": "Bit Digital said it sold 29,825 ETH to repay $50 million in secured borrowings from Galaxy Digital. The move is part of a wider trend of publicly traded digital asset treasury companies selling reserves to cut leverage.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/bit-digital-sells-nearly-30000-eth-to-slash-galaxy-debt-by-50-million/",
-      "published": "2026-11-25T19:30:18.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bit-digital-sells-nearly-30000-eth-to-slash-galaxy-debt-by-50-million-768x432.png",
-      "sourceTitle": "Bit Digital Sells Nearly 30,000 ETH to Slash Galaxy Debt by $50 Million"
     }
   ]
 }
