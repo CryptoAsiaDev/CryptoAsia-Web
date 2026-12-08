@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-08T07:59:20.655Z",
+  "updated": "2026-12-08T22:17:07.223Z",
   "skipped": [
+    "3782efaac2c509c8",
     "45ba2a02c741c0b0",
     "b431ea497743c593",
     "71129d98b1810693",
@@ -299,10 +300,69 @@
     "3cfc2caf1469b0f9",
     "c4016f72c621e922",
     "039dc1ff57b71769",
-    "4605b960dcab92b3",
-    "c0a73325517b420a"
+    "4605b960dcab92b3"
   ],
   "items": [
+    {
+      "id": "b74fc7d8d224a9e4",
+      "headline": "Guide explains steps to possibly claim Equator airdrop rewards",
+      "summary": "A CryptoRank guide outlines steps users may take to potentially earn rewards from the Equator airdrop. The excerpt provides no further details.",
+      "category": "Airdrops",
+      "chain": "",
+      "source": "Google News: airdrops",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdDNXNy0tcElIMlI5ZXdrcEI2WjNJWDFBM1BhWGZHc2ZGTkc4ZEZfRjZpRnV2WHZrcEFOZVYydXRpZUNxQ3lERmVrVXQtSTNHNDJVUmZjR0tPcVY4UmVjNVZIVEg?oc=5",
+      "published": "2026-12-08T22:13:11.000Z",
+      "image": "",
+      "sourceTitle": "Equator Airdrop guide: Steps to potential Reward - CryptoRank"
+    },
+    {
+      "id": "1b4c2cbcefd84196",
+      "headline": "Wealthsimple selects Tempo for its Canadian-dollar stablecoin",
+      "summary": "Wealthsimple has chosen Tempo as the network for Tetra Trust's CADD stablecoin. Clients can buy CADD using Canadian dollars and transfer it to a compatible external wallet.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/wealthsimple-picks-tempo-for-canadian-dollar-stablecoin",
+      "published": "2026-12-08T21:58:27.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ded01c326d4d0fe8a385ff93bf755e5386f7ba0d-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin"
+    },
+    {
+      "id": "ad1a9fae5c07898a",
+      "headline": "Robinhood Opens Crypto Perpetual Futures to US App Users",
+      "summary": "Robinhood has made crypto perpetual contracts available in its US app. The broker offers the same eight contracts it first announced in September, with up to 10x leverage on each in its smallest position-size tier.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/cefi/robinhood-says-crypto-perpetuals-are-live-in-its-us-app",
+      "published": "2026-12-08T21:58:09.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/6fbc12933f32f877599d180fdf88c810e4dcf3b4-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Robinhood Says Crypto Perpetuals Are Live in Its US App"
+    },
+    {
+      "id": "404692f32937d612",
+      "headline": "Broadridge tests tokenizing its own common stock",
+      "summary": "Broadridge is piloting tokenization of its common shares. The company says holders keep their voting rights when their shares are tokenized.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/broadridge-pilots-tokenization-of-its-own-common-stock",
+      "published": "2026-12-08T21:33:39.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/a8afb53735035d636e8bf51800b44b7a07a28d1d-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+      "sourceTitle": "Broadridge Pilots Tokenization of Its Own Common Stock"
+    },
+    {
+      "id": "d660b9b01213a6df",
+      "headline": "Nexo seeks two exchange acquisitions by year-end amid tighter funding",
+      "summary": "Crypto lender Nexo is reportedly looking to buy businesses that already have established users and infrastructure. The push comes as a Bitcoin downturn is pressuring the industry.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-08T21:19:13.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
+      "sourceTitle": "Nexo eyes two crypto exchange deals before year-end as funding tightens"
+    },
     {
       "id": "b7595b4aace51646",
       "headline": "Accounting board draft keeps some loaned crypto on balance sheets",
@@ -1202,66 +1262,6 @@
       "published": "2026-11-26T18:26:31.000Z",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png",
       "sourceTitle": "Spain moves to grant financial watchdog power to freeze crypto accounts"
-    },
-    {
-      "id": "66d9661fb4b2e47f",
-      "headline": "Economist warns hawkish Fed could hit crypto in December",
-      "summary": "Economist Robin Brooks cautioned that stocks could face serious consequences if the Federal Reserve does not offer dovish signals before the FOMC blackout period. The warning links monetary policy expectations to broader risk assets, including crypto.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-26T17:39:53.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CA3FNTMVJ8NYKSJGRZZ4NT/hi-impact-of-fed-interest-rates-on-crypto-holders-2-960x640.webp",
-      "sourceTitle": "Crypto on notice as hawkish Fed risks December ‘meltdown’"
-    },
-    {
-      "id": "33d0749363452608",
-      "headline": "Coinbase CEO Says Investors Rotate From Bitcoin Into IPOs, Then Back",
-      "summary": "Coinbase CEO Brian Armstrong said investors have historically sold bitcoin to buy into major IPOs and later returned to it. He argued bitcoin remains important for investors expecting higher inflation and money printing.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/featured/coinbase-ceo-says-investors-swap-bitcoin-for-big-ipos-then-rotate-back/",
-      "published": "2026-11-26T03:30:34.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-price-nov-25-768x432.jpg",
-      "sourceTitle": "Coinbase CEO Says Investors Swap Bitcoin for Big IPOs, Then Rotate Back"
-    },
-    {
-      "id": "52dc201b7e90f59f",
-      "headline": "House committee advances bitcoin reserve bill, but passage looks difficult",
-      "summary": "A House committee has moved forward a Strategic Bitcoin Reserve bill. With the current Congress expected to adjourn within weeks, there is little time for the full chamber to pass it.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778",
-      "published": "2026-11-26T03:03:01.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/darren-halstead-sT50jo9LCH0-unsplash-scaled-e1795660899257.jpg",
-      "sourceTitle": "House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage"
-    },
-    {
-      "id": "b71439f2894aef52",
-      "headline": "Lido tightens Ethereum staking penalties as operators get larger validator access",
-      "summary": "Lido is changing its penalty rules for Ethereum staking operators and expanding their access to larger validators. The move follows a March slashing event that involved six validators.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/lido-tightens-ethereum-staking-penalties-as-operators-gain-access-to-larger-validators/",
-      "published": "2026-11-26T01:50:48.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/lido-operator-bond-repair.webp",
-      "sourceTitle": "Lido tightens Ethereum staking penalties as operators gain access to larger validators"
-    },
-    {
-      "id": "9326e724d2a6bb9d",
-      "headline": "Ripple partners with Turkish bank, eyeing wider XRP use there",
-      "summary": "Ripple says its custody software is deployed at Yapı Kredi in Turkey. A route for converting Turkish lira into withdrawable XRP has not been publicly confirmed.",
-      "category": "Asia",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turkey/",
-      "published": "2026-11-25T20:10:29.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/yapi-kredi-vault-gate.webp",
-      "sourceTitle": "Ripple’s latest banking partnership opens another route to XRP adoption in Turkey"
     }
   ]
 }
