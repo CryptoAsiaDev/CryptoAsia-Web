@@ -859,5 +859,14 @@
   "kl_day": "2026-12-09",
   "at": "2026-12-08T23:26:21.723Z",
   "text": "Robinhood has opened crypto perpetual futures to users of its US app. The same eight contracts first announced in September are now available, with up to 10x leverage in the smallest position-size tier. via The Defiant #Robinhood #Crypto"
+ },
+ {
+  "story_id": "ece0530499a3b030",
+  "tweet_id": "2130620072104222999",
+  "fb_id": "886346204857351_1606864394582142",
+  "tg_id": "2807",
+  "kl_day": "2026-12-09",
+  "at": "2026-12-09T11:06:21.109Z",
+  "text": "Sui's Protocol 145 now accepts quantum-resistant signatures, alone or in its existing multisig format. Existing accounts won't move to the new scheme automatically. via The Defiant #Sui #Quantum"
  }
 ]
