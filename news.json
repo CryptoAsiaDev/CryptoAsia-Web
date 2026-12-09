@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-08T22:17:07.223Z",
+  "updated": "2026-12-09T07:25:51.432Z",
   "skipped": [
+    "e1185bafc066945a",
+    "397e34bd4acce635",
     "3782efaac2c509c8",
     "45ba2a02c741c0b0",
     "b431ea497743c593",
@@ -298,11 +300,45 @@
     "ffaaa36664964e56",
     "5152d1d0f33ef990",
     "3cfc2caf1469b0f9",
-    "c4016f72c621e922",
-    "039dc1ff57b71769",
-    "4605b960dcab92b3"
+    "c4016f72c621e922"
   ],
   "items": [
+    {
+      "id": "ece0530499a3b030",
+      "headline": "Sui Turns On Quantum-Resistant Transaction Signatures",
+      "summary": "Sui's Protocol 145 now accepts new quantum-resistant signatures, either alone or within its existing multisignature format. Existing accounts will not be moved to the new scheme automatically.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
+      "published": "2026-12-09T05:50:01.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/11ea428fa6b035ce399eaa8bb54a2cd23fc0b84d-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Sui Activates Quantum-Resistant Transaction Signing"
+    },
+    {
+      "id": "b8aa85aa3a5a5c69",
+      "headline": "Ethereum's post-quantum testnet runs smoothly after its launch",
+      "summary": "Developers are checking whether Ethereum can process larger quantum-resistant validator signatures without slowing block finalization. The testnet has been operating for about 18 hours since launch.",
+      "category": "Tech",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-09T05:44:07.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
+      "sourceTitle": "Ethereum’s post-quantum testnet hums along 18 hours after launch"
+    },
+    {
+      "id": "17cf1f4571c42c90",
+      "headline": "Bitunix Achieves PCI DSS Compliance for Card and Fiat Payments",
+      "summary": "Crypto exchange Bitunix has obtained Payment Card Industry Data Security Standard (PCI DSS) compliance, a move it says strengthens security for payment operations and user data.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bitunix-card-payments-fiat-deposits-extra-protection/",
+      "published": "2026-12-09T05:41:39.000Z",
+      "image": "https://assets.beincrypto.com/img/_nc1ChGk0XMNcfspWoW-jJtWbS0=/smart/6c480be75c354092936a0697418daa90",
+      "sourceTitle": "Bitunix Card Payments and Fiat Deposits Get Extra Protection With PCI DSS Compliance"
+    },
     {
       "id": "b74fc7d8d224a9e4",
       "headline": "Guide explains steps to possibly claim Equator airdrop rewards",
@@ -313,7 +349,8 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdDNXNy0tcElIMlI5ZXdrcEI2WjNJWDFBM1BhWGZHc2ZGTkc4ZEZfRjZpRnV2WHZrcEFOZVYydXRpZUNxQ3lERmVrVXQtSTNHNDJVUmZjR0tPcVY4UmVjNVZIVEg?oc=5",
       "published": "2026-12-08T22:13:11.000Z",
       "image": "",
-      "sourceTitle": "Equator Airdrop guide: Steps to potential Reward - CryptoRank"
+      "sourceTitle": "Equator Airdrop guide: Steps to potential Reward - CryptoRank",
+      "imgRetry": 1
     },
     {
       "id": "1b4c2cbcefd84196",
@@ -1226,42 +1263,6 @@
       "published": "2026-11-27T03:02:07.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/76b1ec6c8ad262989b6596a762ab9599f711448d-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Bluefin to Shut Down Perpetual Futures on Sui Dec. 4"
-    },
-    {
-      "id": "daae2e186e192898",
-      "headline": "Binance Lifts Post-Hack Withdrawal Suspension on Most Networks",
-      "summary": "Binance says withdrawals are now open on nearly all networks. A small number remain paused for maintenance or upgrades.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/cefi/binance-says-post-hack-withdrawal-suspension-is-over",
-      "published": "2026-11-26T19:17:27.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/17b28f4181c6522727a3318cb022fa285dbc617b-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Binance Says Post-Hack Withdrawal Suspension Is Over"
-    },
-    {
-      "id": "67f8cecd4d96949e",
-      "headline": "Fidelity files with SEC for spot Chainlink ETF",
-      "summary": "Fidelity Investments has submitted a filing to the SEC seeking to launch a spot Chainlink exchange-traded fund. The move extends its crypto ETF lineup beyond bitcoin, ethereum and solana.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/finance/fidelity-pushes-beyond-bitcoin-with-chainlink-etf-filing/",
-      "published": "2026-11-26T18:30:28.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/fidelity-pushes-beyond-bitcoin-with-chainlink-etf-filing.jpg",
-      "sourceTitle": "Fidelity Pushes Beyond Bitcoin With Chainlink ETF Filing"
-    },
-    {
-      "id": "719568056a2ea4be",
-      "headline": "Spain proposes letting regulator freeze crypto accounts",
-      "summary": "A new decree would let Spain's financial intelligence unit suspend crypto accounts. Firms that fail to comply could face fines.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-26T18:26:31.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png",
-      "sourceTitle": "Spain moves to grant financial watchdog power to freeze crypto accounts"
     }
   ]
 }
