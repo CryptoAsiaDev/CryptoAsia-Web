@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-09T07:25:51.432Z",
+  "updated": "2026-12-10T01:24:14.810Z",
   "skipped": [
+    "9ecff1c323610f51",
+    "7d986806a2c5eedf",
+    "3b5bcf61f7669829",
+    "78d6a7300cdd1ed7",
     "e1185bafc066945a",
     "397e34bd4acce635",
     "3782efaac2c509c8",
@@ -296,13 +300,57 @@
     "1d0a2f7dc5494e74",
     "b6317eb46e457af7",
     "c85589ecbcda8a9c",
-    "29764196e0cab575",
-    "ffaaa36664964e56",
-    "5152d1d0f33ef990",
-    "3cfc2caf1469b0f9",
-    "c4016f72c621e922"
+    "29764196e0cab575"
   ],
   "items": [
+    {
+      "id": "83b8e474e3f4481f",
+      "headline": "Bitcoin held by US brokers may gain stronger bankruptcy protections",
+      "summary": "A proposed custody rule would require an agreement that clarifies each customer's claim to bitcoin held by brokers. The excerpt indicates the coins still held would determine what the pool can return.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-held-at-us-brokers-could-get-stronger-legal-protections-in-bankruptcy-cases/",
+      "published": "2026-12-10T01:10:08.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-broker-custody-pool.webp",
+      "sourceTitle": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases"
+    },
+    {
+      "id": "bcb8fac00b424205",
+      "headline": "SEC Reportedly Closed Probe Into Trump-Linked World Liberty Financial",
+      "summary": "Agency records obtained by POGO Investigates reportedly show the SEC shut a previously unknown inquiry into World Liberty Financial about a month after the inauguration. The move came amid ethics scrutiny and a wider pullback in crypto enforcement.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/sec-quietly-closed-inquiry-trump-linked-world-liberty-financial-report/",
+      "published": "2026-12-10T00:35:00.000Z",
+      "image": "https://static.news.bitcoin.com/SEC%20Quietly%20Closed%20Inquiry%20Into%20Trump-Linked%20World%20Liberty%20Financial.webp",
+      "sourceTitle": "SEC Quietly Closed Inquiry Into Trump-Linked World Liberty Financial: Report"
+    },
+    {
+      "id": "58d52175155a8a8b",
+      "headline": "Some House Democrats see room for a revised Clarity Act",
+      "summary": "Several crypto-friendly Democrats in the U.S. House suggest a path forward for the bill, particularly among younger members and if it addresses government ethics concerns.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
+      "published": "2026-12-09T23:37:07.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc4137cfd5d5baa5732f605878d7b22a0a3911bf-6285x4190.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act"
+    },
+    {
+      "id": "1250957c2ecd7e23",
+      "headline": "Broadridge trials tokenized shares for employee shareholders",
+      "summary": "Fintech firm Broadridge is running a pilot that lets employee shareholders tokenize their stock. The company plans to expand the pilot to all registered shareholders, with holders keeping ownership and voting rights.",
+      "category": "Tech",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-09T23:10:25.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png",
+      "sourceTitle": "Broadridge pilots stock tokenization for employee shareholders"
+    },
     {
       "id": "ece0530499a3b030",
       "headline": "Sui Turns On Quantum-Resistant Transaction Signatures",
@@ -1215,54 +1263,6 @@
       "published": "2026-11-27T17:30:26.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-price-nov27-2026.png",
       "sourceTitle": "Bitcoin’s Thanksgiving Rally Unravels as $7B Options Expiry Rocks Markets"
-    },
-    {
-      "id": "b6284cf3d468037e",
-      "headline": "Russia's VTB Lets Qualified Investors Trade Crypto",
-      "summary": "Russian state-linked bank VTB is launching crypto trading for qualified investors, starting with trades made outside an exchange. Clients must pass a knowledge test and hold crypto in a separate account the bank manages.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/russia-s-vtb-opens-crypto-trading-for-qualified-investors",
-      "published": "2026-11-27T17:23:47.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/902763271e2335cdda32463ffacda9dbac566084-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Russia’s VTB Opens Crypto Trading for Qualified Investors"
-    },
-    {
-      "id": "fd0585f383189176",
-      "headline": "EU banking watchdog urges safeguards for crypto firms using DeFi lending",
-      "summary": "The European banking regulator has renewed its call for crypto firms that direct customers into decentralized lending to have safeguards assessed. The article also reports that USDT leads borrowing on several DeFi protocols reviewed.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-watchdog/",
-      "published": "2026-11-27T04:20:14.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/tether-lending-snapshot-film.webp",
-      "sourceTitle": "USDT leads borrowing on four of six DeFi protocols examined by Europe’s banking watchdog"
-    },
-    {
-      "id": "40ed4bed44401f6e",
-      "headline": "Asian nations plan working group on digital payments and crypto rules",
-      "summary": "China, Japan, South Korea and ASEAN have decided to form a working group focused on digital payments and crypto regulation. The move follows a May meeting in Uzbekistan, where cross-border digital payments were identified as a new area of cooperation.",
-      "category": "Asia",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
-      "published": "2026-11-27T04:18:40.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/ASEAN-plus-three-crop-scaled.jpg",
-      "sourceTitle": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation"
-    },
-    {
-      "id": "def5d40c7ce8387a",
-      "headline": "Bluefin Plans to Close Sui Perpetual Futures Platform in December",
-      "summary": "Bluefin has told traders to close their positions before 4 p.m. ET on December 4. Per DefiLlama's 30-day data, rivals Aftermath Finance and DipCoin handled more Sui perpetuals volume than Bluefin.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/bluefin-to-shut-down-perpetual-futures-on-sui-dec-4",
-      "published": "2026-11-27T03:02:07.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/76b1ec6c8ad262989b6596a762ab9599f711448d-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Bluefin to Shut Down Perpetual Futures on Sui Dec. 4"
     }
   ]
 }
