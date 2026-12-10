@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-10T01:24:14.810Z",
+  "updated": "2026-12-10T10:59:55.261Z",
   "skipped": [
+    "714c0560e3235ef3",
+    "d8adebec362f6c98",
+    "4ce82607ece23ab5",
+    "c15800fa2bae0028",
     "9ecff1c323610f51",
     "7d986806a2c5eedf",
     "3b5bcf61f7669829",
@@ -296,13 +300,57 @@
     "f3ec3fed8c8cc2c8",
     "abbdb0d274fded59",
     "d4f7e3373c333e48",
-    "c8257561fda9594e",
-    "1d0a2f7dc5494e74",
-    "b6317eb46e457af7",
-    "c85589ecbcda8a9c",
-    "29764196e0cab575"
+    "c8257561fda9594e"
   ],
   "items": [
+    {
+      "id": "0d2d9d2b508b1c8e",
+      "headline": "Bitget to refund ACE holders after bridge hack",
+      "summary": "Bitget plans to swap eligible pre-hack balances one-to-one and refund eligible later purchases in USDT. Its notice also sets two times for the final balance check.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/cefi/bitget-plans-ace-refunds-and-delisting-after-bridge-hack",
+      "published": "2026-12-10T10:12:14.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e384b497fc5be856ccd5b00f72ec52a13ecf82f8-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Bitget Plans ACE Refunds and Delisting After Bridge Hack"
+    },
+    {
+      "id": "22be55c0375e54b7",
+      "headline": "EU lawmakers agree framework for digital euro, eyeing 2027 pilot",
+      "summary": "The European Parliament and Council have reached agreement on a legal framework for creating a digital euro. The deal is described as paving the way for a pilot planned for 2027.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+      "published": "2026-12-10T10:09:13.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/EU-getty-crop.png",
+      "sourceTitle": "EU institutions reach digital euro deal, paving way for 2027 pilot"
+    },
+    {
+      "id": "64b65573515b64c3",
+      "headline": "EU lawmakers agree on digital euro holding limits and fees",
+      "summary": "EU Council and Parliament negotiators have reached a deal on how digital euro holding limits and payment processing fees will be set. Formal legislative approval is still pending.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-10T09:54:53.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg",
+      "sourceTitle": "EU Council and Parliament reach agreement on digital euro rules"
+    },
+    {
+      "id": "e36fc2f5b93fdda8",
+      "headline": "Hong Kong approves crypto tax relief for private funds and family offices",
+      "summary": "A new bill in Hong Kong extends existing tax exemptions to profits from qualifying crypto investments made by eligible private funds and family offices.",
+      "category": "Asia",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+      "published": "2026-12-10T09:37:13.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg",
+      "sourceTitle": "Hong Kong passes crypto tax break bill for private funds and family offices"
+    },
     {
       "id": "83b8e474e3f4481f",
       "headline": "Bitcoin held by US brokers may gain stronger bankruptcy protections",
@@ -1215,54 +1263,6 @@
       "published": "2026-11-27T18:53:55.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/ec00a7b0a440d548997be169e8f8b16155d62907-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "New Paper Claims Theoretical Shortcut for Bitcoin Key Math"
-    },
-    {
-      "id": "a0597c6d6aca8dd2",
-      "headline": "Spain Lets Authorities Freeze Crypto Accounts Without Court Sign-Off",
-      "summary": "Spain has passed a new law that lets authorities block crypto transactions for up to 10 days. The measure is intended to strengthen financial oversight.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/regulation-and-legal/spain-moves-freeze-crypto-accounts-without-court-approval/",
-      "published": "2026-11-27T18:45:33.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/spains-decree.jpg",
-      "sourceTitle": "Spain Moves to Freeze Crypto Accounts Without Need for Court Approval"
-    },
-    {
-      "id": "8dc1f076e45c0302",
-      "headline": "Large Bitcoin options expiry settles amid traders' downside hedging",
-      "summary": "A major Bitcoin options expiry this month has settled, as traders increasingly seek protection against further losses. Some are hedging against a possible fall to $40,000 before year-end.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-      "published": "2026-11-27T18:16:03.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
-      "sourceTitle": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means"
-    },
-    {
-      "id": "4ff74dbbccd96ef2",
-      "headline": "CryptoQuant links bitcoin recovery to rising USDT supply",
-      "summary": "CryptoQuant says a sustained bitcoin price recovery would require stablecoin tether (USDT) supply to grow again. The excerpt gives no further data or detail.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-      "published": "2026-11-27T18:13:45.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2090417937.jpg",
-      "sourceTitle": "CryptoQuant says bitcoin price recovery needs USDT supply growth"
-    },
-    {
-      "id": "a1c185608704c881",
-      "headline": "Bitcoin slides below $60K as large options expiry hits",
-      "summary": "Bitcoin fell under $60,000 as about $7 billion in options contracts expired, while November ETF outflows exceeded $5 billion. Experts cautioned that downside risks could linger.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/",
-      "published": "2026-11-27T17:30:26.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-price-nov27-2026.png",
-      "sourceTitle": "Bitcoin’s Thanksgiving Rally Unravels as $7B Options Expiry Rocks Markets"
     }
   ]
 }
