@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-11T04:17:54.765Z",
+  "updated": "2026-12-11T11:53:16.576Z",
   "skipped": [
+    "186cb0a28e565a6b",
+    "5b483f24730660a0",
     "f6795d9d8b49b985",
     "dd7bf4f885a4ddd2",
     "69f334cd1765372d",
@@ -298,9 +300,7 @@
     "079289e03ca8c32d",
     "96ef9c57adf76cc1",
     "935c44596db4b759",
-    "9419c0100735e66c",
-    "be0bc9450e39edc3",
-    "c17a642187d42261"
+    "9419c0100735e66c"
   ],
   "items": [
     {
@@ -314,6 +314,90 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "ded64004acfe27b1",
+      "headline": "GENIUS Act may open an unexpected path for stablecoin-issuing banks",
+      "summary": "A rule under the GENIUS Act reportedly keeps some subsidiary exposures out of asset measures and lets supervisors step in if banks try to inflate their ratios.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
+      "published": "2026-12-11T11:50:20.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bank-capital-asset-measurement.webp",
+      "sourceTitle": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins"
+    },
+    {
+      "id": "cd93bd8aa8fa6290",
+      "headline": "Three long-dormant Ethereum wallets move roughly $133 million in ETH",
+      "summary": "Three Ethereum addresses that had been inactive for over a decade transferred more than 90,000 ETH, valued at about $133 million. The excerpt is brief and does not say where the funds went.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "published": "2026-12-11T11:45:59.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg",
+      "sourceTitle": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
+    },
+    {
+      "id": "5437e1ce14d6cc34",
+      "headline": "Bank of England Plans to Accept Digital Gilt as Collateral",
+      "summary": "The Bank of England intends to accept the DIGIT digital gilt as collateral. The UK Treasury is aiming for a debut in the first quarter of 2027, with eligibility depending on timing and operational readiness.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral",
+      "published": "2026-12-11T11:44:12.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/712b9dcfda432c95cc1dd3e5a43ab6e6b94d28e1-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Bank of England Aims to Accept Digital Gilt as Collateral"
+    },
+    {
+      "id": "4dffbcc873802e18",
+      "headline": "Baltimore sues two Bitcoin ATM operators over scam protections",
+      "summary": "Baltimore alleges that Bitstop and Express BTM did not do enough to prevent scams at their crypto kiosks. Other cities and states are also moving to restrict or ban such machines.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "published": "2026-12-11T11:35:15.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-bitcoin-atm-cropped-gID_7.png",
+      "sourceTitle": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads"
+    },
+    {
+      "id": "0ab06da787ed0298",
+      "headline": "TokenLogic proposes GHO stability module for Aave V4",
+      "summary": "TokenLogic has proposed a plan that would add new USDC backing to Aave V4's Ethereum lending pool and lower the V3 redemption fee to 0.14%.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/tokenlogic-proposes-gho-stability-module-for-aave-v4",
+      "published": "2026-12-11T11:18:31.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/dd80471409f2a461362752c63ee58a81f9a15e81-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "TokenLogic Proposes GHO Stability Module for Aave V4"
+    },
+    {
+      "id": "80e598c9a0b48933",
+      "headline": "THORChain proposal would let nodes reject illicit-linked wallets",
+      "summary": "A proposal would allow THORChain node operators to screen wallets tied to illicit activity without altering consensus rules. Doing so, however, could lower their rewards.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-11T11:08:00.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
+      "sourceTitle": "THORChain proposal offers nodes a way to turn away illicit funds"
+    },
+    {
+      "id": "1bd3d377f094c061",
+      "headline": "Binance's EU exit highlights an unintended MiCA side effect",
+      "summary": "French lawmakers have proposed prison terms for certain anonymized crypto transactions. The move comes as Binance winds down its European operations, raising questions about investigators' access to alerts and exchange records.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
+      "published": "2026-12-11T10:30:36.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/binance-europe-information-gap.webp",
+      "sourceTitle": "Binance’s European withdrawal exposes an unintended consequence of MiCA"
     },
     {
       "id": "24600cedfc80a161",
@@ -1179,90 +1263,6 @@
       "published": "2026-11-28T15:10:53.000Z",
       "image": "https://assets.beincrypto.com/img/XDRknxUggeSrbZuKvqNR2RUXqHc=/smart/16930e75f64345eab274f7a0d31db292",
       "sourceTitle": "World Liberty Financial Blames Binance for Its 50% Crash Overnight"
-    },
-    {
-      "id": "e4d94c07fed09481",
-      "headline": "Low-cost Bitcoin ETF put option seen as crash protection",
-      "summary": "A March put option on the iShares Bitcoin ETF (IBIT) was priced at about 12 cents and offers a hedge against severe downside in the fund. The excerpt also raises an unclear question about AI-driven risks to Bitcoin's signature.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/",
-      "published": "2026-11-28T14:40:50.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-options-risk-gauge.webp",
-      "sourceTitle": "What a 12-cent Bitcoin ETF option reveals about crash protection"
-    },
-    {
-      "id": "4a4d55a3d4c2a6cd",
-      "headline": "Binance resumes withdrawals after October suspension; some users may still be blocked",
-      "summary": "Binance said it lifted its October withdrawal suspension on November 26. Customers may still run into network maintenance or account restrictions.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-still-be-blocked/",
-      "published": "2026-11-28T02:10:31.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-binance-open-gate.webp",
-      "sourceTitle": "Binance withdrawals are back after October’s hack and here’s why yours might still be blocked"
-    },
-    {
-      "id": "d12deef773925027",
-      "headline": "Israeli bank lets clients buy Bitcoin with 2% fees each way",
-      "summary": "An Israeli bank's app allows customers to buy Bitcoin but blocks transfers to outside wallets and institutions. Each purchase or sale carries a 2% charge.",
-      "category": "Asia",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
-      "published": "2026-11-28T00:50:45.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/01-discount-bitcoin-trading-counter.webp",
-      "sourceTitle": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out"
-    },
-    {
-      "id": "d98d097b7cbb62eb",
-      "headline": "Anza Calls for Prompt Agave Upgrade on Solana Mainnet",
-      "summary": "Anza said Solana's clusters are operating normally. Jito-Solana and Harmonic have released builds based on Agave v4.4.2.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/anza-urges-immediate-agave-upgrade-on-solana-mainnet",
-      "published": "2026-11-27T23:37:39.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9cfcd6d843239150b14064cd82d07794be060c89-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Anza Urges Immediate Agave Upgrade on Solana Mainnet"
-    },
-    {
-      "id": "6daa225658489dfe",
-      "headline": "Sanctioned Russian Bank VTB Begins Selling Bitcoin to Clients",
-      "summary": "VTB, a Russian bank that the US has blacklisted over Iran, is now selling Bitcoin. The report also covers who can buy and which coins the US can freeze.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/us-blacklisted-vtb-iran-sells-bitcoin/",
-      "published": "2026-11-27T23:00:00.000Z",
-      "image": "https://assets.beincrypto.com/img/LVmKjy3aLJ-weBmFsAxSELjHvSw=/smart/e0d01c766b4f4e87881f6bc3f4969c6f",
-      "sourceTitle": "America Blacklisted VTB Over Iran. Now Russia's No. 2 Bank Sells Bitcoin"
-    },
-    {
-      "id": "0b63d9afd35cd751",
-      "headline": "Injective asks SEC to allow on-chain order books for tokenized stocks",
-      "summary": "Injective has called on the U.S. Securities and Exchange Commission to widen its exemptions for tokenized stock trading so they cover on-chain order books.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/regulation-and-legal/injective-urges-sec-open-tokenized-stock-trading-order-books/",
-      "published": "2026-11-27T22:40:46.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/sec-5.jpg",
-      "sourceTitle": "Injective Urges SEC to Open Tokenized Stock Trading to Order Books"
-    },
-    {
-      "id": "dc5658eb878e674a",
-      "headline": "Bitcoin Trades Below Popular Long-Term Models, Raising Bear Market Concerns",
-      "summary": "Bitcoin is currently priced under several widely followed long-term valuation models. It has also broken historical support levels that once signaled recoveries from past downturns.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-      "published": "2026-11-27T19:46:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg",
-      "sourceTitle": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different"
     }
   ]
 }
