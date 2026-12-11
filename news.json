@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-10T10:59:55.261Z",
+  "updated": "2026-12-11T04:17:54.765Z",
   "skipped": [
+    "f6795d9d8b49b985",
+    "dd7bf4f885a4ddd2",
+    "69f334cd1765372d",
+    "60e778ccdb72bb15",
     "714c0560e3235ef3",
     "d8adebec362f6c98",
     "4ce82607ece23ab5",
@@ -296,13 +300,45 @@
     "935c44596db4b759",
     "9419c0100735e66c",
     "be0bc9450e39edc3",
-    "c17a642187d42261",
-    "f3ec3fed8c8cc2c8",
-    "abbdb0d274fded59",
-    "d4f7e3373c333e48",
-    "c8257561fda9594e"
+    "c17a642187d42261"
   ],
   "items": [
+    {
+      "id": "f893b742fd7c88c5",
+      "headline": "Mosta Expands Stablecoin Business Cards to 160 Countries via Reap",
+      "summary": "Mosta is extending its stablecoin business cards to 160 countries, using a network that Kraken's parent Payward acquired this year. The firm will also help design cards for AI agents.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+      "published": "2026-12-16T15:00:00.000Z",
+      "image": "",
+      "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "24600cedfc80a161",
+      "headline": "Washington judge sides with Coinbase in staking dispute",
+      "summary": "A Washington judge ruled that Coinbase's staking service is not a security under state law. Either party may ask the state's financial regulator to review the decision.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case",
+      "published": "2026-12-11T03:15:42.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d4b1b5e02074ea955e94142f39b9d03b516a90e4-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Washington Judge Rules for Coinbase in Staking Case"
+    },
+    {
+      "id": "768326ac33cfea90",
+      "headline": "Coinbase's Bitcoin quantum security plan may spur large on-chain moves",
+      "summary": "Coinbase's plan to use single-use keys could lead to big on-chain transfers in coming weeks, according to the report. The exchange is aiming for broader protections by the end of February.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+      "published": "2026-12-11T03:10:15.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-single-use-seal.webp",
+      "sourceTitle": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks"
+    },
     {
       "id": "0d2d9d2b508b1c8e",
       "headline": "Bitget to refund ACE holders after bridge hack",
@@ -1227,42 +1263,6 @@
       "published": "2026-11-27T19:46:02.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg",
       "sourceTitle": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different"
-    },
-    {
-      "id": "d4143ffbbc5581cf",
-      "headline": "Bitcoin's Macro Backdrop Shifts Ahead of 2027",
-      "summary": "Bitcoin began 2026 expecting easier borrowing and better liquidity, but markets now anticipate US interest rates rising to 4.50%–4.75% by June 2027. Analysts at BloFin Research say this could keep pressure on the asset.",
-      "category": "Markets",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-macro-trend-analysis-2027/",
-      "published": "2026-11-27T19:33:26.000Z",
-      "image": "https://assets.beincrypto.com/img/61FMlmFszyPoZ42vqrnn55rSOI8=/smart/a74eb40c0ea84234854799c85ca04d07",
-      "sourceTitle": "How Bitcoin’s Macro Trend Changed in 2026"
-    },
-    {
-      "id": "64f18ce021344c93",
-      "headline": "Large Bitcoin holders keep buying despite thinner profit margins",
-      "summary": "Data from CryptoQuant indicates Bitcoin whales are departing from their usual fourth-quarter selling behaviour during a market slump.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-27T19:23:00.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EZRZTWET1C6FPBGDJZHHK2/diamond-encased-bitcoins.png",
-      "sourceTitle": "Bitcoin whales pile into BTC despite shrinking profit cushion"
-    },
-    {
-      "id": "ac8647f0d899bdcd",
-      "headline": "Paper Suggests Theoretical Shortcut for Bitcoin Key Math",
-      "summary": "A new paper claims a theoretical shortcut relating to Bitcoin key cryptography, based on a construction still under review. Ledger's Charles Guillemet and Blockstream's Adam Back see no practical shortcut for 256-bit keys.",
-      "category": "Tech",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/new-paper-claims-theoretical-shortcut-for-bitcoin-key-math",
-      "published": "2026-11-27T18:53:55.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ec00a7b0a440d548997be169e8f8b16155d62907-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "New Paper Claims Theoretical Shortcut for Bitcoin Key Math"
     }
   ]
 }
