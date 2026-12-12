@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-12T04:03:57.615Z",
+  "updated": "2026-12-12T12:05:03.686Z",
   "skipped": [
+    "5b7147a0351446d1",
     "d19f810f34921095",
     "a4d82216f74a1f65",
     "56e5c88de4b790a9",
@@ -299,8 +300,7 @@
     "ab029f0bf856df8e",
     "9ffe187828fb46f1",
     "0c068367e968bd1f",
-    "d6dcb6a35a628611",
-    "cfea89506bd0d504"
+    "d6dcb6a35a628611"
   ],
   "items": [
     {
@@ -314,6 +314,18 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "1c880485eeea2a00",
+      "headline": "Trump Media moves 150 BTC to Binance as wallet declines",
+      "summary": "Trump Media transferred another 150 BTC to Binance on December 11, one week after a similar deposit. Its main wallet has reportedly fallen about 39% since December 3.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/",
+      "published": "2026-12-12T12:00:00.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/report-congressional-democrats-target-trumps-lucrative-crypto-ventures.png",
+      "sourceTitle": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%"
     },
     {
       "id": "c5c4152de0e54238",
@@ -1251,18 +1263,6 @@
       "published": "2026-11-29T01:14:44.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/0c6d08275ac42a3c6d8ee18023c419b257a5ac15-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "SKY Erases Its Three-Hour Rally on Coinbase and Gate"
-    },
-    {
-      "id": "d37ced7fa5a71e8c",
-      "headline": "Ukraine passes crypto tax bill, stablecoin recipient rules unclear",
-      "summary": "Ukraine has passed a bill that would tax annual crypto gains and place providers under oversight. How the rules apply to stablecoin recipients remains unclear.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/",
-      "published": "2026-11-28T23:30:29.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil.webp",
-      "sourceTitle": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients"
     }
   ]
 }
