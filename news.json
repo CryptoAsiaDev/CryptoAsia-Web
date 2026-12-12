@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11T11:53:16.576Z",
+  "updated": "2026-12-12T04:03:57.615Z",
   "skipped": [
+    "d19f810f34921095",
+    "a4d82216f74a1f65",
+    "56e5c88de4b790a9",
+    "4a91033471cdbe3f",
+    "b40fb13f75eb1ffc",
+    "80ddf7336b521592",
+    "85d3650742cfeb81",
     "186cb0a28e565a6b",
     "5b483f24730660a0",
     "f6795d9d8b49b985",
@@ -293,14 +300,7 @@
     "9ffe187828fb46f1",
     "0c068367e968bd1f",
     "d6dcb6a35a628611",
-    "cfea89506bd0d504",
-    "d43714e1aa2ebc0c",
-    "59f7828ebda20800",
-    "e593e64074adb272",
-    "079289e03ca8c32d",
-    "96ef9c57adf76cc1",
-    "935c44596db4b759",
-    "9419c0100735e66c"
+    "cfea89506bd0d504"
   ],
   "items": [
     {
@@ -314,6 +314,42 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "c5c4152de0e54238",
+      "headline": "Cboe and Ondo weigh a US venue for tokenized stocks",
+      "summary": "Cboe and Ondo have signed a memorandum to explore a US trading venue for tokenized stocks. The plan also covers tokenizing Cboe-listed stocks and ETFs for eligible overseas investors, and no launch date was announced.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+      "published": "2026-12-12T02:50:49.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/dd59f7a3972cef26026a39071e6e474937fc0b51-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Cboe and Ondo Explore US Venue for Tokenized Stocks"
+    },
+    {
+      "id": "d49a7573ef4d6e25",
+      "headline": "Baltimore Sues Two Bitcoin ATM Operators Over Alleged Scam Proceeds",
+      "summary": "Baltimore officials filed suit against Bitstop and Express BTM after a two-year probe reportedly found at least 45% of cash deposited into Bitstop kiosks was linked to fraud.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/",
+      "published": "2026-12-12T01:15:00.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/07/coinatmradar-data-shows-global-crypto-atms-crash-from-38708-down-to-27945-machines-768x432.png",
+      "sourceTitle": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits"
+    },
+    {
+      "id": "d1acba9f6e1b75ca",
+      "headline": "XRP lending rates may climb even without rising loan demand",
+      "summary": "An Ethereum lending market is cited as a benchmark for how new borrowing could push up rates on loans backed by wrapped XRP. The piece suggests costs could increase even if demand stops growing.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+      "published": "2026-12-12T00:40:40.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-xrp-liquidity-reservoir.webp",
+      "sourceTitle": "XRP borrowing costs could rise even if demand for new loans stops growing"
     },
     {
       "id": "ded64004acfe27b1",
@@ -1227,42 +1263,6 @@
       "published": "2026-11-28T23:30:29.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil.webp",
       "sourceTitle": "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients"
-    },
-    {
-      "id": "2131d4eae239416d",
-      "headline": "Bank of Japan Studies Linking Stablecoins to Traditional Banking",
-      "summary": "Japan's central bank is examining how blockchain-based money could work alongside conventional payment systems. Officials are weighing stablecoin risks against possible faster settlement between banks.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "published": "2026-11-28T17:01:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg",
-      "sourceTitle": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
-    },
-    {
-      "id": "5ffd8be852e090a8",
-      "headline": "Large Share of Bitcoin Supply Now Trades Below Cost Basis",
-      "summary": "Reports say about 11.1 million BTC are trading below their cost basis, a level described as historic for losses on the network. The figures come from a Kriptofoni report.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Google News: NFT",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93RHhXdUhXUVItemE3NlpYQ3lXbHd6MWRGeEZHV0lnbThUajg4RDhWanVCQ3VUOTVTcEhXV2duWWN2NFUwT3Zoc3kyM1dJcUsxQWgtd3h2WUZBYjJ6T2RTWXpOWFZEMXJEaXRraEJfR2dLcGhhUzdj?oc=5",
-      "published": "2026-11-28T15:22:00.000Z",
-      "image": "https://www.kriptofoni.com/crop/16x9/uploads/2026/11/bitcoin-hits-historic-loss-levels-as-11-1-million-btc-trade-below-their-cost-bas.webp",
-      "sourceTitle": "Bitcoin Hits Historic Loss Levels as 11.1 Million BTC Trade Below Their Cost Basis - Kriptofoni"
-    },
-    {
-      "id": "49ca6834659f3ce5",
-      "headline": "World Liberty Blames Binance for WLFI Futures Trader Losses",
-      "summary": "World Liberty says Binance is responsible for losses traders suffered on WLFI futures. Justin Sun has called on exchanges to delist WLFI and USD1.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/world-liberty-blames-binance-wlfi-delist/",
-      "published": "2026-11-28T15:10:53.000Z",
-      "image": "https://assets.beincrypto.com/img/XDRknxUggeSrbZuKvqNR2RUXqHc=/smart/16930e75f64345eab274f7a0d31db292",
-      "sourceTitle": "World Liberty Financial Blames Binance for Its 50% Crash Overnight"
     }
   ]
 }
