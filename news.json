@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:05:03.686Z",
+  "updated": "2026-12-13T02:41:07.709Z",
   "skipped": [
     "5b7147a0351446d1",
     "d19f810f34921095",
@@ -314,6 +314,54 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "d1ac3475e59576b5",
+      "headline": "Over 6,300 Bitcoin Ordinals inscriptions shifted from 109 wallets",
+      "summary": "More than 6,300 Ordinals inscriptions were moved out of 109 wallets, according to a TokenPost report. The excerpt gives no further detail on the cause or destination of the transfers.",
+      "category": "Ordinals",
+      "chain": "Bitcoin",
+      "source": "Google News: Ordinals",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a2liT0Y0WFBBcDRvcGQtNXE2WTVVNWYtYzUyT3pGSEQ0a09wRWVWcFpwa3o3UGJETnplTU9HMWpPd0RtTTk1RWhQUzd6SGo4S3dwTXpoTUVuLXc?oc=5",
+      "published": "2026-12-13T01:29:00.000Z",
+      "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/129faf3167cdfdde15f8af7115f3002c83f8f0aa1c6d5501ea2d63d8f50a6a98.webp",
+      "sourceTitle": "More Than 6,300 Bitcoin Ordinals Inscriptions Moved From 109 Wallets - www.tokenpost.com"
+    },
+    {
+      "id": "dd50cb3dfd32d57f",
+      "headline": "US spot Bitcoin ETFs post weekly net inflows led by Fidelity",
+      "summary": "US spot Bitcoin ETFs recorded net inflows for the week, with Fidelity's fund drawing the largest share. Two days of outflows reduced the group's weekly total, and BlackRock's Friday outflow offset gains from other funds midweek.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+      "published": "2026-12-12T23:10:21.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/fidelity-bitcoin-keystone.webp",
+      "sourceTitle": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million"
+    },
+    {
+      "id": "3fb51086f2240e71",
+      "headline": "XRP still far below record high as traders bet on weakness",
+      "summary": "XRP is trading about 78.5% under its all-time peak, and traders on Kalshi and Polymarket give low odds of a significant price rebound through 2027.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/xrps-78-fall-from-record-high-has-traders-betting-on-more-pain/",
+      "published": "2026-12-12T22:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/XRP%E2%80%99s%2078%25%20Fall%20From%20Record%20High%20Has%20Traders%20Betting%20on%20More%20Pain.webp",
+      "sourceTitle": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain"
+    },
+    {
+      "id": "fac49df260fc2985",
+      "headline": "Bitcoin Mining Difficulty Drops 7.18% After Hashprice Low",
+      "summary": "Bitcoin's mining difficulty fell 7.18% following a retarget that slightly more than reversed a November 27 increase. The adjustment raises expected mining revenue per unit of computing power by 7.73%, assuming prices and block rewards stay unchanged.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
+      "published": "2026-12-12T20:49:00.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+      "sourceTitle": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low"
     },
     {
       "id": "1c880485eeea2a00",
@@ -1215,54 +1263,6 @@
       "published": "2026-11-30T02:29:00.000Z",
       "image": "https://assets.beincrypto.com/img/dbBxAoaEfIr2BWxBu7I6yLajGlM=/smart/f73a0801eda24b70bbf0e372dd64a686",
       "sourceTitle": "Hoskinson Warns Crypto of 2027 Probes Over Trump's ‘Unending Graft and Corruption'"
-    },
-    {
-      "id": "f6f9d10a8a667bad",
-      "headline": "Franklin Templeton to add HYPE token to crypto index ETF",
-      "summary": "Franklin Templeton plans to include Hyperliquid (HYPE) in its crypto index ETF on Dec. 1, bringing the fund to eight digital assets.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/finance/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf/",
-      "published": "2026-11-30T01:40:27.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/1-8-trillion-asset-manager-franklin-templeton-adds-hype-to-crypto-etf.png",
-      "sourceTitle": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF"
-    },
-    {
-      "id": "55759c869e099db6",
-      "headline": "Bitcoin ETFs Post Record Monthly Outflows in November",
-      "summary": "U.S. spot Bitcoin ETFs have lost roughly $5.5 billion in November, passing June's previous record. The outflows extended to an eighth consecutive day on Friday.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "published": "2026-11-29T17:01:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
-      "sourceTitle": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
-    },
-    {
-      "id": "3002bef5e7a4620e",
-      "headline": "Binance Swaps 7,500 BTC From Emergency Fund for $500M USDC",
-      "summary": "Binance is moving 7,500 bitcoin from its emergency fund to its corporate treasury, replacing it with 500 million USDC. The excerpt was cut off before the exchange's stated reason.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/exchanges/binance-moves-7500-bitcoin-out-of-emergency-fund-in-500m-usdc-swap/",
-      "published": "2026-11-29T01:30:50.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-suspending-crypto-services-in-eu-markets-mica.jpg",
-      "sourceTitle": "Binance Moves 7,500 Bitcoin Out of Emergency Fund in $500M USDC Swap"
-    },
-    {
-      "id": "deb443f8b7967552",
-      "headline": "SKY token gives up three-hour rally on Coinbase and Gate",
-      "summary": "Sky's governance token dropped about 11% over 24 hours on Coinbase, falling further than Ethena's token and bitcoin. Its lending app still showed no cash available for direct withdrawals.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/tokens/sky-erases-its-three-hour-rally-on-coinbase-and-gate",
-      "published": "2026-11-29T01:14:44.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0c6d08275ac42a3c6d8ee18023c419b257a5ac15-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "SKY Erases Its Three-Hour Rally on Coinbase and Gate"
     }
   ]
 }
