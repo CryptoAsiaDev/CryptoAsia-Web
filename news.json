@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-13T02:41:07.709Z",
+  "updated": "2026-12-13T09:52:45.194Z",
   "skipped": [
+    "0f362c46f01392a6",
+    "51f576b92b9f3625",
+    "78f0396e70b01bb5",
     "5b7147a0351446d1",
     "d19f810f34921095",
     "a4d82216f74a1f65",
@@ -297,10 +300,7 @@
     "4ef3fdcfc2316900",
     "143fde08ebd4a0c0",
     "6d26752366d671d4",
-    "ab029f0bf856df8e",
-    "9ffe187828fb46f1",
-    "0c068367e968bd1f",
-    "d6dcb6a35a628611"
+    "ab029f0bf856df8e"
   ],
   "items": [
     {
@@ -314,6 +314,42 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "57c28fb10b7fcebc",
+      "headline": "Are airdrops still a way to earn money?",
+      "summary": "An article asks whether users can still profit from crypto airdrops. The excerpt is brief and gives no further detail.",
+      "category": "Airdrops",
+      "chain": "",
+      "source": "Google News: airdrops",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWlSaVRweVJndThoTVpYNUFiaDJ5UVNGZ1hNb0g0bE1RODRObnNhTE5SNkxLRzVVRGNIUmNhMnU1X1RfVXU2ZUlCVVVzYnhxQzVjM1NVLUFXeE4tMWdOSXE0SGpobXo4OVdHYzlUN0p2bVBVNlYzbmhXd2dzQTk3MDBR?oc=5",
+      "published": "2026-12-13T07:05:35.000Z",
+      "image": "",
+      "sourceTitle": "Chasing easy money: Can you still make money from airdrops? - Traders Union"
+    },
+    {
+      "id": "e0e1625794dcd57d",
+      "headline": "Russian fintech A7 reportedly received $10.4 billion in USDT",
+      "summary": "According to a Financial Times report, six months of USDT inflows were traced to wallets controlled by the Russian fintech A7. The report also says Tether froze six of the 169 wallets it identified.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+      "published": "2026-12-13T06:52:24.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b5af58c9a94210d1f4d682d025dfb9f643a519c-2048x1152.webp?fm=webp&q=85",
+      "sourceTitle": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says"
+    },
+    {
+      "id": "bdfe1eae8ad22ddc",
+      "headline": "Ethereum validator exit queue swells to about $2.2B",
+      "summary": "Ethereum's staking exit queue is nearing 1.5 million ETH, valued at roughly $2.2 billion. Validator withdrawal requests have risen 186% over just 10 days.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/",
+      "published": "2026-12-13T04:45:00.000Z",
+      "image": "https://static.news.bitcoin.com/Ethereum%E2%80%99s%20%242.2B%20Staking%20Exodus%20Leaves%20Validators%20Waiting%2027%20Days.webp",
+      "sourceTitle": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days"
     },
     {
       "id": "d1ac3475e59576b5",
@@ -1227,42 +1263,6 @@
       "published": "2026-11-30T23:14:31.000Z",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "sourceTitle": "U.S. Senate committee advances CFTC nominees to final vote"
-    },
-    {
-      "id": "6c080e3f05cab17c",
-      "headline": "Gate customers face delayed USD1 withdrawals as lending pool runs low",
-      "summary": "Gate had said users could withdraw USD1 a day after requesting it, but the lending pool behind its yield product now has very few tokens left to pay out.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-11-30T22:42:35.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
-      "sourceTitle": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?"
-    },
-    {
-      "id": "c7bf96dcba2226e8",
-      "headline": "XRP Ledger lending upgrade backed by validators, launch possible December 11",
-      "summary": "Validators have supported an XRP Ledger upgrade that would bring fixed-term loans without collateral to the network. The feature could go live as early as December 11.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/xrp-ledger-lending-vote-holds-steady-could-launch-11-days/",
-      "published": "2026-11-30T22:25:58.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/xrp-5.jpg",
-      "sourceTitle": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days"
-    },
-    {
-      "id": "ea393ee17459b3f7",
-      "headline": "Hoskinson warns crypto could face 2027 probes over Trump ties",
-      "summary": "Cardano founder Charles Hoskinson says the crypto sector may come under investigation in 2027 because of its links to Trump, should Democrats gain control of Congress. The excerpt is brief and gives few further details.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/hoskinson-warns-crypto-2027-probes-trump/",
-      "published": "2026-11-30T02:29:00.000Z",
-      "image": "https://assets.beincrypto.com/img/dbBxAoaEfIr2BWxBu7I6yLajGlM=/smart/f73a0801eda24b70bbf0e372dd64a686",
-      "sourceTitle": "Hoskinson Warns Crypto of 2027 Probes Over Trump's ‘Unending Graft and Corruption'"
     }
   ]
 }
