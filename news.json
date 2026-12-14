@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-14T02:24:45.079Z",
+  "updated": "2026-12-14T10:24:25.988Z",
   "skipped": [
+    "4c82349e87ee6311",
+    "52c84d666f6578e4",
+    "d7bbdd92af407241",
     "0cf41c3592122e9b",
     "72c7b45161d7207e",
     "c4a75467f03d6839",
@@ -297,10 +300,7 @@
     "de7588cf8dfe374d",
     "4ce46e7e56958453",
     "0a968f5c4349954b",
-    "7572ff442030be96",
-    "4fe7ab4d868948ad",
-    "ee195a8057dcfa54",
-    "b0367025ba38d88e"
+    "7572ff442030be96"
   ],
   "items": [
     {
@@ -314,6 +314,30 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "23a4a6db5ce837a7",
+      "headline": "Stablecoins Face Questions Over Use in Everyday Payments",
+      "summary": "A European Banking Authority report points to a wide gap between stablecoin transfer volumes and everyday retail payments. It cites estimates of about $400 billion a year in stablecoin retail payments.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/stablecoin-payments-2027-business-finance-ai-agents/",
+      "published": "2026-12-14T09:41:50.000Z",
+      "image": "https://assets.beincrypto.com/img/otzBDKO2bauj90JWlJCnGaP_jrs=/smart/38a83f3af38f40108f77a9ce25f810e7",
+      "sourceTitle": "Are Stablecoins Ready for Everyday Payments? Crypto's 2027 Test"
+    },
+    {
+      "id": "7adc66dd055ff770",
+      "headline": "Bitcoin and gold fell alike after Fed hike; only gold recovered",
+      "summary": "Bitcoin and gold both dropped on the same day after last week's Fed rate hike. Halfway through December, Bitcoin is down about 21% while gold is up about 2%.",
+      "category": "Markets",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/bitcoin-gold-december-fed-rate-hike/",
+      "published": "2026-12-14T09:11:17.000Z",
+      "image": "https://assets.beincrypto.com/img/urr06JH3GJYfiITOAwWaxDqIHn4=/smart/e5a97289604e489c99d76528b1598bb7",
+      "sourceTitle": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December"
     },
     {
       "id": "57c28fb10b7fcebc",
@@ -1240,30 +1264,6 @@
       "published": "2026-11-30T23:36:39.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/a72a988fe0204760e58d2b6baa8e79bc80926722-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes"
-    },
-    {
-      "id": "2c1e0d72d1905a74",
-      "headline": "Researchers Propose Quantum-Resistant Bitcoin Signatures Keeping Wallet Features",
-      "summary": "A new signature scheme could let Bitcoin users monitor funds without exposing spending keys and receive payments more privately. The trade-off is significantly larger transactions on the blockchain.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "published": "2026-11-30T23:26:02.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png",
-      "sourceTitle": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features"
-    },
-    {
-      "id": "4f8eabd04c2e228d",
-      "headline": "Senate panel moves CFTC nominees toward a full floor vote",
-      "summary": "A U.S. Senate committee has advanced two nominees to the Commodity Futures Trading Commission, which currently operates with a single member. The nominees still need a final confirmation vote.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-      "published": "2026-11-30T23:14:31.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "U.S. Senate committee advances CFTC nominees to final vote"
     }
   ]
 }
