@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-15T08:28:14.933Z",
+  "updated": "2026-12-15T16:21:51.340Z",
   "skipped": [
+    "cc9e2919b09f3242",
+    "9f08536a4fd280d9",
+    "ece0fcd489791646",
+    "469907002cb2e506",
     "36ad3a18ad218719",
     "dac8d0eb5bde97d0",
     "b9aa3def08d39104",
@@ -296,11 +300,7 @@
     "a3793609279046d1",
     "f66dacb16a19e10c",
     "6336c16886e2d41a",
-    "4a0a30cca5b53c7b",
-    "5c449ad8a5867a07",
-    "97e3e7265e0674cc",
-    "ee25250be19f5180",
-    "cb7ae592fae477c3"
+    "4a0a30cca5b53c7b"
   ],
   "items": [
     {
@@ -314,6 +314,30 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "45aecc93881778b0",
+      "headline": "Bitcoin supply held at a loss reaches highest level since 2015",
+      "summary": "Research firm K33 says about 60.7% of bitcoin's circulating supply is now held at a loss, the largest share since 2015. The figure comes as bitcoin gave back its first weekly gain since October.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+      "published": "2026-12-15T16:05:02.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
+      "sourceTitle": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October"
+    },
+    {
+      "id": "ec6f7954dfce2e36",
+      "headline": "BoE keeps £40 billion stablecoin cap in final UK framework",
+      "summary": "The Bank of England has kept its £40 billion cap on stablecoin issuance in its final framework. The rules also include strict reserve and redemption requirements.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+      "published": "2026-12-15T15:10:47.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
+      "sourceTitle": "Bank of England keeps £40 billion cap in final UK stablecoin framework"
     },
     {
       "id": "88522bec31b164ff",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-01T10:46:47.000Z",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "sourceTitle": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months"
-    },
-    {
-      "id": "de98eff17c9479a2",
-      "headline": "Solana's Agave 4.5 Marks Six Account-Scan Calls as Deprecated",
-      "summary": "Six account-scan calls remain functional in Agave 4.5 but are now deprecated. Anza is advising RPC operators to shift clients to indexers ahead of their planned removal in Agave 5.0.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/infrastructure/solana-s-agave-4-5-deprecates-six-account-scan-calls",
-      "published": "2026-12-01T10:03:18.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/99c7f2feef5d13b1cb05d5f164f8f0337d3eb7c6-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Solana’s Agave 4.5 Deprecates Six Account-Scan Calls"
-    },
-    {
-      "id": "aefb73e44570dac1",
-      "headline": "Researchers propose post-quantum method for Bitcoin wallet and privacy protection",
-      "summary": "Localhost has put forward a post-quantum signature scheme intended to keep Bitcoin's watch-only wallets and stealth addresses working. The proposal targets protection against future quantum computing threats.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/featured/bitcoins-quantum-future-researchers-propose-way-protect-wallets-privacy/",
-      "published": "2026-11-30T23:40:20.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoins-quantum-future-researchers-propose-new-way-to-protect-wallets-and-privacy.png",
-      "sourceTitle": "Bitcoin’s Quantum Future: Researchers Propose New Way to Protect Wallets and Privacy"
     }
   ]
 }
