@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-16T04:59:02.144Z",
+  "updated": "2026-12-16T10:03:09.361Z",
   "skipped": [
+    "1ac3820d2b1dc9cc",
+    "93456ee0d8fbbe7a",
     "1bb0ca196413ed99",
     "0edc372481751d2d",
     "f3e39e40c4250046",
@@ -298,9 +300,7 @@
     "72d37b1cb6c559f0",
     "6a5dd791c5b3dd1b",
     "82659c70d87a7fe5",
-    "45fbd1ffa657e57c",
-    "8e1115b204757ecf",
-    "463ef8b099206d0b"
+    "45fbd1ffa657e57c"
   ],
   "items": [
     {
@@ -314,6 +314,30 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "da07a642c1c27299",
+      "headline": "Bitcoin benefits from softer inflation and lower Treasury yields",
+      "summary": "Bitcoin recovered ahead of the US producer-price report, though spot buying remains weak. Steadier ETF inflows would be needed to make a sustained rebound more convincing.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
+      "published": "2026-12-16T10:00:09.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder.webp",
+      "sourceTitle": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing"
+    },
+    {
+      "id": "e60b60f39399e118",
+      "headline": "Gemini Ranks 30th Among 55 Exchanges on Live Index",
+      "summary": "Gemini places 30th of 55 crypto exchanges on the BeInCrypto Live Index, trailing names such as Tapbit, Swissquote and CoinW despite its Nasdaq listing.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/gemini-trails-29-crypto-exchanges/",
+      "published": "2026-12-16T09:37:27.000Z",
+      "image": "https://assets.beincrypto.com/img/dRaDcSV2J6Qop_j8nFm5E8E364Q=/smart/80a1dc19ad2949aba9f354a32db7267c",
+      "sourceTitle": "Gemini Trails 29 Crypto Exchanges Despite Its Nasdaq Listing"
     },
     {
       "id": "91922e7ea9608ee5",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-02T16:37:34.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/occ-to-probe-usd1-depeg-as-congress-scrutinizes-world-liberty-charter.png",
       "sourceTitle": "OCC to Probe USD1 Depeg as Congress Scrutinizes World Liberty Charter"
-    },
-    {
-      "id": "9be2c23f7d5c150e",
-      "headline": "Bitcoin ETF outflows approach record streak amid losses",
-      "summary": "US spot Bitcoin ETFs have recorded $4.18 billion in outflows over 10 trading days. Glassnode suggests hedge funds may be exiting positions.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-02T08:32:09.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg",
-      "sourceTitle": "Bitcoin ETF outflow streak nears record as holders face 25% losses"
-    },
-    {
-      "id": "1e5b381108294245",
-      "headline": "Strategy Shares Rise 7% After MSCI Exit; Saylor Cites Buying",
-      "summary": "Strategy's stock climbed 7.3% following its exit from the MSCI index. Michael Saylor said the firm acquired 180,000 BTC this year, while miners produced roughly 150,000.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/mstr-jumps-7-outside-msci-saylor-strategy-180000-btc-miners/",
-      "published": "2026-12-02T08:30:55.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/mstr-price.png",
-      "sourceTitle": "MSTR Jumps 7% Outside MSCI as Saylor Claims Strategy Outbought Miners"
     }
   ]
 }
