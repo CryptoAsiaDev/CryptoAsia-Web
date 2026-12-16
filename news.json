@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-16T10:03:09.361Z",
+  "updated": "2026-12-16T20:13:06.728Z",
   "skipped": [
+    "bc653cfa97800878",
+    "851433d6b8868612",
+    "143024ce022ae019",
+    "faa96aa58c4fb444",
     "1ac3820d2b1dc9cc",
     "93456ee0d8fbbe7a",
     "1bb0ca196413ed99",
@@ -296,13 +300,33 @@
     "f7286dddb6039d3f",
     "aba293e63101a20b",
     "9f6fa91fbbbf6331",
-    "5d159023af52a946",
-    "72d37b1cb6c559f0",
-    "6a5dd791c5b3dd1b",
-    "82659c70d87a7fe5",
-    "45fbd1ffa657e57c"
+    "5d159023af52a946"
   ],
   "items": [
+    {
+      "id": "2e0aef771acb104c",
+      "headline": "Trump family's crypto holdings lose nearly $4 billion in 2026",
+      "summary": "The Trump family's crypto holdings have fallen by almost $4 billion this year, with the WLFI token dropping sharply. Rising borrowing costs and scrutiny of bitcoin transfers were also cited.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/crypto-news/trump-familys-crypto-fortune-down-nearly-4-billion-2026-cnbc/",
+      "published": "2026-12-16T19:35:00.000Z",
+      "image": "https://static.news.bitcoin.com/Analysis%20Finds%20Trump%20Family%E2%80%99s%20Crypto%20Fortune%20Down%20Nearly%20%244%20Billion%20in%202026.webp",
+      "sourceTitle": "Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC"
+    },
+    {
+      "id": "317ab64f03db622a",
+      "headline": "Robinhood applies for OCC national trust bank charter",
+      "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services. The move concerns how it would hold crypto assets for clients.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "published": "2026-12-16T19:21:42.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
+      "sourceTitle": "Robinhood seeks OCC national trust bank charter to provide crypto custody"
+    },
     {
       "id": "f893b742fd7c88c5",
       "headline": "Mosta Expands Stablecoin Business Cards to 160 Countries via Reap",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-02T17:10:07.000Z",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp",
       "sourceTitle": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks"
-    },
-    {
-      "id": "f82c94ac88a7ccc8",
-      "headline": "GoMining acquires its first fully owned US bitcoin mine in Texas",
-      "summary": "GoMining has paid $7 million for a 17 MW bitcoin mining site in Reeves County, Texas. The facility is the company's first wholly owned mine in the United States.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
-      "published": "2026-12-02T17:10:01.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image.jpeg",
-      "sourceTitle": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million"
-    },
-    {
-      "id": "457d4eebbaf2c14f",
-      "headline": "US regulator to examine USD1 depeg amid congressional scrutiny",
-      "summary": "The Office of the Comptroller of the Currency plans to look into a depeg of World Liberty Financial's USD1 stablecoin. Congress is also questioning the firm's Dolomite loans and foreign ownership.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/regulation-and-legal/occ-probe-usd1-depeg-congress-scrutinizes-world-liberty-charter/",
-      "published": "2026-12-02T16:37:34.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/occ-to-probe-usd1-depeg-as-congress-scrutinizes-world-liberty-charter.png",
-      "sourceTitle": "OCC to Probe USD1 Depeg as Congress Scrutinizes World Liberty Charter"
     }
   ]
 }
