@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-15T16:21:51.340Z",
+  "updated": "2026-12-16T04:59:02.144Z",
   "skipped": [
+    "1bb0ca196413ed99",
+    "0edc372481751d2d",
+    "f3e39e40c4250046",
+    "643dce3a7c4cd24a",
+    "8a16c6c2a0a97595",
     "cc9e2919b09f3242",
     "9f08536a4fd280d9",
     "ece0fcd489791646",
@@ -295,12 +300,7 @@
     "82659c70d87a7fe5",
     "45fbd1ffa657e57c",
     "8e1115b204757ecf",
-    "463ef8b099206d0b",
-    "874e5ceeb7dfd81b",
-    "a3793609279046d1",
-    "f66dacb16a19e10c",
-    "6336c16886e2d41a",
-    "4a0a30cca5b53c7b"
+    "463ef8b099206d0b"
   ],
   "items": [
     {
@@ -314,6 +314,42 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
+    },
+    {
+      "id": "91922e7ea9608ee5",
+      "headline": "Crypto insurers may examine post-quantum plans at renewals",
+      "summary": "Insurance providers could start reviewing crypto firms' quantum resistance efforts when policies come up for renewal. The excerpt notes that insurance availability may influence how the industry approaches quantum-resistant security.",
+      "category": "Other",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-16T04:32:00.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg",
+      "sourceTitle": "Crypto insurers could scrutinize post-quantum plans at next renewals"
+    },
+    {
+      "id": "5135a5ff63c9afb3",
+      "headline": "Looking back at NFTs' boom, bust and quiet recovery",
+      "summary": "An overview piece traces the rise and crash of digital collectibles, followed by a subdued comeback. The excerpt gives no further details.",
+      "category": "NFTs",
+      "chain": "Multi",
+      "source": "Google News: NFT",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUE3M29pdW85aENibDMyU090YmRKMHZfR2pnLVFiSjh5U2R1eUJkeVlsTUV3dk9jR1NzZ0t6RXphNXZNTXpBRUxjaElKRkNLVzJGcjhxUDNuS2RHcDFDTFdDN1NrUWMydHg4WHVEMkUtcVdzdV9EeE1jLVM5NEZIS2tKaHZmX2tXRVBWZzdvTnc5cVhTQjEyS2VPc1ZBaEJSMWUtZkdZOUxTeExXY0V2WERwa1kxQ2ZRN2c?oc=5",
+      "published": "2026-12-16T03:55:00.000Z",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/trade-brains/media/media_files/2026/12/16/what-happened-to-nfts-2026-12-16-09-23-14.png",
+      "sourceTitle": "What Happened to NFTs? The Rise, Crash and Quiet Comeback of Digital Collectibles - Trade Brains"
+    },
+    {
+      "id": "af7be21fa61b3c57",
+      "headline": "Bitcoin Revisits Crash Low; Bitrue Watches $40,000 Level",
+      "summary": "Bitcoin has given back most of its December rebound, according to Bitrue, which expects the decline to hold above the crash low. A daily close below $40,000 would invalidate the double-bottom pattern Bitrue sees forming.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
+      "published": "2026-12-16T03:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/bitcoin%20retests%20crash%20low.webp",
+      "sourceTitle": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue"
     },
     {
       "id": "45aecc93881778b0",
@@ -1228,42 +1264,6 @@
       "published": "2026-12-02T08:30:55.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/mstr-price.png",
       "sourceTitle": "MSTR Jumps 7% Outside MSCI as Saylor Claims Strategy Outbought Miners"
-    },
-    {
-      "id": "602fd88e124e1ca3",
-      "headline": "Perpetuals exchange opens sign-ups for VAR token distribution",
-      "summary": "Variational has opened registration for its upcoming VAR token airdrop. The move comes as interest in decentralized exchanges grows.",
-      "category": "Airdrops",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-      "published": "2026-12-02T08:14:35.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop"
-    },
-    {
-      "id": "d7a4529f9cfdbe66",
-      "headline": "Binance to list Monad after token hits record low",
-      "summary": "Monad (MON) fell to its lowest price on record on Dec. 2, and Binance announced a listing about four hours later. The token rose 16% briefly before giving back nearly half of that gain.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/binance-lists-an-altcoin-at-all-time-low/",
-      "published": "2026-12-02T07:52:46.000Z",
-      "image": "https://assets.beincrypto.com/img/Tm6LhtWpKlFRXqMJqpoWRnMmLXM=/smart/3568877402ab4edba535ff72a6e0aac8",
-      "sourceTitle": "Binance Listed an Altcoin Hours After It Hit Its Lowest Price Ever"
-    },
-    {
-      "id": "08a384c8dc41ab18",
-      "headline": "Russia restricts crypto buys by investors from unfriendly nations",
-      "summary": "Russia will block crypto purchases by investors from so-called unfriendly countries for six months, starting December 1. The move comes as Moscow permits regulated crypto trading, with exceptions for foreigners working in Russia.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-      "published": "2026-12-01T10:46:47.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2072f833c91293db125983d0d9c16c4abd4ad20-1458x820.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months"
     }
   ]
 }
