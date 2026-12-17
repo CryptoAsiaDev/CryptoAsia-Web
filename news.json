@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T20:13:06.728Z",
+  "updated": "2026-12-17T02:57:16.315Z",
   "skipped": [
+    "fa8bd06a27e5dfad",
+    "8bd94ae2337f8f25",
+    "d5db1016901b110e",
+    "1c7fd9327a2a5dc1",
+    "adffdb2f7fd7bdf5",
+    "0dfc0d4e65508f39",
+    "45a54b18df77352f",
+    "d0c5598813017767",
     "bc653cfa97800878",
     "851433d6b8868612",
     "143024ce022ae019",
@@ -292,17 +300,45 @@
     "2a4df89cc2b84acb",
     "d88f3e2fed35bdba",
     "c24505d6e85da2e4",
-    "bac0e7dfe9a0fc0d",
-    "4deff1e34f51d6e8",
-    "f8d8914e80fbf395",
-    "446baa320ae5093e",
-    "ce7703e82f7c67e5",
-    "f7286dddb6039d3f",
-    "aba293e63101a20b",
-    "9f6fa91fbbbf6331",
-    "5d159023af52a946"
+    "bac0e7dfe9a0fc0d"
   ],
   "items": [
+    {
+      "id": "a25f580859d51a21",
+      "headline": "G20 Miami Declaration Omits Crypto Mandate",
+      "summary": "The G20 leaders' declaration from the Miami summit did not give regulators or standard-setters a new crypto mandate, despite the US presidency placing digital assets on its finance agenda.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
+      "published": "2026-12-17T02:12:58.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/85ca22d1ffc0f922853419a45479fa95520efce7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "G20 Leaders’ Miami Declaration Leaves Out Crypto"
+    },
+    {
+      "id": "c04020a82f89c81a",
+      "headline": "SEC staff sees no registration needed for some DeFi lending",
+      "summary": "SEC staff has said certain decentralized finance lending activities do not require registration. Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho making up over half.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-17T00:44:15.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+      "sourceTitle": "SEC staff says certain DeFi lending activities don’t require registration"
+    },
+    {
+      "id": "a363cf264a2930dc",
+      "headline": "Robinhood applies for US national bank charter, joining other crypto firms",
+      "summary": "Robinhood is seeking a national trust bank charter, following crypto exchange OKX and payments firm MoonPay in recent weeks.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-16T23:54:23.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+      "sourceTitle": "Robinhood joins crypto firms seeking US national bank charters"
+    },
     {
       "id": "2e0aef771acb104c",
       "headline": "Trump family's crypto holdings lose nearly $4 billion in 2026",
@@ -1228,42 +1264,6 @@
       "published": "2026-12-03T20:08:22.000Z",
       "image": "https://assets.beincrypto.com/img/kFEeyMIpzfVQ7grbB5VZDNiBAjc=/smart/fe4ceb8d71be421eae1c7e31221ad8b7",
       "sourceTitle": "Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?"
-    },
-    {
-      "id": "b6e991f374f217c3",
-      "headline": "Algorand, Starknet and QRL gain while Bitcoin falls",
-      "summary": "Algorand, Starknet and Quantum Resistant Ledger rose as Bitcoin declined. QRL posted the largest gain of the three on modest reported trading volume.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/algorand-starknet-and-qrl-rally-as-bitcoin-slides",
-      "published": "2026-12-03T13:09:32.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/56cd83ef990eec67ecd0cd9a280203799244df04-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Algorand, Starknet and QRL Rally as Bitcoin Slides"
-    },
-    {
-      "id": "d2bba972901a03bc",
-      "headline": "Bitrue Report Says XRP Funds Held Up Better Than Bitcoin",
-      "summary": "A Bitrue Research monthly outlook reports U.S. spot XRP fund holdings fell 1.8% in November, while Bitcoin fund holdings dropped about 7.6% over the same month.",
-      "category": "Markets",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitrue-research-xrp-december-outlook/",
-      "published": "2026-12-03T12:19:02.000Z",
-      "image": "https://assets.beincrypto.com/img/DRkxx94yrdduZU9PpU7r-EpuINc=/smart/3312cf4b27b8499d9e6e051248906b5c",
-      "sourceTitle": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off"
-    },
-    {
-      "id": "74518ea01dc189c6",
-      "headline": "Bitcoin slides under $60,000 as tech stocks open lower",
-      "summary": "Bitcoin dropped to an intraday low of $59,165 as technology shares opened weaker, with traders responding to developments at Nvidia. Price moves were tied to broader equity weakness.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-02T17:10:07.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853.webp",
-      "sourceTitle": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks"
     }
   ]
 }
