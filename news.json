@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-17T02:57:16.315Z",
+  "updated": "2026-12-17T17:10:08.816Z",
   "skipped": [
+    "2db6a3ad00130864",
+    "f26f5e75a98b0ce4",
     "fa8bd06a27e5dfad",
     "8bd94ae2337f8f25",
     "d5db1016901b110e",
@@ -298,11 +300,33 @@
     "b11792fc8139b0be",
     "53bab8a3556d484f",
     "2a4df89cc2b84acb",
-    "d88f3e2fed35bdba",
-    "c24505d6e85da2e4",
-    "bac0e7dfe9a0fc0d"
+    "d88f3e2fed35bdba"
   ],
   "items": [
+    {
+      "id": "e40e0c45265afc97",
+      "headline": "Binance Announces Timeline for Quantum-Resistant Security Upgrades",
+      "summary": "Binance plans to complete selected system upgrades by Jan. 31. The exchange has also committed at least $10 million to help blockchains get ready for quantum threats.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
+      "published": "2026-12-17T16:50:28.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7fb6f68b9d8183d92a2dcd0876b1e5893d051972-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Binance Sets Dates for Post-Quantum Security Upgrades"
+    },
+    {
+      "id": "e5b7c994bd199568",
+      "headline": "S&P Global rates Ethereum highest in blockchain risk report",
+      "summary": "A new S&P Global blockchain risk assessment gave Ethereum the top score among the networks reviewed, placing it ahead of Solana, Arbitrum and Base.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "published": "2026-12-17T16:28:17.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
+      "sourceTitle": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last"
+    },
     {
       "id": "a25f580859d51a21",
       "headline": "G20 Miami Declaration Omits Crypto Mandate",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-03T20:46:17.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2230977903-e1796330034724.jpg",
       "sourceTitle": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning"
-    },
-    {
-      "id": "8919ba3d0ad8a93e",
-      "headline": "Major blockchains push forward post-quantum security plans",
-      "summary": "Several large blockchain networks are accelerating work to shield users and assets from emerging cryptographic threats. The excerpt links these threats to AI-driven developments.",
-      "category": "Tech",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-      "published": "2026-12-03T20:25:42.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287888150-1.jpg",
-      "sourceTitle": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares"
-    },
-    {
-      "id": "c8cbaa5b9328deb1",
-      "headline": "Which Major Cryptocurrencies Stand Firm Against Quantum Threats",
-      "summary": "Algorand and NEAR have launched quantum-resistant accounts. The piece compares where Bitcoin, Ethereum, XRP and Solana stand on the issue.",
-      "category": "Tech",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/cryptocurrencies-safe-quantum-ai-breakthrough/",
-      "published": "2026-12-03T20:08:22.000Z",
-      "image": "https://assets.beincrypto.com/img/kFEeyMIpzfVQ7grbB5VZDNiBAjc=/smart/fe4ceb8d71be421eae1c7e31221ad8b7",
-      "sourceTitle": "Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?"
     }
   ]
 }
