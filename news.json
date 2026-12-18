@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-18T01:54:00.384Z",
+  "updated": "2026-12-18T16:40:53.959Z",
   "skipped": [
+    "17b86a9f83ce24c4",
+    "ff767c8194795726",
+    "6e662cf8cd61b6c8",
+    "8eaf1dbea2e14464",
     "35d1137b989458b2",
     "ce49d9d4edda683c",
     "2db6a3ad00130864",
@@ -296,13 +300,81 @@
     "2c38ebccc5428dc5",
     "6a204271e339bc62",
     "bef501b96e6a932a",
-    "62e0ab775402d831",
-    "cc9155509296b0cd",
-    "8a6e8f19759809f4",
-    "b11792fc8139b0be",
-    "53bab8a3556d484f"
+    "62e0ab775402d831"
   ],
   "items": [
+    {
+      "id": "0f8651effb7498c2",
+      "headline": "Coinbase ends work with identity vendor AU10TIX after breach",
+      "summary": "Coinbase has stopped using identity verification provider AU10TIX following a data breach. The exchange says it contacted a small number of customers and that its own systems and customer funds were not affected.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/coinbase-drops-id-vendor-au10tix-after-data-breach",
+      "published": "2026-12-18T16:35:43.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f1af480cd04ccfbf7e2458103169d3d1fd124230-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Coinbase Drops ID Vendor AU10TIX After Data Breach"
+    },
+    {
+      "id": "c998fdc7dd59a109",
+      "headline": "Ethereum plans post-quantum account migration in Hegotá upgrade",
+      "summary": "Ethereum's upcoming Hegotá upgrade would let users revoke the original key's transaction authority at the protocol level while keeping their addresses. No mainnet activation date has been set.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot",
+      "published": "2026-12-18T16:32:27.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b6e88d9906a9c05f0ace5b132b7f2f8e83e050e-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Ethereum Schedules Post-Quantum Account Migration for Hegotá"
+    },
+    {
+      "id": "eabe5b902aa82813",
+      "headline": "DWS Gets Luxembourg Nod for Tokenized Fund Structure",
+      "summary": "Asset manager DWS plans to issue shares of its first tokenized money market fund on the Canton and Stellar networks for eligible institutions. The fund has not launched yet.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
+      "published": "2026-12-18T15:35:46.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dc6af62fd40a5ed474584b07f6282c978100ef8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "DWS Says Luxembourg Approved Its Tokenized Fund Structure"
+    },
+    {
+      "id": "f02f1938920b1c36",
+      "headline": "Circle's USDC now natively live on Canton Network",
+      "summary": "Circle is issuing USDC directly on the Canton network, letting eligible institutions deposit and withdraw the stablecoin through Circle Mint. The launch targets private settlement use cases.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement",
+      "published": "2026-12-18T15:05:27.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ddb4cf326067478ddfa266a6e8632489ac754e11-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Native USDC Goes Live on Canton for Private Settlement"
+    },
+    {
+      "id": "dafd59d329f7858f",
+      "headline": "Efficient Bitcoin miners need about $45,250 BTC to cover power costs",
+      "summary": "A mining rig rated at 15 J/TH with electricity at 6 cents per kilowatt-hour would need Bitcoin near $45,250 to break even, assuming current fees and difficulty hold. The figure reflects mining revenue as of Dec. 18.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
+      "published": "2026-12-18T15:00:02.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-mining-budget-squeeze.webp",
+      "sourceTitle": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs"
+    },
+    {
+      "id": "5ed343c9fd3be63f",
+      "headline": "USD.AI Switches Cross-Chain Infrastructure From LayerZero to Chainlink",
+      "summary": "GPU lending platform USD.AI plans to move its cross-chain setup to Chainlink CCIP, with USDai and sUSDai expected on five chains by year-end. It has not said how pending LayerZero transfers will be handled.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip",
+      "published": "2026-12-18T14:40:25.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d75701c634f9c7de071f4b288a2c3b0bfcbd692d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "USD.AI Moves to Replace LayerZero With Chainlink CCIP"
+    },
     {
       "id": "243ce6ee2551e42d",
       "headline": "S&P Global Rates Ethereum Least Risky Among Four Blockchains",
@@ -1192,78 +1264,6 @@
       "published": "2026-12-05T19:26:21.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg",
       "sourceTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week"
-    },
-    {
-      "id": "f1caadf005185fbb",
-      "headline": "Eclair Lightning release fixes crash, requires Bitcoin Core 32.x",
-      "summary": "Eclair 0.14.8 addresses a crash during payment cleanup after a restart, following an earlier patch for bugs that could force channels to close. The update is tied to Bitcoin Core 32.x.",
-      "category": "Tech",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
-      "published": "2026-12-05T18:20:37.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-core-upgrade.webp",
-      "sourceTitle": "Eclair’s Lightning security patch requires Bitcoin Core 32.x"
-    },
-    {
-      "id": "94c92a6121102dc9",
-      "headline": "Bitcoin developers outline three upgrades for quantum-resistant transactions",
-      "summary": "Bitcoin developers, acting individually, plan proposals covering a new signature scheme, Bitcoin Script rule changes and at least one new output type. The changes aim to enable quantum-resistant transactions.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
-      "published": "2026-12-05T03:30:42.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-signature-drafting.webp",
-      "sourceTitle": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions"
-    },
-    {
-      "id": "386a71f051e95247",
-      "headline": "Bitwise outlines redemption plan for Solana ETF with nearly all assets staked",
-      "summary": "Bitwise's BSOL normally settles accepted redemptions within two business days. If unstaking threatens that timeline, the fund can seek a third-party SOL swap.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
-      "published": "2026-12-05T02:10:22.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-staking-cooldown.webp",
-      "sourceTitle": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked"
-    },
-    {
-      "id": "368937fb5042bdad",
-      "headline": "Hyperliquid Sets Post-Quantum Security Roadmap for Its Blockchain",
-      "summary": "Hyperliquid has named a move to post-quantum cryptography on its Layer 1 blockchain a top priority. The plan starts with a formal technical proposal targeted for Q1 2027, followed by testnet and mainnet releases.",
-      "category": "Tech",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/security/hyperliquid-unveils-post-quantum-plan-security-fears-shake-crypto-market/",
-      "published": "2026-12-05T02:00:19.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2025/05/hhhyp-768x432.png",
-      "sourceTitle": "Hyperliquid Unveils Post-Quantum Plan as Security Fears Shake Crypto Market"
-    },
-    {
-      "id": "ab31356438b0468e",
-      "headline": "Trump Media pays $25M to meet Blockchain.com margin call",
-      "summary": "Trump Media reportedly sent $25 million to cover a margin call from Blockchain.com on a loan backed by bitcoin, after bitcoin's price decline. The report cites Reuters.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-      "published": "2026-12-05T01:48:30.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg",
-      "sourceTitle": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters"
-    },
-    {
-      "id": "0ae24d7f17b68b42",
-      "headline": "Maple Finance reports margin calls spreading as bitcoin drops sharply",
-      "summary": "Crypto asset manager Maple Finance says margin calls are being issued across the industry during a sharp bitcoin sell-off. Its institutional borrowers have so far all responded.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "published": "2026-12-05T01:33:03.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says"
     }
   ]
 }
