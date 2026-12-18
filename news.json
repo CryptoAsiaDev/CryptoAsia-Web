@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-17T17:10:08.816Z",
+  "updated": "2026-12-18T01:54:00.384Z",
   "skipped": [
+    "35d1137b989458b2",
+    "ce49d9d4edda683c",
     "2db6a3ad00130864",
     "f26f5e75a98b0ce4",
     "fa8bd06a27e5dfad",
@@ -298,11 +300,105 @@
     "cc9155509296b0cd",
     "8a6e8f19759809f4",
     "b11792fc8139b0be",
-    "53bab8a3556d484f",
-    "2a4df89cc2b84acb",
-    "d88f3e2fed35bdba"
+    "53bab8a3556d484f"
   ],
   "items": [
+    {
+      "id": "243ce6ee2551e42d",
+      "headline": "S&P Global Rates Ethereum Least Risky Among Four Blockchains",
+      "summary": "S&P Global ranks Ethereum as the lowest-risk blockchain of the four assessed, with Solana and Arbitrum following. Coinbase's Base received the weakest assessment.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/blockchain/sp-global-ranks-ethereum-lowest-risk-among-4-major-blockchains/",
+      "published": "2026-12-18T01:15:00.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/sp-global-buys-openzeppelin-in-a-big-bet-on-onchain-finance-768x432.png",
+      "sourceTitle": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains"
+    },
+    {
+      "id": "aa4f4650b6d05f54",
+      "headline": "Zcash adds opt-in quantum protection for its public pool",
+      "summary": "Zcash has activated an optional quantum-resistant safeguard for its public pool, which requires users to have a compatible wallet and generate a new address. ZEC also gained about 11% over the past day.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "published": "2026-12-18T01:10:45.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
+      "sourceTitle": "Zcash activates an opt-in quantum defense for its $8 billion public pool"
+    },
+    {
+      "id": "443b83fece7a0feb",
+      "headline": "Brazilian exchange Mercado Bitcoin restores crypto withdrawals after hack",
+      "summary": "Mercado Bitcoin, Brazil's largest crypto exchange, has resumed outbound crypto withdrawals 45 days after a hack that froze transfers. The freeze followed attackers draining funds from the platform.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/",
+      "published": "2026-12-18T01:00:00.000Z",
+      "image": "https://assets.beincrypto.com/img/KfjBNvEvJYartqARYz9TbFNQP8g=/smart/c8740c4b5c964b49aed72fe17ad724d2",
+      "sourceTitle": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack"
+    },
+    {
+      "id": "23cae1bd348cea94",
+      "headline": "Uphold's new XRP yield product may delay token recovery by days",
+      "summary": "Uphold has launched an XRP yield product, and users may have to wait days to get their tokens back. The timing depends on how fast the vault releases assets and how quickly Flare converts FXRP back to native XRP.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "published": "2026-12-17T23:50:43.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-exit-clock.webp",
+      "sourceTitle": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens"
+    },
+    {
+      "id": "8eba55581fe32cd0",
+      "headline": "FBI flags North Korean job scam aimed at crypto workers",
+      "summary": "The FBI has warned about a suspected North Korean job scam targeting crypto staff. It named four domains linked to a fake company, CITA Lab, and asked people who had contact with it to come forward.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+      "published": "2026-12-17T23:46:29.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+      "sourceTitle": "FBI Warns of North Korean Job Scam Targeting Crypto Staff"
+    },
+    {
+      "id": "0eef05ff37579c99",
+      "headline": "Ledger Data Exposed Again Via Reviews Vendor Breach",
+      "summary": "Ledger says a breach at a product reviews provider may have exposed which hardware wallet customers made purchases and when. The exposure could let scammers more convincingly impersonate the company's support staff.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "published": "2026-12-17T22:59:41.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
+      "sourceTitle": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor"
+    },
+    {
+      "id": "b8cd048d5ee9b11a",
+      "headline": "SEC Staff Eases Securities Rules Clarity for Onchain Lending Pools",
+      "summary": "SEC staff has clarified how securities rules apply to onchain lending pools. A legal expert cautions that enforcement risks and limits remain for DeFi and tokenized assets.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/regulation-and-legal/sec-staff-clarifies-securities-rules-onchain-lending-pools-legal-risks-remain/",
+      "published": "2026-12-17T22:45:00.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/sec5-1-768x432.jpg",
+      "sourceTitle": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain"
+    },
+    {
+      "id": "2bccd3f9a6351778",
+      "headline": "Proposed Solana inflation changes could trim staking rewards over three years",
+      "summary": "A proposed issuance schedule for Solana would reduce staking rewards for delegators and lessen dilution for holders who do not stake. The change has not yet been activated.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+      "published": "2026-12-17T22:40:30.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
+      "sourceTitle": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years"
+    },
     {
       "id": "e40e0c45265afc97",
       "headline": "Binance Announces Timeline for Quantum-Resistant Security Upgrades",
@@ -1168,102 +1264,6 @@
       "published": "2026-12-05T01:33:03.000Z",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
       "sourceTitle": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says"
-    },
-    {
-      "id": "fa3272bc3326d404",
-      "headline": "Standard Chartered cuts bitcoin forecasts for 2027-2030 over AI, quantum concerns",
-      "summary": "Standard Chartered has lowered its bitcoin price forecasts for 2027 through 2030 by half. The bank points to progress in AI and quantum computing as the reasons.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-      "published": "2026-12-04T18:22:11.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg",
-      "sourceTitle": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks"
-    },
-    {
-      "id": "ee1a58a12fd70e74",
-      "headline": "Cayman Finance Says Tokenised Asset Value Tops $1.5bn",
-      "summary": "Cayman Finance reports that real-world assets tokenised by Cayman Islands-domiciled issuers have passed $1.5 billion, according to data from RWA.xyz. The figure is grouped by the domicile of each asset's issuer.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/press-releases/cayman-finance-surpasses-us1-5bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation/",
-      "published": "2026-12-04T18:18:28.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/ca_nwmk-768x432.png",
-      "sourceTitle": "Cayman Finance Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation"
-    },
-    {
-      "id": "fe56e679bbbd59ad",
-      "headline": "Bitcoin Dips Under $50,000 for First Time Since 2024",
-      "summary": "Bitcoin fell below $50,000 on Friday afternoon, its first drop under that level since August 2024. Reported drivers include quantum security concerns, an AI-related stock selloff and a weak jobs report.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-      "published": "2026-12-04T18:13:21.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
-      "sourceTitle": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024"
-    },
-    {
-      "id": "ba4278eaa69b5485",
-      "headline": "CFTC proposes broker requirement for Bitcoin derivatives traders, even fully funded ones",
-      "summary": "A December 3 proposal from the CFTC would require a registered intermediary to handle customer checks and orders for Bitcoin derivatives. Collateral would be held by the clearinghouse or its custodian.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
-      "published": "2026-12-04T18:00:01.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/proposed-broker-bridge.webp",
-      "sourceTitle": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades"
-    },
-    {
-      "id": "24b14885fb6993ca",
-      "headline": "Mark Cuban Sours on Bitcoin but Keeps a Stake",
-      "summary": "Billionaire investor Mark Cuban says crypto has not produced the applications he expected. He still holds a smaller position in case his view proves wrong.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-      "published": "2026-12-04T17:36:03.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg",
-      "sourceTitle": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'"
-    },
-    {
-      "id": "344fdcaa3431cb18",
-      "headline": "Glassnode Flags Record $4B in Bitcoin Realized Losses",
-      "summary": "Analytics firm Glassnode reported a record $4 billion in realized Bitcoin losses. Recently acquired coins accounted for nearly all of Thursday's losses.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
-      "published": "2026-12-04T08:31:37.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/194b647b7cd578b1702072c646c951e1e8d41c40-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Glassnode Reports Record $4B in Bitcoin Realized Losses"
-    },
-    {
-      "id": "89a541c1c515f71b",
-      "headline": "Bitcoin Core developers aim to deliver quantum-resistance proposals by January 2027",
-      "summary": "A group of Bitcoin Core developers says making post-quantum signatures available on Bitcoin is now their top priority. The excerpt provides no further details.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "published": "2026-12-03T21:42:27.000Z",
-      "image": "",
-      "sourceTitle": "Bitcoin Core developers promise quantum fix proposals by end of January 2027"
-    },
-    {
-      "id": "1730097ebdfe8120",
-      "headline": "JPMorgan sees bitcoin short covering starting after heavy bearish bets",
-      "summary": "JPMorgan says short covering has begun following extreme bearish positioning, and that easing ETF outflows could support a near-term recovery in bitcoin and gold.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-      "published": "2026-12-03T20:46:17.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2230977903-e1796330034724.jpg",
-      "sourceTitle": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning"
     }
   ]
 }
