@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:50:09.706Z",
+  "updated": "2026-12-19T15:46:27.060Z",
   "skipped": [
     "44b3bf19157dbb03",
     "d9b13d91d70c0202",
@@ -303,6 +303,30 @@
     "4497e5976b6fe3d5"
   ],
   "items": [
+    {
+      "id": "7f14cd0857925d23",
+      "headline": "Tether signals it could add capital as scrutiny over USDT backing grows",
+      "summary": "Experts are calling for a larger capital buffer as falling asset prices renew questions about USDT's reserves. Tether pointed to a separate portfolio it could draw on.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published": "2026-12-19T13:00:00.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/0accd4532ad22f5f516e7ad9ed1c6e01e95493f0-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny"
+    },
+    {
+      "id": "77590c29fbaa3981",
+      "headline": "Bitcoin climbs above $47,000 as short positions get liquidated",
+      "summary": "Bitcoin rose about 6% past $47,000 as short sellers closed positions, with liquidations reportedly wiping out roughly $313 million in BTC and ETH shorts. Open interest fell for bitcoin while it rose for ether.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published": "2026-12-19T12:39:00.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/3a10f0f1f99cb5edbe4443d5281553bd75080b6b-6048x4024.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts"
+    },
     {
       "id": "748d1e087694e6d0",
       "headline": "Russia may reverse months of USDT tax charges under new law",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-07T03:15:00.000Z",
       "image": "https://assets.beincrypto.com/img/61FMlmFszyPoZ42vqrnn55rSOI8=/smart/a74eb40c0ea84234854799c85ca04d07",
       "sourceTitle": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis"
-    },
-    {
-      "id": "b5227264762d10d8",
-      "headline": "Buterin Says Ethereum Speeding Up Hash-Based Security Work",
-      "summary": "Vitalik Buterin says Ethereum is accelerating work on hash-based security. The Ethereum Foundation already targets 2027 for quantum resistance, but no date for a network upgrade has been set.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
-      "published": "2026-12-07T02:17:59.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/34e2cb1fafc3c54968049ddf4670cda4b0f08411-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security"
-    },
-    {
-      "id": "be42d6c99094535d",
-      "headline": "Saylor Hints at Further Bitcoin Purchase, Clarifies Stance on Freezing Coins",
-      "summary": "Strategy's Michael Saylor posted a teaser about more bitcoin accumulation as the company's unrealized losses neared $24.8 billion. He also said he does not back freezing coins or specific quantum-resistant changes to the Bitcoin protocol.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance/",
-      "published": "2026-12-06T19:00:08.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance-768x432.png",
-      "sourceTitle": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance"
     }
   ]
 }
