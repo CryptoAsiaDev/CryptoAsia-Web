@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-18T16:40:53.959Z",
+  "updated": "2026-12-19T01:50:09.706Z",
   "skipped": [
+    "44b3bf19157dbb03",
+    "d9b13d91d70c0202",
+    "91c311822018bd99",
+    "23b3266f03332c04",
     "17b86a9f83ce24c4",
     "ff767c8194795726",
     "6e662cf8cd61b6c8",
@@ -296,13 +300,57 @@
     "efccc89b207a731a",
     "766e42d1ac023063",
     "e2624de7242d3d65",
-    "4497e5976b6fe3d5",
-    "2c38ebccc5428dc5",
-    "6a204271e339bc62",
-    "bef501b96e6a932a",
-    "62e0ab775402d831"
+    "4497e5976b6fe3d5"
   ],
   "items": [
+    {
+      "id": "748d1e087694e6d0",
+      "headline": "Russia may reverse months of USDT tax charges under new law",
+      "summary": "Qualifying sales could be exempt from tax back to September 1 once the legislation is officially published. Any VAT adjustment would depend on the specific transaction.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
+      "published": "2026-12-19T00:50:58.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp",
+      "sourceTitle": "Russia could reverse months of USDT tax charges under new legislation"
+    },
+    {
+      "id": "7c7161e9bc0cb4f2",
+      "headline": "Backpack Promotes Stock Transfers to Fund Crypto Margin",
+      "summary": "Exchange Backpack says customers can move shares in and out without fees, though its brokerage guide only describes inbound transfers. Eligible stock holdings can be used as collateral for crypto trades and dollar loans.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
+      "published": "2026-12-18T22:48:40.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f2688c564ca8eae4a65f0f7d9cb0181e6e8917c0-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Backpack Touts Stock Transfers for Crypto Margin"
+    },
+    {
+      "id": "23ee1de6a7d5b532",
+      "headline": "Block says suspected unemployment fraud drove a slice of Bitcoin profits",
+      "summary": "An internal estimate from a Cash App employee put suspected fraudulent unemployment payments converted into Bitcoin at 15.4% of Block's Q2 2020 Bitcoin profits.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+      "published": "2026-12-18T22:30:12.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cash-app-audit-dossier.webp",
+      "sourceTitle": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter"
+    },
+    {
+      "id": "c95cbf15df9a4440",
+      "headline": "SEC staff clears Equiniti and Bullish plan to tokenize shares",
+      "summary": "The SEC said it will not recommend enforcement action against Equiniti and Bullish over their effort to let traditional stock shares be converted into tokens.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "published": "2026-12-18T22:09:09.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
+      "sourceTitle": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens"
+    },
     {
       "id": "0f8651effb7498c2",
       "headline": "Coinbase ends work with identity vendor AU10TIX after breach",
@@ -1216,54 +1264,6 @@
       "published": "2026-12-06T19:00:08.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/saylor-signals-another-bitcoin-buy-and-clarifies-coin-freeze-stance-768x432.png",
       "sourceTitle": "Saylor Signals Another Bitcoin Buy and Clarifies Coin Freeze Stance"
-    },
-    {
-      "id": "d99659c218df1f9c",
-      "headline": "Fidelity files for US spot Hyperliquid and NEAR funds",
-      "summary": "Fidelity has filed proposals for Nasdaq-listed funds that would hold HYPE and NEAR directly and seek staking rewards. Neither registration is yet effective, and neither fund has launched.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds",
-      "published": "2026-12-06T17:21:15.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/f68247067b269be120c4284e533564afaa6d5972-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Fidelity Files for US Spot Hyperliquid and NEAR Funds"
-    },
-    {
-      "id": "0257368f16c7b2ac",
-      "headline": "TON Core Eyes Two-Week Timeline for Quantum-Resistant Wallet Keys",
-      "summary": "The TON core team is aiming to roll out an opt-in feature that lets users register backup keys on the live network. The change would not require the blockchain to adopt new cryptography.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
-      "published": "2026-12-06T17:12:43.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/bb60525e59c5494d793e2bc3ab29396e736fe22c-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "TON Core Targets Two Weeks for Post-Quantum Wallet Keys"
-    },
-    {
-      "id": "9f9d36b621a75ac6",
-      "headline": "Few wallets hold most seized cbBTC in a Morpho lending market",
-      "summary": "Data shows 326 wallets account for 85% of the cbBTC collateral seized in one Morpho market. The excerpt notes that borrowers at higher loan-to-value ratios have little buffer when collateral prices fall.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/",
-      "published": "2026-12-06T02:30:31.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-wallet-liquidations.webp",
-      "sourceTitle": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market"
-    },
-    {
-      "id": "445c03a4b74fb965",
-      "headline": "Early bitcoin coins worth $414 million move for first time",
-      "summary": "Roughly $414 million in some of Bitcoin's earliest mined coins began moving this week for the first time. Experts reportedly link most of the transfers to one early miner rather than Satoshi Nakamoto.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-      "published": "2026-12-05T19:26:21.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg",
-      "sourceTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week"
     }
   ]
 }
