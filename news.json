@@ -1,6 +1,9 @@
 {
-  "updated": "2026-12-20T01:38:29.515Z",
+  "updated": "2026-12-20T16:01:48.000Z",
   "skipped": [
+    "2fb618192735b0e0",
+    "da19aa7ce61624e2",
+    "e9cd5299c5323b1a",
     "75615578b339011b",
     "b2b25751a2e49942",
     "3daf8039f5ae30e4",
@@ -297,12 +300,33 @@
     "f39a896e4879f298",
     "3b86807815d3816a",
     "89ed572a381fc04d",
-    "8f96c9337d99e8a7",
-    "e9d60ad7f296d306",
-    "53260aa446295d74",
-    "41cab955c3ff85b0"
+    "8f96c9337d99e8a7"
   ],
   "items": [
+    {
+      "id": "2201e1501fbed5e3",
+      "headline": "Bitcoin Options Nearing Christmas Expiry Amid Crowded Derivatives",
+      "summary": "Bitcoin derivatives markets remain crowded while futures exposure shrinks. Around $12 billion in options are set to expire near Christmas Day.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-derivatives-traders-face-a-12-billion-christmas-reckoning/",
+      "published": "2026-12-20T15:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/Bitcoin%20Derivatives%20Traders%20Face%20a%20%2412%20Billion%20Christmas%20Reckoning.webp",
+      "sourceTitle": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning"
+    },
+    {
+      "id": "2e2dc0a2fc94bb13",
+      "headline": "Bitcoin dips under $47,000 as weekend spot demand weakens",
+      "summary": "Bitcoin fell below $47,000 as spot buying slowed over the weekend. Selling on other venues roughly matched Binance's spot purchases ahead of Monday's U.S. stock market open.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+      "published": "2026-12-20T15:00:50.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-weekend-step-down.webp",
+      "sourceTitle": "Bitcoin slips below $47,000 as weekend spot buying fades"
+    },
     {
       "id": "9399662c7e8c3cbb",
       "headline": "EVAA pauses all lending pools following exploit",
@@ -1240,30 +1264,6 @@
       "published": "2026-12-08T21:19:13.000Z",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
       "sourceTitle": "Nexo eyes two crypto exchange deals before year-end as funding tightens"
-    },
-    {
-      "id": "b7595b4aace51646",
-      "headline": "Accounting board draft keeps some loaned crypto on balance sheets",
-      "summary": "A draft from the FASB would keep certain loaned crypto on company balance sheets, with fair value reflecting borrowers' risk of not meeting obligations. It would also apply fair-value accounting to some wrapped and receipt tokens.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets",
-      "published": "2026-12-08T07:14:47.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/c55c52eb4847a0c26d59fcff6a0feebf7bde6430-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets"
-    },
-    {
-      "id": "63be741d12d49ee8",
-      "headline": "Bitcoin quantum security push shifts from developers to Wall Street firms",
-      "summary": "Nine firms have offered to work with vendors on rolling out changes that gain consensus, while developers aim for January for draft proposals. The story covers Bitcoin's quantum-resistance efforts moving into institutional infrastructure.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
-      "published": "2026-12-08T06:30:54.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-custody-rehearsal.webp",
-      "sourceTitle": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure"
     }
   ]
 }
