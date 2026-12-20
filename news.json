@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T15:46:27.060Z",
+  "updated": "2026-12-20T01:38:29.515Z",
   "skipped": [
+    "75615578b339011b",
+    "b2b25751a2e49942",
+    "3daf8039f5ae30e4",
+    "fd9596e6d5164f3a",
+    "a25a3132b24bb88b",
+    "f18442e11b09c75b",
+    "c850f5380f10c8fe",
     "44b3bf19157dbb03",
     "d9b13d91d70c0202",
     "91c311822018bd99",
@@ -293,16 +300,57 @@
     "8f96c9337d99e8a7",
     "e9d60ad7f296d306",
     "53260aa446295d74",
-    "41cab955c3ff85b0",
-    "89df535e6daaa6f1",
-    "b381943bb144cb2d",
-    "63a82bddfa44b86c",
-    "efccc89b207a731a",
-    "766e42d1ac023063",
-    "e2624de7242d3d65",
-    "4497e5976b6fe3d5"
+    "41cab955c3ff85b0"
   ],
   "items": [
+    {
+      "id": "9399662c7e8c3cbb",
+      "headline": "EVAA pauses all lending pools following exploit",
+      "summary": "The TON-based lending protocol EVAA has paused all pool operations. It warns that displayed tsTON balances may be inaccurate.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+      "published": "2026-12-20T00:42:43.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/341536dc9acdab48bd0859a38623370cabdd727d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit"
+    },
+    {
+      "id": "1f15ed72ed1bddae",
+      "headline": "Raiffeisen pilots USDC for corporate cross-border payments",
+      "summary": "Austrian bank Raiffeisen ran a live pilot with Infobip using USDC for business payments. Dollar-denominated transfers went from Austria to Canada and Poland, with recipients receiving local currency.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
+      "published": "2026-12-20T00:32:10.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d1a3f519ceacf3710d48c4ab2d5a18b016542544-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Raiffeisen Tests USDC for Corporate Cross-Border Payments"
+    },
+    {
+      "id": "ccd3bcf86a44ad14",
+      "headline": "Canton Network turns on post-quantum signatures after accelerated rollout",
+      "summary": "Canton Network has activated post-quantum signatures, roughly eleven days after its rollout was fast-tracked. Holders must move their assets to a compatible wallet to use the new signatures.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "published": "2026-12-19T23:08:53.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
+      "sourceTitle": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout"
+    },
+    {
+      "id": "e062c7f82b6b9bc5",
+      "headline": "France omits contested crypto tax proposals from 2027 budget",
+      "summary": "France has adopted its 2027 budget without several proposed crypto tax changes that had worried digital asset investors. Investors can still convert Bitcoin into stablecoins without an immediate capital gains tax.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/france-2027-budget-crypto-tax-rules/",
+      "published": "2026-12-19T22:38:26.000Z",
+      "image": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
+      "sourceTitle": "France Drops Controversial Crypto Tax Plans From Its 2027 Budget"
+    },
     {
       "id": "7f14cd0857925d23",
       "headline": "Tether signals it could add capital as scrutiny over USDT backing grows",
@@ -1216,54 +1264,6 @@
       "published": "2026-12-08T06:30:54.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-custody-rehearsal.webp",
       "sourceTitle": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure"
-    },
-    {
-      "id": "bf7eb977f3aeb8fe",
-      "headline": "JPMorgan's Kinexys trails rivals in tokenization ranking",
-      "summary": "JPMorgan's Kinexys is listed 21st of 21 tokenization platforms on the BeInCrypto Live Index, with US startups Securitize and Superstate at the top.",
-      "category": "Tech",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
-      "published": "2026-12-07T23:40:49.000Z",
-      "image": "https://assets.beincrypto.com/img/8PCdrjNZND3DvubvAuiUTAZq4uU=/smart/da0a34b634c04648b549514e239e1fef",
-      "sourceTitle": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume"
-    },
-    {
-      "id": "05120fbebd3731d2",
-      "headline": "Five altcoins rose double digits amid quantum-fear sell-off",
-      "summary": "Quantum computing fears have weighed on the crypto market for about a week, but five altcoins reportedly gained double digits during the downturn. Two of them are marketing quantum readiness as their product.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/altcoins-gaining-despite-quantum-fears/",
-      "published": "2026-12-07T22:29:22.000Z",
-      "image": "https://assets.beincrypto.com/img/8v2bavHUJuqmzAs8bkscx_ESgwo=/smart/a6c9049fbee54768a8285a04829dff0f",
-      "sourceTitle": "Top 5 Altcoins That Gained While Everyone Else Sold in the Quantum Panic"
-    },
-    {
-      "id": "ad4faa152b14c79d",
-      "headline": "Bitcoin treasury firms diverge in strategy during downturn",
-      "summary": "Strive and Strategy added to their Bitcoin holdings, while Smarter Web sold BTC to pay down debt. Metaplanet dropped its year-end accumulation goal.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-07T22:18:21.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992S54N8WCXVDRFG2YQQB25/gamer-memecoin-gambling-bet-risk.png",
-      "sourceTitle": "Bitcoin treasury firms split on strategy amid market downturn"
-    },
-    {
-      "id": "8515bab9ed81857f",
-      "headline": "Peter Schiff Calls Bitcoin Sell-Off Normal, Not a Crisis",
-      "summary": "Peter Schiff describes the Bitcoin sell-off as business as usual. He says it would only become a true crisis if BTC fell below $10,000.",
-      "category": "Markets",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/peter-schiff-bitcoin-not-a-crisis/",
-      "published": "2026-12-07T03:15:00.000Z",
-      "image": "https://assets.beincrypto.com/img/61FMlmFszyPoZ42vqrnn55rSOI8=/smart/a74eb40c0ea84234854799c85ca04d07",
-      "sourceTitle": "Even Peter Schiff Says Bitcoin Slump Is Not a Crisis"
     }
   ]
 }
