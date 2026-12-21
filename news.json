@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-20T16:01:48.000Z",
+  "updated": "2026-12-21T01:46:46.138Z",
   "skipped": [
+    "e594aaed280c3127",
+    "35880644404a2125",
     "2fb618192735b0e0",
     "da19aa7ce61624e2",
     "e9cd5299c5323b1a",
@@ -298,11 +300,69 @@
     "7ec431618b299b32",
     "028a6d56d440c2ce",
     "f39a896e4879f298",
-    "3b86807815d3816a",
-    "89ed572a381fc04d",
-    "8f96c9337d99e8a7"
+    "3b86807815d3816a"
   ],
   "items": [
+    {
+      "id": "12874c74c125c0e5",
+      "headline": "Saylor Dismisses Quantum Threat to Bitcoin, Cites Satoshi's Coins",
+      "summary": "Michael Saylor, chairman of Strategy, downplays concerns that quantum computers could compromise Bitcoin. He points to Satoshi Nakamoto's untouched early coins as a visible test of the network's cryptographic resilience.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/michael-saylor-bitcoin-quantum-security/",
+      "published": "2026-12-21T00:47:05.000Z",
+      "image": "https://assets.beincrypto.com/img/t5p7iR06za7PAsCct1N_pSvbkqE=/smart/05debee3d0684f4da649f1b8841eb350",
+      "sourceTitle": "Michael Saylor Makes a Bold Bitcoin Quantum Claim"
+    },
+    {
+      "id": "bc26311d2dd514c3",
+      "headline": "Zelle Previews Solana-Based Cross-Border Payments Demo",
+      "summary": "Zelle has picked Solana for a cross-border stablecoin and demonstrated how payment amounts could stay private. No launch date has been announced for the Solana-based service.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments",
+      "published": "2026-12-20T22:53:49.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d3b0b26eaa43e7cefe4bde8eab19a2d6f0528de8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Zelle’s Solana Demo Previewed Cross-Border Payments"
+    },
+    {
+      "id": "a5c819babe935103",
+      "headline": "XRP Ledger Pool-Token Fix Passes Validator Vote Threshold",
+      "summary": "A fix for trades involving pool tokens on the XRP Ledger has cleared the validator vote threshold and could activate as early as Dec. 31 if support holds. A separate fix on unauthorized token balances was moved to a later amendment.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
+      "published": "2026-12-20T22:42:17.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/2495e9ef18cb0c9aa67ef071078d683dba981f3d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold"
+    },
+    {
+      "id": "0b0dc3d0e73c02a0",
+      "headline": "US Senate confirms SEC and CFTC nominees overseeing crypto rules",
+      "summary": "The Senate has confirmed two new commissioners for each of the SEC and CFTC, including one Democrat per agency. They will soon help shape policy covering crypto, prediction markets and other sectors.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "published": "2026-12-20T22:21:27.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules"
+    },
+    {
+      "id": "f2152cdc73aff326",
+      "headline": "Kiyosaki's Mysterious X Post Follows His Crypto Exit",
+      "summary": "Two weeks after saying he sold all his crypto over AI concerns, Robert Kiyosaki posted a cryptic message on X that puzzled followers. The December 19 post opened with a string of characters.",
+      "category": "Other",
+      "chain": "",
+      "source": "BeInCrypto",
+      "url": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/",
+      "published": "2026-12-20T22:09:08.000Z",
+      "image": "https://assets.beincrypto.com/img/RzUQrJZ8y6QuR160ekwcts2rWqo=/smart/354c76524ffe43188f66983666850973",
+      "sourceTitle": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit"
+    },
     {
       "id": "2201e1501fbed5e3",
       "headline": "Bitcoin Options Nearing Christmas Expiry Amid Crowded Derivatives",
@@ -1203,67 +1263,6 @@
       "published": "2026-12-09T05:41:39.000Z",
       "image": "https://assets.beincrypto.com/img/_nc1ChGk0XMNcfspWoW-jJtWbS0=/smart/6c480be75c354092936a0697418daa90",
       "sourceTitle": "Bitunix Card Payments and Fiat Deposits Get Extra Protection With PCI DSS Compliance"
-    },
-    {
-      "id": "b74fc7d8d224a9e4",
-      "headline": "Guide explains steps to possibly claim Equator airdrop rewards",
-      "summary": "A CryptoRank guide outlines steps users may take to potentially earn rewards from the Equator airdrop. The excerpt provides no further details.",
-      "category": "Airdrops",
-      "chain": "",
-      "source": "Google News: airdrops",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xdDNXNy0tcElIMlI5ZXdrcEI2WjNJWDFBM1BhWGZHc2ZGTkc4ZEZfRjZpRnV2WHZrcEFOZVYydXRpZUNxQ3lERmVrVXQtSTNHNDJVUmZjR0tPcVY4UmVjNVZIVEg?oc=5",
-      "published": "2026-12-08T22:13:11.000Z",
-      "image": "",
-      "sourceTitle": "Equator Airdrop guide: Steps to potential Reward - CryptoRank",
-      "imgRetry": 1
-    },
-    {
-      "id": "1b4c2cbcefd84196",
-      "headline": "Wealthsimple selects Tempo for its Canadian-dollar stablecoin",
-      "summary": "Wealthsimple has chosen Tempo as the network for Tetra Trust's CADD stablecoin. Clients can buy CADD using Canadian dollars and transfer it to a compatible external wallet.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/wealthsimple-picks-tempo-for-canadian-dollar-stablecoin",
-      "published": "2026-12-08T21:58:27.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ded01c326d4d0fe8a385ff93bf755e5386f7ba0d-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin"
-    },
-    {
-      "id": "ad1a9fae5c07898a",
-      "headline": "Robinhood Opens Crypto Perpetual Futures to US App Users",
-      "summary": "Robinhood has made crypto perpetual contracts available in its US app. The broker offers the same eight contracts it first announced in September, with up to 10x leverage on each in its smallest position-size tier.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/cefi/robinhood-says-crypto-perpetuals-are-live-in-its-us-app",
-      "published": "2026-12-08T21:58:09.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/6fbc12933f32f877599d180fdf88c810e4dcf3b4-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Robinhood Says Crypto Perpetuals Are Live in Its US App"
-    },
-    {
-      "id": "404692f32937d612",
-      "headline": "Broadridge tests tokenizing its own common stock",
-      "summary": "Broadridge is piloting tokenization of its common shares. The company says holders keep their voting rights when their shares are tokenized.",
-      "category": "Tech",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/broadridge-pilots-tokenization-of-its-own-common-stock",
-      "published": "2026-12-08T21:33:39.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/a8afb53735035d636e8bf51800b44b7a07a28d1d-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
-      "sourceTitle": "Broadridge Pilots Tokenization of Its Own Common Stock"
-    },
-    {
-      "id": "d660b9b01213a6df",
-      "headline": "Nexo seeks two exchange acquisitions by year-end amid tighter funding",
-      "summary": "Crypto lender Nexo is reportedly looking to buy businesses that already have established users and infrastructure. The push comes as a Bitcoin downturn is pressuring the industry.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-08T21:19:13.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
-      "sourceTitle": "Nexo eyes two crypto exchange deals before year-end as funding tightens"
     }
   ]
 }
