@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T01:46:46.138Z",
+  "updated": "2026-12-21T20:09:06.080Z",
   "skipped": [
+    "9d65b41eb69cdf8c",
+    "dab75be888bba3f6",
+    "4da85ede5b535599",
+    "48608463690ad6e7",
+    "ba910b524d0d93e2",
+    "f1cddb12fb8eae28",
+    "c63eb579e67f9e48",
     "e594aaed280c3127",
     "35880644404a2125",
     "2fb618192735b0e0",
@@ -293,16 +300,21 @@
     "a0af5a5675860b2c",
     "30d427a8afa29961",
     "b2c05ad198b1f904",
-    "e22da6bfc1c2a657",
-    "1f4f99aedd6b3be3",
-    "4da0d1d47cf6faa6",
-    "950e57226bb94270",
-    "7ec431618b299b32",
-    "028a6d56d440c2ce",
-    "f39a896e4879f298",
-    "3b86807815d3816a"
+    "e22da6bfc1c2a657"
   ],
   "items": [
+    {
+      "id": "4104d76e4d18e345",
+      "headline": "CFTC data gives Bitcoin traders a view of futures positioning",
+      "summary": "The US Commodity Futures Trading Commission's new reporting shows open Bitcoin futures contracts rose by 1,738 between two dates. Leveraged funds' net short position was about 14.2% of open interest on both days.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+      "published": "2026-12-21T18:10:41.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cme-bitcoin-exchange-snapshots.webp",
+      "sourceTitle": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions"
+    },
     {
       "id": "12874c74c125c0e5",
       "headline": "Saylor Dismisses Quantum Threat to Bitcoin, Cites Satoshi's Coins",
@@ -1251,18 +1263,6 @@
       "published": "2026-12-09T05:44:07.000Z",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
       "sourceTitle": "Ethereum’s post-quantum testnet hums along 18 hours after launch"
-    },
-    {
-      "id": "17cf1f4571c42c90",
-      "headline": "Bitunix Achieves PCI DSS Compliance for Card and Fiat Payments",
-      "summary": "Crypto exchange Bitunix has obtained Payment Card Industry Data Security Standard (PCI DSS) compliance, a move it says strengthens security for payment operations and user data.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitunix-card-payments-fiat-deposits-extra-protection/",
-      "published": "2026-12-09T05:41:39.000Z",
-      "image": "https://assets.beincrypto.com/img/_nc1ChGk0XMNcfspWoW-jJtWbS0=/smart/6c480be75c354092936a0697418daa90",
-      "sourceTitle": "Bitunix Card Payments and Fiat Deposits Get Extra Protection With PCI DSS Compliance"
     }
   ]
 }
