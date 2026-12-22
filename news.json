@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T20:09:06.080Z",
+  "updated": "2026-12-22T03:39:24.154Z",
   "skipped": [
+    "6074b04be5370c5f",
+    "ec31fa4a27268731",
+    "769651b045d1532f",
+    "9cc7655fd4731ca3",
+    "97b5567ddba79bd9",
+    "cd899cea81c75de1",
+    "6839bcef521489c4",
+    "50810a679249d8d8",
     "9d65b41eb69cdf8c",
     "dab75be888bba3f6",
     "4da85ede5b535599",
@@ -292,17 +300,21 @@
     "74236c6cd57ea517",
     "e918ded14db31f3d",
     "31a5e63b5acbac56",
-    "65d5174efac2fb6f",
-    "96f4e12bc4ced933",
-    "f73c294f00adedae",
-    "14a1b0b163de87d9",
-    "66e6e7e10e032a2e",
-    "a0af5a5675860b2c",
-    "30d427a8afa29961",
-    "b2c05ad198b1f904",
-    "e22da6bfc1c2a657"
+    "65d5174efac2fb6f"
   ],
   "items": [
+    {
+      "id": "f6b70dbdd3001aec",
+      "headline": "Kakaopay Partners With Coinbase on Won Stablecoin Amid Korean Rule-Making",
+      "summary": "Kakaopay plans to work with Coinbase on a stablecoin pegged to the won. The move comes as South Korea drafts its Digital Asset Framework Act, which will set rules for stablecoin issuers.",
+      "category": "Asia",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/",
+      "published": "2026-12-22T01:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/Kakao%20and%20Coinbase.webp",
+      "sourceTitle": "Kakaopay Taps Coinbase for Won Stablecoin as Korea Races to Set Rules"
+    },
     {
       "id": "4104d76e4d18e345",
       "headline": "CFTC data gives Bitcoin traders a view of futures positioning",
@@ -1251,18 +1263,6 @@
       "published": "2026-12-09T05:50:01.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/11ea428fa6b035ce399eaa8bb54a2cd23fc0b84d-2048x1152.webp?fm=webp&q=85",
       "sourceTitle": "Sui Activates Quantum-Resistant Transaction Signing"
-    },
-    {
-      "id": "b8aa85aa3a5a5c69",
-      "headline": "Ethereum's post-quantum testnet runs smoothly after its launch",
-      "summary": "Developers are checking whether Ethereum can process larger quantum-resistant validator signatures without slowing block finalization. The testnet has been operating for about 18 hours since launch.",
-      "category": "Tech",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-09T05:44:07.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
-      "sourceTitle": "Ethereum’s post-quantum testnet hums along 18 hours after launch"
     }
   ]
 }
