@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-22T03:39:24.154Z",
+  "updated": "2026-12-22T17:54:50.354Z",
   "skipped": [
+    "8b7106639727a5f7",
+    "3f902bcd1332692d",
+    "2da97222042abace",
+    "9f019f84949b6657",
+    "501e8d3f940cfa2d",
     "6074b04be5370c5f",
     "ec31fa4a27268731",
     "769651b045d1532f",
@@ -295,14 +300,57 @@
     "54ab18e0f858e90f",
     "f647ce4aae9b3950",
     "aa7ea6aaaa7957fb",
-    "62eb73c30982a306",
-    "f6a5e56d2c1efea8",
-    "74236c6cd57ea517",
-    "e918ded14db31f3d",
-    "31a5e63b5acbac56",
-    "65d5174efac2fb6f"
+    "62eb73c30982a306"
   ],
   "items": [
+    {
+      "id": "45dc4359e1162070",
+      "headline": "OpenRouter Enables AI Agents to Pay With Stablecoins",
+      "summary": "OpenRouter now lets AI agents top up personal or company balances mid-task using stablecoins. Stripe handles the stablecoin payments on Tempo, while card payments may still need human sign-off.",
+      "category": "Tech",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/openrouter-lets-ai-agents-buy-credits-with-stablecoins",
+      "published": "2026-12-22T17:22:53.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/2bae87bdd801ad8e3b7b066835e8563c6ce27645-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "OpenRouter Lets AI Agents Buy Credits With Stablecoins"
+    },
+    {
+      "id": "dcb8a001ac358af8",
+      "headline": "Bitcoin Trades Under $46K as Wintermute Flags Downside Risk",
+      "summary": "Bitcoin is struggling beneath $46,000 while crypto liquidations approach $300 million. Wintermute has warned of a possible fall below $40,000 amid thin holiday liquidity.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k/",
+      "published": "2026-12-22T17:02:56.000Z",
+      "image": "https://static.news.bitcoin.com/bitcoin-price-dec22-2026.webp",
+      "sourceTitle": "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K"
+    },
+    {
+      "id": "196d137b6f6b3206",
+      "headline": "Bitmax Stock Jumps 30% After Plan to Sell Bitcoin Holdings",
+      "summary": "Bitmax intends to sell its entire 551.5 bitcoin stash while raising new equity and moving into energy. The share rally came alongside a restructuring expected to heavily dilute current shareholders.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/finance/bitmax-shares-surge-30-percent-firm-plans-sell-all-bitcoin/",
+      "published": "2026-12-22T16:09:32.000Z",
+      "image": "https://static.news.bitcoin.com/Bitmax%20Shares%20Surge%2030%25%20as%20Firm%20Plans%20to%20Sell%20All%20Its%20Bitcoin.webp",
+      "sourceTitle": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin"
+    },
+    {
+      "id": "6fd20ad1c6f8a710",
+      "headline": "Swedish prosecutors open probe into crypto casino Rainbet",
+      "summary": "Swedish prosecutors are investigating the crypto casino Rainbet following a Guardian and SVT report. The report found the casino appears to target markets where it lacks a license.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "published": "2026-12-22T16:01:02.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
+      "sourceTitle": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet"
+    },
     {
       "id": "f6b70dbdd3001aec",
       "headline": "Kakaopay Partners With Coinbase on Won Stablecoin Amid Korean Rule-Making",
@@ -1215,54 +1263,6 @@
       "published": "2026-12-10T01:10:08.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-broker-custody-pool.webp",
       "sourceTitle": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases"
-    },
-    {
-      "id": "bcb8fac00b424205",
-      "headline": "SEC Reportedly Closed Probe Into Trump-Linked World Liberty Financial",
-      "summary": "Agency records obtained by POGO Investigates reportedly show the SEC shut a previously unknown inquiry into World Liberty Financial about a month after the inauguration. The move came amid ethics scrutiny and a wider pullback in crypto enforcement.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/featured/sec-quietly-closed-inquiry-trump-linked-world-liberty-financial-report/",
-      "published": "2026-12-10T00:35:00.000Z",
-      "image": "https://static.news.bitcoin.com/SEC%20Quietly%20Closed%20Inquiry%20Into%20Trump-Linked%20World%20Liberty%20Financial.webp",
-      "sourceTitle": "SEC Quietly Closed Inquiry Into Trump-Linked World Liberty Financial: Report"
-    },
-    {
-      "id": "58d52175155a8a8b",
-      "headline": "Some House Democrats see room for a revised Clarity Act",
-      "summary": "Several crypto-friendly Democrats in the U.S. House suggest a path forward for the bill, particularly among younger members and if it addresses government ethics concerns.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "published": "2026-12-09T23:37:07.000Z",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc4137cfd5d5baa5732f605878d7b22a0a3911bf-6285x4190.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "sourceTitle": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act"
-    },
-    {
-      "id": "1250957c2ecd7e23",
-      "headline": "Broadridge trials tokenized shares for employee shareholders",
-      "summary": "Fintech firm Broadridge is running a pilot that lets employee shareholders tokenize their stock. The company plans to expand the pilot to all registered shareholders, with holders keeping ownership and voting rights.",
-      "category": "Tech",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-09T23:10:25.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png",
-      "sourceTitle": "Broadridge pilots stock tokenization for employee shareholders"
-    },
-    {
-      "id": "ece0530499a3b030",
-      "headline": "Sui Turns On Quantum-Resistant Transaction Signatures",
-      "summary": "Sui's Protocol 145 now accepts new quantum-resistant signatures, either alone or within its existing multisignature format. Existing accounts will not be moved to the new scheme automatically.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
-      "published": "2026-12-09T05:50:01.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/11ea428fa6b035ce399eaa8bb54a2cd23fc0b84d-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Sui Activates Quantum-Resistant Transaction Signing"
     }
   ]
 }
