@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-22T17:54:50.354Z",
+  "updated": "2026-12-23T03:01:36.517Z",
   "skipped": [
+    "830886d1d4df6592",
+    "cc2e90f3e8e996db",
+    "5e2137294134cfa8",
+    "7e99997b05274092",
+    "4ac5e848e73dcb37",
     "8b7106639727a5f7",
     "3f902bcd1332692d",
     "2da97222042abace",
@@ -295,14 +300,45 @@
     "af1d0ec1ac67df2e",
     "645d3179539d5407",
     "bfe113858306b5d5",
-    "0d54d40a6a88d7bd",
-    "4f63893c2a657697",
-    "54ab18e0f858e90f",
-    "f647ce4aae9b3950",
-    "aa7ea6aaaa7957fb",
-    "62eb73c30982a306"
+    "0d54d40a6a88d7bd"
   ],
   "items": [
+    {
+      "id": "81f165f8b927cf03",
+      "headline": "Ecuador moves to let stablecoins into its remittance market",
+      "summary": "Ecuador's Assembly has approved a bill allowing eligible stablecoins to help move remittances, with final settlement in U.S. dollars within the country.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+      "published": "2026-12-23T02:30:51.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/ecuador-stablecoin-remittance-bridge.webp",
+      "sourceTitle": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins"
+    },
+    {
+      "id": "8ca4b71393c8bdfe",
+      "headline": "OCC Considers Revising Stablecoin Expense Backstop Rules",
+      "summary": "The OCC is weighing changes to the expense backstop for stablecoin issuers. Issuers may propose a different backstop in license applications, while the January 18 approval requirement remains in place.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+      "published": "2026-12-23T02:27:48.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/e56e164bc5cce184225b58a0d405c3bd3c0d596a-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "OCC Weighs Changes to Stablecoin Expense Backstop"
+    },
+    {
+      "id": "fb74987042be8291",
+      "headline": "BlackRock, VanEck and Wellington Win Top Ratings for Solana Funds",
+      "summary": "Eleven tokenized investment funds on Solana have received independent risk assessments. Products from BlackRock, VanEck and Wellington Management earned the highest ratings.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/security/blackrock-vaneck-wellington-earn-aaa-ratings-solana-funds/",
+      "published": "2026-12-23T01:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/Blackrock%2C%20Vaneck%20and%20Wellington%20Earn%20AAA%20Ratings%20for%20Solana%20Funds.webp",
+      "sourceTitle": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds"
+    },
     {
       "id": "45dc4359e1162070",
       "headline": "OpenRouter Enables AI Agents to Pay With Stablecoins",
@@ -1227,42 +1263,6 @@
       "published": "2026-12-10T10:09:13.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/EU-getty-crop.png",
       "sourceTitle": "EU institutions reach digital euro deal, paving way for 2027 pilot"
-    },
-    {
-      "id": "64b65573515b64c3",
-      "headline": "EU lawmakers agree on digital euro holding limits and fees",
-      "summary": "EU Council and Parliament negotiators have reached a deal on how digital euro holding limits and payment processing fees will be set. Formal legislative approval is still pending.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-10T09:54:53.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg",
-      "sourceTitle": "EU Council and Parliament reach agreement on digital euro rules"
-    },
-    {
-      "id": "e36fc2f5b93fdda8",
-      "headline": "Hong Kong approves crypto tax relief for private funds and family offices",
-      "summary": "A new bill in Hong Kong extends existing tax exemptions to profits from qualifying crypto investments made by eligible private funds and family offices.",
-      "category": "Asia",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-      "published": "2026-12-10T09:37:13.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg",
-      "sourceTitle": "Hong Kong passes crypto tax break bill for private funds and family offices"
-    },
-    {
-      "id": "83b8e474e3f4481f",
-      "headline": "Bitcoin held by US brokers may gain stronger bankruptcy protections",
-      "summary": "A proposed custody rule would require an agreement that clarifies each customer's claim to bitcoin held by brokers. The excerpt indicates the coins still held would determine what the pool can return.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-held-at-us-brokers-could-get-stronger-legal-protections-in-bankruptcy-cases/",
-      "published": "2026-12-10T01:10:08.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-broker-custody-pool.webp",
-      "sourceTitle": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases"
     }
   ]
 }
