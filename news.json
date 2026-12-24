@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-23T17:48:26.500Z",
+  "updated": "2026-12-24T02:59:24.930Z",
   "skipped": [
+    "78067c0f189791eb",
+    "610cccb60afb4245",
+    "a18b1f2b701c0179",
+    "b3b2b2e77c1ed6cb",
+    "57ccf0350b107c8f",
+    "1018c72ec94d41c9",
     "654425bc9398bfff",
     "5984bfda7323db26",
     "c34945e29a9663f8",
@@ -294,15 +300,33 @@
     "4bf876402563ffcf",
     "d0ee67aa3beef47d",
     "a5750919585e8315",
-    "a1bd997cd4936ff9",
-    "a35a9af83c382521",
-    "d7a6771196e9cb69",
-    "03a6e177e22ec3a5",
-    "74cda5aee271f524",
-    "ea765f9b384c975c",
-    "af1d0ec1ac67df2e"
+    "a1bd997cd4936ff9"
   ],
   "items": [
+    {
+      "id": "bca74cce751e4243",
+      "headline": "Evernode plans shutdown and relaunch following hack, cautions against EVR purchases",
+      "summary": "Evernode says its smart contracts have no emergency pause function, which forces it to shut the network down. The project also warns against buying its EVR token.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-24T01:28:26.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg",
+      "sourceTitle": "Evernode to shut down and relaunch after hack, warns against buying EVR"
+    },
+    {
+      "id": "aa9aa74ab806d481",
+      "headline": "Drift hack lawsuit questions whether Circle must freeze stolen funds",
+      "summary": "A federal judge let a lawsuit from Drift users proceed and asked Massachusetts' highest court when crypto firms may owe duties to third parties. The case centres on whether Circle had a legal duty to freeze stolen funds.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+      "published": "2026-12-24T01:00:50.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-freeze-duty.webp",
+      "sourceTitle": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds"
+    },
     {
       "id": "57c2f64fc5c17459",
       "headline": "OCC considers relaxing stablecoin issuer backstop requirements",
@@ -1239,30 +1263,6 @@
       "published": "2026-12-11T11:35:15.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-bitcoin-atm-cropped-gID_7.png",
       "sourceTitle": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads"
-    },
-    {
-      "id": "0ab06da787ed0298",
-      "headline": "TokenLogic proposes GHO stability module for Aave V4",
-      "summary": "TokenLogic has proposed a plan that would add new USDC backing to Aave V4's Ethereum lending pool and lower the V3 redemption fee to 0.14%.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/defi/tokenlogic-proposes-gho-stability-module-for-aave-v4",
-      "published": "2026-12-11T11:18:31.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/dd80471409f2a461362752c63ee58a81f9a15e81-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "TokenLogic Proposes GHO Stability Module for Aave V4"
-    },
-    {
-      "id": "80e598c9a0b48933",
-      "headline": "THORChain proposal would let nodes reject illicit-linked wallets",
-      "summary": "A proposal would allow THORChain node operators to screen wallets tied to illicit activity without altering consensus rules. Doing so, however, could lower their rewards.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-11T11:08:00.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
-      "sourceTitle": "THORChain proposal offers nodes a way to turn away illicit funds"
     }
   ]
 }
