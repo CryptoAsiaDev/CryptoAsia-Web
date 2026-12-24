@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-24T02:59:24.930Z",
+  "updated": "2026-12-24T17:37:34.766Z",
   "skipped": [
+    "96649fafa08606bb",
+    "2868a2da8d18a5d5",
+    "f0ebd23172cc6c0f",
+    "62cdc0d2b6eab573",
     "78067c0f189791eb",
     "610cccb60afb4245",
     "a18b1f2b701c0179",
@@ -296,13 +300,33 @@
     "216e5c0d792c22f3",
     "0c91c485d1ddcb31",
     "9a4cd83f1765ae3e",
-    "4dd422b9795f3ccd",
-    "4bf876402563ffcf",
-    "d0ee67aa3beef47d",
-    "a5750919585e8315",
-    "a1bd997cd4936ff9"
+    "4dd422b9795f3ccd"
   ],
   "items": [
+    {
+      "id": "f804221565fcd9dc",
+      "headline": "XRP and SOL lead altcoin ETF inflows as ZEC and HYPE gain ground",
+      "summary": "Investor demand for newer altcoin ETFs remains strong despite their shorter trading histories. XRP and SOL products are drawing the largest flows, with ZEC and HYPE emerging as new contenders.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "published": "2026-12-24T17:01:02.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382762-scaled.jpg",
+      "sourceTitle": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders"
+    },
+    {
+      "id": "aee9698d5188922c",
+      "headline": "Hyperliquid and Zcash Stand Out in 2026 Crypto Downturn",
+      "summary": "An annual review highlights Canton Network, Robinhood Chain, Solana, Zcash and Hyperliquid as blockchains that held up during the 2026 bear market. Their strength is attributed to institutional adoption, fees and revenue.",
+      "category": "Tech",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/blockchain-of-the-year-2026-hyperliquid-zcash-rare-bright-spots/",
+      "published": "2026-12-24T15:00:00.000Z",
+      "image": "https://static.news.bitcoin.com/EOY%20Nomination%20Style%2001%20-%20Blockchain%20of%20the%20year.webp",
+      "sourceTitle": "Blockchain of the Year 2026: Hyperliquid, Zcash Among Rare Bright Spots Amid Crypto Decline"
+    },
     {
       "id": "bca74cce751e4243",
       "headline": "Evernode plans shutdown and relaunch following hack, cautions against EVR purchases",
@@ -1239,30 +1263,6 @@
       "published": "2026-12-11T11:45:59.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg",
       "sourceTitle": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
-    },
-    {
-      "id": "5437e1ce14d6cc34",
-      "headline": "Bank of England Plans to Accept Digital Gilt as Collateral",
-      "summary": "The Bank of England intends to accept the DIGIT digital gilt as collateral. The UK Treasury is aiming for a debut in the first quarter of 2027, with eligibility depending on timing and operational readiness.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral",
-      "published": "2026-12-11T11:44:12.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/712b9dcfda432c95cc1dd3e5a43ab6e6b94d28e1-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Bank of England Aims to Accept Digital Gilt as Collateral"
-    },
-    {
-      "id": "4dffbcc873802e18",
-      "headline": "Baltimore sues two Bitcoin ATM operators over scam protections",
-      "summary": "Baltimore alleges that Bitstop and Express BTM did not do enough to prevent scams at their crypto kiosks. Other cities and states are also moving to restrict or ban such machines.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "published": "2026-12-11T11:35:15.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-bitcoin-atm-cropped-gID_7.png",
-      "sourceTitle": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads"
     }
   ]
 }
