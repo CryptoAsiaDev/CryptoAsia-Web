@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-24T17:37:34.766Z",
+  "updated": "2026-12-25T02:52:18.908Z",
   "skipped": [
+    "8eddeb31ae0e2abe",
     "96649fafa08606bb",
     "2868a2da8d18a5d5",
     "f0ebd23172cc6c0f",
@@ -299,10 +300,33 @@
     "664d1a770da3ed1c",
     "216e5c0d792c22f3",
     "0c91c485d1ddcb31",
-    "9a4cd83f1765ae3e",
-    "4dd422b9795f3ccd"
+    "9a4cd83f1765ae3e"
   ],
   "items": [
+    {
+      "id": "21bb99e036dbade4",
+      "headline": "Singapore and Hong Kong lead Asian real-world asset tokenization",
+      "summary": "Singapore and Hong Kong are leading efforts across Asia to tokenize real-world assets and develop supporting infrastructure.",
+      "category": "Asia",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "published": "2026-12-25T02:01:02.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1919361199-scaled.jpg",
+      "sourceTitle": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way"
+    },
+    {
+      "id": "8c7d2898cf7e2860",
+      "headline": "Variational schedules January 20 launch for VAR token and airdrop",
+      "summary": "Variational has set January 20 as the date for the launch of its VAR token and an accompanying airdrop. No further details were provided in the excerpt.",
+      "category": "Airdrops",
+      "chain": "",
+      "source": "Google News: airdrops",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93aHRsbFV4akUxWUptMG1sWF83Zy14Mjljc19FREFoQVRwTElkOTc0YUYxc1ZQNW11MlBwS29nWDBpYk5JYVdiaVozSVl3YzJtLWZDaTNOenZSeHNDRUo5cUdR?oc=5",
+      "published": "2026-12-24T23:35:35.000Z",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/24174636/Variational.jpg",
+      "sourceTitle": "Variational sets Jan. 20 date for VAR token launch and airdrop - Crypto Briefing"
+    },
     {
       "id": "f804221565fcd9dc",
       "headline": "XRP and SOL lead altcoin ETF inflows as ZEC and HYPE gain ground",
@@ -1239,30 +1263,6 @@
       "published": "2026-12-12T00:40:40.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-xrp-liquidity-reservoir.webp",
       "sourceTitle": "XRP borrowing costs could rise even if demand for new loans stops growing"
-    },
-    {
-      "id": "ded64004acfe27b1",
-      "headline": "GENIUS Act may open an unexpected path for stablecoin-issuing banks",
-      "summary": "A rule under the GENIUS Act reportedly keeps some subsidiary exposures out of asset measures and lets supervisors step in if banks try to inflate their ratios.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
-      "published": "2026-12-11T11:50:20.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bank-capital-asset-measurement.webp",
-      "sourceTitle": "The GENIUS Act has opened an unexpected opportunity for banks issuing stablecoins"
-    },
-    {
-      "id": "cd93bd8aa8fa6290",
-      "headline": "Three long-dormant Ethereum wallets move roughly $133 million in ETH",
-      "summary": "Three Ethereum addresses that had been inactive for over a decade transferred more than 90,000 ETH, valued at about $133 million. The excerpt is brief and does not say where the funds went.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-      "published": "2026-12-11T11:45:59.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg",
-      "sourceTitle": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years"
     }
   ]
 }
