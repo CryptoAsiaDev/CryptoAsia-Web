@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-25T02:52:18.908Z",
+  "updated": "2026-12-25T17:35:36.786Z",
   "skipped": [
+    "9683ab7bbdbb7cd1",
+    "b4a6ca52c722b011",
     "8eddeb31ae0e2abe",
     "96649fafa08606bb",
     "2868a2da8d18a5d5",
@@ -298,11 +300,21 @@
     "13e6d3d85ac80062",
     "50f38b92949dd3ad",
     "664d1a770da3ed1c",
-    "216e5c0d792c22f3",
-    "0c91c485d1ddcb31",
-    "9a4cd83f1765ae3e"
+    "216e5c0d792c22f3"
   ],
   "items": [
+    {
+      "id": "f31efce845a2b39e",
+      "headline": "Crypto treasury firms face reckoning and shifting business models in 2026",
+      "summary": "Public companies kept adding to their crypto holdings in 2026, even as a market selloff lowered the value of those assets. The trend is shaping how these firms operate.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "published": "2026-12-25T15:01:03.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg",
+      "sourceTitle": "Crypto DATs in 2026: A year of reckoning and changing business models"
+    },
     {
       "id": "21bb99e036dbade4",
       "headline": "Singapore and Hong Kong lead Asian real-world asset tokenization",
@@ -1251,18 +1263,6 @@
       "published": "2026-12-12T01:15:00.000Z",
       "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/07/coinatmradar-data-shows-global-crypto-atms-crash-from-38708-down-to-27945-machines-768x432.png",
       "sourceTitle": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits"
-    },
-    {
-      "id": "d1acba9f6e1b75ca",
-      "headline": "XRP lending rates may climb even without rising loan demand",
-      "summary": "An Ethereum lending market is cited as a benchmark for how new borrowing could push up rates on loans backed by wrapped XRP. The piece suggests costs could increase even if demand stops growing.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
-      "published": "2026-12-12T00:40:40.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-xrp-liquidity-reservoir.webp",
-      "sourceTitle": "XRP borrowing costs could rise even if demand for new loans stops growing"
     }
   ]
 }
