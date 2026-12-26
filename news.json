@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T02:43:16.959Z",
+  "updated": "2026-12-26T16:48:43.077Z",
   "skipped": [
+    "1077f3f77adb6cf8",
+    "e4174c91c97ff2c7",
+    "0bca2d5df23aba61",
+    "c3f29b5c2e2f8d28",
+    "2ed8c2142708c03d",
+    "9bea512cc8b8a45a",
+    "dcfe304d69a23155",
     "83bf858575553050",
     "b35d2b09edf24c5c",
     "9683ab7bbdbb7cd1",
@@ -293,16 +300,33 @@
     "d0f1010b80a181d6",
     "a01458e005b49549",
     "987db0c1a998c5bd",
-    "5264cd1e2b27ca41",
-    "9b6aab4e26bdeb42",
-    "22401408d429ed26",
-    "05665370e0b46886",
-    "7e014939a35bbfdd",
-    "fd2604bd6b9e0745",
-    "13e6d3d85ac80062",
-    "50f38b92949dd3ad"
+    "5264cd1e2b27ca41"
   ],
   "items": [
+    {
+      "id": "6db6ada0fbd67a3a",
+      "headline": "USDC's share of Solana's stablecoin market has fallen below half",
+      "summary": "Circle's USDC once held about 70% of Solana's stablecoin market, but its share has dropped under 50%. Newer tokens SoFiUSD and USDGO gained $686.7 million over 30 days.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+      "published": "2026-12-26T16:30:55.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-solana-stablecoin-rivals.webp",
+      "sourceTitle": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half"
+    },
+    {
+      "id": "3876c30f6b1b2833",
+      "headline": "Clearing firms face New Year's Eve deadline for CME Bitcoin futures weekend funding",
+      "summary": "Firms clearing CME Bitcoin futures must have collateral in place by December 31 to cover Thursday's margin requirements for weekend trades. The excerpt is brief, so details are limited.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+      "published": "2026-12-26T14:06:51.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cme-advance-liquidity-call.webp",
+      "sourceTitle": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve"
+    },
     {
       "id": "f4e699a8ac8db126",
       "headline": "NFT market value falls to $1.1B; CryptoPunks holds 41% share",
@@ -1239,30 +1263,6 @@
       "published": "2026-12-13T04:45:00.000Z",
       "image": "https://static.news.bitcoin.com/Ethereum%E2%80%99s%20%242.2B%20Staking%20Exodus%20Leaves%20Validators%20Waiting%2027%20Days.webp",
       "sourceTitle": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days"
-    },
-    {
-      "id": "d1ac3475e59576b5",
-      "headline": "Over 6,300 Bitcoin Ordinals inscriptions shifted from 109 wallets",
-      "summary": "More than 6,300 Ordinals inscriptions were moved out of 109 wallets, according to a TokenPost report. The excerpt gives no further detail on the cause or destination of the transfers.",
-      "category": "Ordinals",
-      "chain": "Bitcoin",
-      "source": "Google News: Ordinals",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90a2liT0Y0WFBBcDRvcGQtNXE2WTVVNWYtYzUyT3pGSEQ0a09wRWVWcFpwa3o3UGJETnplTU9HMWpPd0RtTTk1RWhQUzd6SGo4S3dwTXpoTUVuLXc?oc=5",
-      "published": "2026-12-13T01:29:00.000Z",
-      "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/129faf3167cdfdde15f8af7115f3002c83f8f0aa1c6d5501ea2d63d8f50a6a98.webp",
-      "sourceTitle": "More Than 6,300 Bitcoin Ordinals Inscriptions Moved From 109 Wallets - www.tokenpost.com"
-    },
-    {
-      "id": "dd50cb3dfd32d57f",
-      "headline": "US spot Bitcoin ETFs post weekly net inflows led by Fidelity",
-      "summary": "US spot Bitcoin ETFs recorded net inflows for the week, with Fidelity's fund drawing the largest share. Two days of outflows reduced the group's weekly total, and BlackRock's Friday outflow offset gains from other funds midweek.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-      "published": "2026-12-12T23:10:21.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/fidelity-bitcoin-keystone.webp",
-      "sourceTitle": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million"
     }
   ]
 }
