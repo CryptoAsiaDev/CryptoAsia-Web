@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-25T17:35:36.786Z",
+  "updated": "2026-12-26T02:43:16.959Z",
   "skipped": [
+    "83bf858575553050",
+    "b35d2b09edf24c5c",
     "9683ab7bbdbb7cd1",
     "b4a6ca52c722b011",
     "8eddeb31ae0e2abe",
@@ -298,11 +300,69 @@
     "7e014939a35bbfdd",
     "fd2604bd6b9e0745",
     "13e6d3d85ac80062",
-    "50f38b92949dd3ad",
-    "664d1a770da3ed1c",
-    "216e5c0d792c22f3"
+    "50f38b92949dd3ad"
   ],
   "items": [
+    {
+      "id": "f4e699a8ac8db126",
+      "headline": "NFT market value falls to $1.1B; CryptoPunks holds 41% share",
+      "summary": "The total value of the NFT market is reported at $1.1 billion, with CryptoPunks accounting for a 41% share of that figure.",
+      "category": "NFTs",
+      "chain": "Ethereum",
+      "source": "Google News: NFT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzdxU0dkcEN2RGlRUi1vM1lnYlRDalFZT0pteERCc0owcFRfc1VSbGxiSjZVNFZHclEtM3hZMlJocUFGUFB5SzJWOFE1QWN0dzVVcjRyaFBlR3l0eWJOWmthNjZrT0V3ak9sbzZlNUluWDRZN2hYMlVtU2ZQb1JKbkU4R3Z6SmhqQ1dqS0ljV3JFS05HdG1Ocg?oc=5",
+      "published": "2026-12-25T23:00:13.000Z",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/NFT-sector-market-cap-jumps-e1798194167413.webp",
+      "sourceTitle": "The NFT market cap is worth $1.1B now – CryptoPunks leads with a 41% share - AMBCrypto"
+    },
+    {
+      "id": "7eed84cb28d60871",
+      "headline": "Wall Street's Tokenized Stock Push in 2026 and Outlook",
+      "summary": "Tokenized stocks grew sharply in 2026 as Nasdaq, NYSE and DTCC adopted blockchain technology and regulatory hurdles eased. The market neared $5 billion.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stocks-2026-what-expect-2027/",
+      "published": "2026-12-25T23:00:00.000Z",
+      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/bullish-takes-aim-at-wall-streets-tokenized-stock-ownership-gap-768x432.png",
+      "sourceTitle": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027"
+    },
+    {
+      "id": "39d7a5d8a94a921a",
+      "headline": "Launchnodes to exit Ethereum validators after security breach",
+      "summary": "Lido operator Launchnodes plans to withdraw its Ethereum validators following a security breach. An onchain analysis estimates validators holding $289 million in Ether stopped performing duties two days before Lido disclosed the incident.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-25T21:50:46.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+      "sourceTitle": "Lido operator Launchnodes to exit Ethereum validators following security breach"
+    },
+    {
+      "id": "dfaa48dba474b52d",
+      "headline": "Cryptonews.net Lists Major Celebrity Crypto Controversies From 2026",
+      "summary": "Cryptonews.net has published a roundup of notable controversies involving celebrities and crypto in 2026. The excerpt provides no further details.",
+      "category": "Other",
+      "chain": "",
+      "source": "Google News: NFT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xQWs4ZGZuMWtkVk5KSldiZS1zdTdwa3VmNEFvSzNuM2o1RFhfTEhTUkVtNzJlQVFNeDZDeDBBREVrYUJlaHNWdUdSRG81YWxKRUpLaU1R?oc=5",
+      "published": "2026-12-25T20:15:34.000Z",
+      "image": "https://cnews24.ru/uploads/d73/d730daa50d3d7edf0756e8fc0ea41112d05e04d8.png",
+      "sourceTitle": "The Biggest Crypto Celebrity Controversies of 2026 - Cryptonews.net"
+    },
+    {
+      "id": "efb9ebd07b22c030",
+      "headline": "Flop Labs Supports Nearly 3,000 Miners and Explains Airdrop Rewards",
+      "summary": "Flop Labs has offered FLOP token support to nearly 3,000 miners and clarified how airdrop rewards work. Further details were not provided in the excerpt.",
+      "category": "Airdrops",
+      "chain": "",
+      "source": "Google News: airdrops",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdmY4VzRoZlJMaGRpS0xFR0pURnVOeHBIWDZPUDdKV19EZ0FPS1dObGVnQXVfV1dUUjZsdXNsYUc2WWY4eDBnY1B5dGdwVEMtVm03aXZDdnlJdkxfc3RkME1QeHE2SUpoZmxZTG5yQ29oTnFCQXc?oc=5",
+      "published": "2026-12-25T18:21:00.000Z",
+      "image": "https://www.kriptofoni.com/crop/16x9/uploads/2026/12/flop-labs-provides-flop-token-support-to-nearly-3-000-miners-and-clarifies-airdr.webp",
+      "sourceTitle": "Flop Labs Provides FLOP Token Support to Nearly 3,000 Miners and Clarifies Airdrop Rewards - Kriptofoni"
+    },
     {
       "id": "f31efce845a2b39e",
       "headline": "Crypto treasury firms face reckoning and shifting business models in 2026",
@@ -1203,66 +1263,6 @@
       "published": "2026-12-12T23:10:21.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/fidelity-bitcoin-keystone.webp",
       "sourceTitle": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million"
-    },
-    {
-      "id": "3fb51086f2240e71",
-      "headline": "XRP still far below record high as traders bet on weakness",
-      "summary": "XRP is trading about 78.5% under its all-time peak, and traders on Kalshi and Polymarket give low odds of a significant price rebound through 2027.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/xrps-78-fall-from-record-high-has-traders-betting-on-more-pain/",
-      "published": "2026-12-12T22:30:00.000Z",
-      "image": "https://static.news.bitcoin.com/XRP%E2%80%99s%2078%25%20Fall%20From%20Record%20High%20Has%20Traders%20Betting%20on%20More%20Pain.webp",
-      "sourceTitle": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain"
-    },
-    {
-      "id": "fac49df260fc2985",
-      "headline": "Bitcoin Mining Difficulty Drops 7.18% After Hashprice Low",
-      "summary": "Bitcoin's mining difficulty fell 7.18% following a retarget that slightly more than reversed a November 27 increase. The adjustment raises expected mining revenue per unit of computing power by 7.73%, assuming prices and block rewards stay unchanged.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
-      "published": "2026-12-12T20:49:00.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
-      "sourceTitle": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low"
-    },
-    {
-      "id": "1c880485eeea2a00",
-      "headline": "Trump Media moves 150 BTC to Binance as wallet declines",
-      "summary": "Trump Media transferred another 150 BTC to Binance on December 11, one week after a similar deposit. Its main wallet has reportedly fallen about 39% since December 3.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/",
-      "published": "2026-12-12T12:00:00.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/report-congressional-democrats-target-trumps-lucrative-crypto-ventures.png",
-      "sourceTitle": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%"
-    },
-    {
-      "id": "c5c4152de0e54238",
-      "headline": "Cboe and Ondo weigh a US venue for tokenized stocks",
-      "summary": "Cboe and Ondo have signed a memorandum to explore a US trading venue for tokenized stocks. The plan also covers tokenizing Cboe-listed stocks and ETFs for eligible overseas investors, and no launch date was announced.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
-      "published": "2026-12-12T02:50:49.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/dd59f7a3972cef26026a39071e6e474937fc0b51-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Cboe and Ondo Explore US Venue for Tokenized Stocks"
-    },
-    {
-      "id": "d49a7573ef4d6e25",
-      "headline": "Baltimore Sues Two Bitcoin ATM Operators Over Alleged Scam Proceeds",
-      "summary": "Baltimore officials filed suit against Bitstop and Express BTM after a two-year probe reportedly found at least 45% of cash deposited into Bitstop kiosks was linked to fraud.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/",
-      "published": "2026-12-12T01:15:00.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/07/coinatmradar-data-shows-global-crypto-atms-crash-from-38708-down-to-27945-machines-768x432.png",
-      "sourceTitle": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits"
     }
   ]
 }
