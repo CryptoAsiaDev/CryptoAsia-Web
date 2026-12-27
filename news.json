@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-27T02:10:57.708Z",
+  "updated": "2026-12-27T17:19:19.286Z",
   "skipped": [
+    "c6ba7b71071b2f0b",
+    "8f3a840e7ee6e766",
+    "cdf54e38faa222b8",
+    "fcdaf32b3e943526",
+    "f2e68c0933403463",
+    "22306f8c44b20250",
     "54928d1e0eec86bb",
     "87176bcf23e0c955",
     "9cc40dd921c2f3cc",
@@ -294,15 +300,57 @@
     "ced7aa8b08adafff",
     "3f9d2b799a38dbf9",
     "b8039d3944704fce",
-    "e95cdd82bad9828b",
-    "5bc7f1b266186fd6",
-    "cab48bcd12d7665a",
-    "83f1b6b160f9dda2",
-    "a7595c0c58637a8a",
-    "e4947cee5672bbd6",
-    "61556c2220dab93b"
+    "e95cdd82bad9828b"
   ],
   "items": [
+    {
+      "id": "434af3ad00022a7c",
+      "headline": "Bank of Korea plans larger February deposit token trial",
+      "summary": "The Bank of Korea will run a second Project Hangang test in February, with a higher participant cap and new transfers between digital wallets. The expanded trial follows the first round.",
+      "category": "Asia",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+      "published": "2026-12-27T16:14:33.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/84277c9ac6ff307e757672449c93e57611ec5758-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Bank of Korea Sets February for Bigger Deposit Token Trial"
+    },
+    {
+      "id": "18bedde1d531f694",
+      "headline": "Tokenized gold kept trading over Christmas as Tether and Paxos price gap grew",
+      "summary": "Tether Gold traded above PAX Gold in every five-minute interval where both tokens traded against USDT on Binance over the Christmas period. The median gap widened notably from the previous week.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+      "published": "2026-12-27T15:04:45.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-gold-pax-gold-binance.webp",
+      "sourceTitle": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%"
+    },
+    {
+      "id": "765b4577aa5bde3f",
+      "headline": "Proposed 7% Cardano staking margin could shift pool fee outcomes",
+      "summary": "A proposed 7% margin on Cardano staking pools could lower fees for one pool and raise them for another, depending on how rewards arrive across epochs. The example pool's outcome varies with reward timing.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
+      "published": "2026-12-27T14:04:42.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-7-percent-proposal.webp",
+      "sourceTitle": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s"
+    },
+    {
+      "id": "4248afd5ba16e0b3",
+      "headline": "Grayscale Bitcoin ETFs showed over 2% premiums on Christmas Eve",
+      "summary": "Bitcoin fell 2.05% on Coinbase between the early market close and the funds' usual valuation time, which may explain most of the reported premiums.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+      "published": "2026-12-27T13:04:56.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-early-close.webp",
+      "sourceTitle": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve"
+    },
     {
       "id": "6db6ada0fbd67a3a",
       "headline": "USDC's share of Solana's stablecoin market has fallen below half",
@@ -1214,55 +1262,6 @@
       "published": "2026-12-14T09:41:50.000Z",
       "image": "https://assets.beincrypto.com/img/otzBDKO2bauj90JWlJCnGaP_jrs=/smart/38a83f3af38f40108f77a9ce25f810e7",
       "sourceTitle": "Are Stablecoins Ready for Everyday Payments? Crypto's 2027 Test"
-    },
-    {
-      "id": "7adc66dd055ff770",
-      "headline": "Bitcoin and gold fell alike after Fed hike; only gold recovered",
-      "summary": "Bitcoin and gold both dropped on the same day after last week's Fed rate hike. Halfway through December, Bitcoin is down about 21% while gold is up about 2%.",
-      "category": "Markets",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/bitcoin-gold-december-fed-rate-hike/",
-      "published": "2026-12-14T09:11:17.000Z",
-      "image": "https://assets.beincrypto.com/img/urr06JH3GJYfiITOAwWaxDqIHn4=/smart/e5a97289604e489c99d76528b1598bb7",
-      "sourceTitle": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December"
-    },
-    {
-      "id": "57c28fb10b7fcebc",
-      "headline": "Are airdrops still a way to earn money?",
-      "summary": "An article asks whether users can still profit from crypto airdrops. The excerpt is brief and gives no further detail.",
-      "category": "Airdrops",
-      "chain": "",
-      "source": "Google News: airdrops",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWlSaVRweVJndThoTVpYNUFiaDJ5UVNGZ1hNb0g0bE1RODRObnNhTE5SNkxLRzVVRGNIUmNhMnU1X1RfVXU2ZUlCVVVzYnhxQzVjM1NVLUFXeE4tMWdOSXE0SGpobXo4OVdHYzlUN0p2bVBVNlYzbmhXd2dzQTk3MDBR?oc=5",
-      "published": "2026-12-13T07:05:35.000Z",
-      "image": "",
-      "sourceTitle": "Chasing easy money: Can you still make money from airdrops? - Traders Union",
-      "imgRetry": 1
-    },
-    {
-      "id": "e0e1625794dcd57d",
-      "headline": "Russian fintech A7 reportedly received $10.4 billion in USDT",
-      "summary": "According to a Financial Times report, six months of USDT inflows were traced to wallets controlled by the Russian fintech A7. The report also says Tether froze six of the 169 wallets it identified.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
-      "published": "2026-12-13T06:52:24.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b5af58c9a94210d1f4d682d025dfb9f643a519c-2048x1152.webp?fm=webp&q=85",
-      "sourceTitle": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says"
-    },
-    {
-      "id": "bdfe1eae8ad22ddc",
-      "headline": "Ethereum validator exit queue swells to about $2.2B",
-      "summary": "Ethereum's staking exit queue is nearing 1.5 million ETH, valued at roughly $2.2 billion. Validator withdrawal requests have risen 186% over just 10 days.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/",
-      "published": "2026-12-13T04:45:00.000Z",
-      "image": "https://static.news.bitcoin.com/Ethereum%E2%80%99s%20%242.2B%20Staking%20Exodus%20Leaves%20Validators%20Waiting%2027%20Days.webp",
-      "sourceTitle": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days"
     }
   ]
 }
