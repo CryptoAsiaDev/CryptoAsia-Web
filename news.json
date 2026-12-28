@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-28T02:37:14.691Z",
+  "updated": "2026-12-28T21:25:54.381Z",
   "skipped": [
+    "1c404ca6e402d806",
+    "62d26e105e59d272",
+    "a7ba8a4f4ac48cb7",
+    "b22ed8808aaeebae",
+    "3ef2aa32d22d9b24",
     "59af7d6da2e7c309",
     "ea9ae0f3a68c48dc",
     "69a7f3f240acfca9",
@@ -295,14 +300,33 @@
     "db57f3b2047da78a",
     "c0546b941acd6e9d",
     "39ddc0211d05f4e5",
-    "f9b2cfce6ed2acf4",
-    "d39207d1cab1c4de",
-    "9431c60ad6a81928",
-    "79eba1d0039eefab",
-    "45c046dfcf9be83e",
-    "a292da35e88357f1"
+    "f9b2cfce6ed2acf4"
   ],
   "items": [
+    {
+      "id": "dbaad3d93792c447",
+      "headline": "SEC proposal could bring crypto and tokenized assets to brokerages",
+      "summary": "A proposed SEC rule change may open new ways to distribute tokenized investments. Industry experts say it could also put traditional brokers in closer competition with crypto exchanges.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "published": "2026-12-28T20:34:24.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/4eba9c34ce7d85df8110b2eec67922156b004e9d-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal"
+    },
+    {
+      "id": "88ebf50938130b45",
+      "headline": "Strategy halts Bitcoin buys, spends $243M repurchasing preferred shares",
+      "summary": "Strategy, the largest corporate Bitcoin holder, paused its eight-week buying streak and spent about $243 million buying back preferred stock. Its holdings stayed at 855,000 BTC as of Dec. 27.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+      "published": "2026-12-28T20:04:22.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-strc-buyback-switch.webp",
+      "sourceTitle": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock"
+    },
     {
       "id": "224ac6b1080c16d1",
       "headline": "Curve DAO opens six votes on soft-pausing 100 pools",
@@ -1238,30 +1262,6 @@
       "published": "2026-12-16T03:30:00.000Z",
       "image": "https://static.news.bitcoin.com/bitcoin%20retests%20crash%20low.webp",
       "sourceTitle": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue"
-    },
-    {
-      "id": "45aecc93881778b0",
-      "headline": "Bitcoin supply held at a loss reaches highest level since 2015",
-      "summary": "Research firm K33 says about 60.7% of bitcoin's circulating supply is now held at a loss, the largest share since 2015. The figure comes as bitcoin gave back its first weekly gain since October.",
-      "category": "Markets",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-      "published": "2026-12-15T16:05:02.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
-      "sourceTitle": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October"
-    },
-    {
-      "id": "ec6f7954dfce2e36",
-      "headline": "BoE keeps £40 billion stablecoin cap in final UK framework",
-      "summary": "The Bank of England has kept its £40 billion cap on stablecoin issuance in its final framework. The rules also include strict reserve and redemption requirements.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-      "published": "2026-12-15T15:10:47.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
-      "sourceTitle": "Bank of England keeps £40 billion cap in final UK stablecoin framework"
     }
   ]
 }
