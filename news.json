@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-27T17:19:19.286Z",
+  "updated": "2026-12-28T02:37:14.691Z",
   "skipped": [
+    "59af7d6da2e7c309",
+    "ea9ae0f3a68c48dc",
+    "69a7f3f240acfca9",
+    "3aaf602d5e4d5232",
+    "0ee8ba42099588df",
+    "b1caa1c1ef0d179f",
+    "7550c603cf29177b",
+    "9bfb6331d3869d5a",
+    "720b3df2be6b20f5",
+    "ededc1eeec77c6e5",
     "c6ba7b71071b2f0b",
     "8f3a840e7ee6e766",
     "cdf54e38faa222b8",
@@ -290,19 +300,33 @@
     "9431c60ad6a81928",
     "79eba1d0039eefab",
     "45c046dfcf9be83e",
-    "a292da35e88357f1",
-    "10e8e8bc2dbbdc68",
-    "aa31fd599a0309c3",
-    "d3fd82772d37240f",
-    "962461523e069516",
-    "f1c6ae68ac10ab97",
-    "e6435e85a44c77b4",
-    "ced7aa8b08adafff",
-    "3f9d2b799a38dbf9",
-    "b8039d3944704fce",
-    "e95cdd82bad9828b"
+    "a292da35e88357f1"
   ],
   "items": [
+    {
+      "id": "224ac6b1080c16d1",
+      "headline": "Curve DAO opens six votes on soft-pausing 100 pools",
+      "summary": "Curve DAO has opened six governance proposals that would stop older pools from automatically moving their liquidity concentration. Swaps, deposits and withdrawals would remain available.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/defi/curve-dao-opens-six-votes-to-soft-pause-100-pools",
+      "published": "2026-12-27T23:25:07.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/4ea6614450575f7f24ab69b2741335b1dfa84259-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Curve DAO Opens Six Votes to ‘Soft-Pause’ 100 Pools"
+    },
+    {
+      "id": "f55cedef70c83459",
+      "headline": "Stablecoin transfer volume reaches $88.5 trillion as supply shrinks",
+      "summary": "Coinbase research found that stablecoin dollars changed hands more often on average over the period. The piece also notes why such transfer activity is difficult to equate with real-world payments.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+      "published": "2026-12-27T23:00:18.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-swap-transfers.webp",
+      "sourceTitle": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?"
+    },
     {
       "id": "434af3ad00022a7c",
       "headline": "Bank of Korea plans larger February deposit token trial",
@@ -1238,30 +1262,6 @@
       "published": "2026-12-15T15:10:47.000Z",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
       "sourceTitle": "Bank of England keeps £40 billion cap in final UK stablecoin framework"
-    },
-    {
-      "id": "88522bec31b164ff",
-      "headline": "Buterin suggests 160-bit security target for Ethereum",
-      "summary": "Vitalik Buterin has proposed a 160-bit security target for Ethereum, which he said would help the network withstand AI-driven threats. He also argued that going beyond 160 bits would be excessive and would force a change to the network's address format.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-      "published": "2026-12-15T07:20:59.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg",
-      "sourceTitle": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof"
-    },
-    {
-      "id": "23a4a6db5ce837a7",
-      "headline": "Stablecoins Face Questions Over Use in Everyday Payments",
-      "summary": "A European Banking Authority report points to a wide gap between stablecoin transfer volumes and everyday retail payments. It cites estimates of about $400 billion a year in stablecoin retail payments.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/stablecoin-payments-2027-business-finance-ai-agents/",
-      "published": "2026-12-14T09:41:50.000Z",
-      "image": "https://assets.beincrypto.com/img/otzBDKO2bauj90JWlJCnGaP_jrs=/smart/38a83f3af38f40108f77a9ce25f810e7",
-      "sourceTitle": "Are Stablecoins Ready for Everyday Payments? Crypto's 2027 Test"
     }
   ]
 }
