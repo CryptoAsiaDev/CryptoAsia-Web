@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-28T21:25:54.381Z",
+  "updated": "2026-12-29T04:32:04.587Z",
   "skipped": [
+    "284387ef669d34c0",
+    "5eab731434f783e4",
+    "74c2739564b1a6a0",
+    "08590e5cbdf31b40",
+    "ecf691c0d5e955b9",
     "1c404ca6e402d806",
     "62d26e105e59d272",
     "a7ba8a4f4ac48cb7",
@@ -295,14 +300,21 @@
     "6e00cf3a05fd0581",
     "da58fe0debe53450",
     "e290a6ff82fe766c",
-    "92d449014aee87d8",
-    "8b5e0cd098e10b6e",
-    "db57f3b2047da78a",
-    "c0546b941acd6e9d",
-    "39ddc0211d05f4e5",
-    "f9b2cfce6ed2acf4"
+    "92d449014aee87d8"
   ],
   "items": [
+    {
+      "id": "7f8c9d766dab4c27",
+      "headline": "Bitcoin climbs 6% as active addresses fall to multi-year low",
+      "summary": "Glassnode attributed a Christmas-period Bitcoin rally to spot and futures buying. Over the same stretch, active Bitcoin addresses reached their lowest level in a series dating back to 2020.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+      "published": "2026-12-29T01:00:01.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitcoin-switchboard.webp",
+      "sourceTitle": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020"
+    },
     {
       "id": "dbaad3d93792c447",
       "headline": "SEC proposal could bring crypto and tokenized assets to brokerages",
@@ -1250,18 +1262,6 @@
       "published": "2026-12-16T03:55:00.000Z",
       "image": "https://img-cdn.publive.online/fit-in/1200x675/trade-brains/media/media_files/2026/12/16/what-happened-to-nfts-2026-12-16-09-23-14.png",
       "sourceTitle": "What Happened to NFTs? The Rise, Crash and Quiet Comeback of Digital Collectibles - Trade Brains"
-    },
-    {
-      "id": "af7be21fa61b3c57",
-      "headline": "Bitcoin Revisits Crash Low; Bitrue Watches $40,000 Level",
-      "summary": "Bitcoin has given back most of its December rebound, according to Bitrue, which expects the decline to hold above the crash low. A daily close below $40,000 would invalidate the double-bottom pattern Bitrue sees forming.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
-      "published": "2026-12-16T03:30:00.000Z",
-      "image": "https://static.news.bitcoin.com/bitcoin%20retests%20crash%20low.webp",
-      "sourceTitle": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue"
     }
   ]
 }
