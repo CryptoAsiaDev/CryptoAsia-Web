@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-29T04:32:04.587Z",
+  "updated": "2026-12-29T18:41:34.890Z",
   "skipped": [
+    "a96c8617dc297738",
+    "3b65ba69758b3df0",
+    "ecf9445feb58cda4",
+    "4e716c37843213af",
+    "455e0fb3a8c16b71",
     "284387ef669d34c0",
     "5eab731434f783e4",
     "74c2739564b1a6a0",
@@ -295,14 +300,57 @@
     "86b68210df086739",
     "e3885d2b0bc94c86",
     "b8c8cb4941cc1a47",
-    "a70a40336c214572",
-    "f5e3b060247f6d44",
-    "6e00cf3a05fd0581",
-    "da58fe0debe53450",
-    "e290a6ff82fe766c",
-    "92d449014aee87d8"
+    "a70a40336c214572"
   ],
   "items": [
+    {
+      "id": "aeff9ec2c7870883",
+      "headline": "SoFi and Paxos Reportedly Seek GENIUS Act Approval",
+      "summary": "Reports say SoFi and Paxos have applied for approval under the GENIUS Act. A pending application alone would not let them keep issuing payment stablecoins in the US once the law takes effect.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/sofi-paxos-reportedly-seek-genius-act-approval",
+      "published": "2026-12-29T17:48:29.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/857f580af7fa827f43264cd4308b2ca019b8c405-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "SoFi, Paxos Reportedly Seek GENIUS Act Approval"
+    },
+    {
+      "id": "1261dbac2919eab3",
+      "headline": "Kazakhstan to direct mined bitcoin into a state reserve",
+      "summary": "Approved miners can buy electricity under 10-year contracts and must hand over a share of their rewards to the reserve. The arrangement applies after eligible power costs are accounted for.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/regulation/kazakhstan-says-mined-bitcoin-is-bound-for-state-reserve",
+      "published": "2026-12-29T17:45:12.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/4e38ac12d4fcba461fd13636d465806ce1914c12-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Kazakhstan Says Mined Bitcoin Is Bound for State Reserve"
+    },
+    {
+      "id": "4698e32a2ada2ce0",
+      "headline": "China's Offshore Yuan Stablecoin Rules Trace Back to February",
+      "summary": "A notice effective since February 6 requires Chinese regulatory approval for yuan-pegged stablecoins issued offshore, even by issuers based abroad.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/china-s-offshore-yuan-stablecoin-curbs-date-to-february",
+      "published": "2026-12-29T17:44:06.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/075ebc36e07e73710777b61f5c7e460980f4d657-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "China’s Offshore Yuan Stablecoin Curbs Date to February"
+    },
+    {
+      "id": "e96c5628762df221",
+      "headline": "Brasil Bitcoin exchange pauses operations after suspected hack",
+      "summary": "Brazilian exchange Brasil Bitcoin has halted operations following a suspected hack. The incident came less than three weeks after it released its first proof-of-reserves report under a court order.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-29T17:41:49.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
+      "sourceTitle": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack"
+    },
     {
       "id": "7f8c9d766dab4c27",
       "headline": "Bitcoin climbs 6% as active addresses fall to multi-year low",
@@ -1214,54 +1262,6 @@
       "published": "2026-12-16T15:00:00.000Z",
       "image": "",
       "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
-    },
-    {
-      "id": "da07a642c1c27299",
-      "headline": "Bitcoin benefits from softer inflation and lower Treasury yields",
-      "summary": "Bitcoin recovered ahead of the US producer-price report, though spot buying remains weak. Steadier ETF inflows would be needed to make a sustained rebound more convincing.",
-      "category": "Markets",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-      "published": "2026-12-16T10:00:09.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder.webp",
-      "sourceTitle": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing"
-    },
-    {
-      "id": "e60b60f39399e118",
-      "headline": "Gemini Ranks 30th Among 55 Exchanges on Live Index",
-      "summary": "Gemini places 30th of 55 crypto exchanges on the BeInCrypto Live Index, trailing names such as Tapbit, Swissquote and CoinW despite its Nasdaq listing.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/gemini-trails-29-crypto-exchanges/",
-      "published": "2026-12-16T09:37:27.000Z",
-      "image": "https://assets.beincrypto.com/img/dRaDcSV2J6Qop_j8nFm5E8E364Q=/smart/80a1dc19ad2949aba9f354a32db7267c",
-      "sourceTitle": "Gemini Trails 29 Crypto Exchanges Despite Its Nasdaq Listing"
-    },
-    {
-      "id": "91922e7ea9608ee5",
-      "headline": "Crypto insurers may examine post-quantum plans at renewals",
-      "summary": "Insurance providers could start reviewing crypto firms' quantum resistance efforts when policies come up for renewal. The excerpt notes that insurance availability may influence how the industry approaches quantum-resistant security.",
-      "category": "Other",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-16T04:32:00.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg",
-      "sourceTitle": "Crypto insurers could scrutinize post-quantum plans at next renewals"
-    },
-    {
-      "id": "5135a5ff63c9afb3",
-      "headline": "Looking back at NFTs' boom, bust and quiet recovery",
-      "summary": "An overview piece traces the rise and crash of digital collectibles, followed by a subdued comeback. The excerpt gives no further details.",
-      "category": "NFTs",
-      "chain": "Multi",
-      "source": "Google News: NFT",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUE3M29pdW85aENibDMyU090YmRKMHZfR2pnLVFiSjh5U2R1eUJkeVlsTUV3dk9jR1NzZ0t6RXphNXZNTXpBRUxjaElKRkNLVzJGcjhxUDNuS2RHcDFDTFdDN1NrUWMydHg4WHVEMkUtcVdzdV9EeE1jLVM5NEZIS2tKaHZmX2tXRVBWZzdvTnc5cVhTQjEyS2VPc1ZBaEJSMWUtZkdZOUxTeExXY0V2WERwa1kxQ2ZRN2c?oc=5",
-      "published": "2026-12-16T03:55:00.000Z",
-      "image": "https://img-cdn.publive.online/fit-in/1200x675/trade-brains/media/media_files/2026/12/16/what-happened-to-nfts-2026-12-16-09-23-14.png",
-      "sourceTitle": "What Happened to NFTs? The Rise, Crash and Quiet Comeback of Digital Collectibles - Trade Brains"
     }
   ]
 }
