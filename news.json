@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29T18:41:34.890Z",
+  "updated": "2026-12-30T03:13:01.042Z",
   "skipped": [
+    "1444302ae3f1e02c",
+    "8b1da04a71ad8235",
+    "8b0f611d550ea3b2",
+    "a1431298fda85939",
+    "d84c1279450475b8",
+    "1e4681a5a095a0ab",
+    "930af4f7d75238b2",
     "a96c8617dc297738",
     "3b65ba69758b3df0",
     "ecf9445feb58cda4",
@@ -293,16 +300,69 @@
     "af00e3fdb3a2e090",
     "6138b9b26525c2d1",
     "47bd12795da1f18f",
-    "b6566f4315430173",
-    "a260c85a2c92ba33",
-    "9368ad7382e45989",
-    "0b82445c00ab8f10",
-    "86b68210df086739",
-    "e3885d2b0bc94c86",
-    "b8c8cb4941cc1a47",
-    "a70a40336c214572"
+    "b6566f4315430173"
   ],
   "items": [
+    {
+      "id": "e2a6e4c58d3215ae",
+      "headline": "Aave limits Chainlink deposits while raising capacity for wrapped Bitcoin",
+      "summary": "Aave's tracker indicated the Ethereum Core market has room for roughly 60,000 more LINK, which will be shared between new depositors and existing borrowers. The change also expands capacity for Coinbase's wrapped Bitcoin.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+      "published": "2026-12-30T03:10:35.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/link-deposit-ceiling-squeeze.webp",
+      "sourceTitle": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin"
+    },
+    {
+      "id": "1292626c7c4ba49d",
+      "headline": "BlackRock's Bitcoin ETF options draw open interest matching four exchanges",
+      "summary": "According to a Glassnode comparison, BlackRock's IBIT accounts for about half of open interest, rivaling four crypto exchanges combined. The product is a single US-listed fund.",
+      "category": "Markets",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
+      "published": "2026-12-30T00:39:23.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/59c15d8b44f8a053f966b4a1201474325a762836-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges"
+    },
+    {
+      "id": "84533eb6083c51ad",
+      "headline": "Aave proposal could trigger early liquidations of $139.6M staking strategy",
+      "summary": "A LlamaRisk proposal would lower the liquidation threshold for affected Ethereum loans to 93.5%, below StakeWise's documented 94.5% exit trigger. The change could expose a $139.6 million Ethereum staking strategy to premature liquidations.",
+      "category": "Altcoins",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+      "published": "2026-12-30T00:10:12.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/boost-safeguard-staircase.webp",
+      "sourceTitle": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations"
+    },
+    {
+      "id": "4a0304f6d1286083",
+      "headline": "21Shares plans to close nine US crypto ETFs in January",
+      "summary": "Asset manager 21Shares will shut down nine US crypto exchange-traded funds next month. The closures include Ethereum and Solana staking funds and a Dogecoin fund, after a routine review of its US lineup.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-29T23:02:40.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+      "sourceTitle": "21Shares to shutter 9 US crypto ETFs in January"
+    },
+    {
+      "id": "16f9832f7dacecf0",
+      "headline": "Strategy buys 2,500 BTC, yet Bitcoin per share drops 5%",
+      "summary": "Strategy spent $1.17 billion repurchasing preferred stock over four weeks, which exceeds its Bitcoin investment by more than tenfold. The company's Bitcoin holdings per share declined despite the purchase.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-29T22:12:43.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
+      "sourceTitle": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%"
+    },
     {
       "id": "aeff9ec2c7870883",
       "headline": "SoFi and Paxos Reportedly Seek GENIUS Act Approval",
@@ -1202,66 +1262,6 @@
       "published": "2026-12-17T02:12:58.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/85ca22d1ffc0f922853419a45479fa95520efce7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
       "sourceTitle": "G20 Leaders’ Miami Declaration Leaves Out Crypto"
-    },
-    {
-      "id": "c04020a82f89c81a",
-      "headline": "SEC staff sees no registration needed for some DeFi lending",
-      "summary": "SEC staff has said certain decentralized finance lending activities do not require registration. Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho making up over half.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-17T00:44:15.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
-      "sourceTitle": "SEC staff says certain DeFi lending activities don’t require registration"
-    },
-    {
-      "id": "a363cf264a2930dc",
-      "headline": "Robinhood applies for US national bank charter, joining other crypto firms",
-      "summary": "Robinhood is seeking a national trust bank charter, following crypto exchange OKX and payments firm MoonPay in recent weeks.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "2026-12-16T23:54:23.000Z",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
-      "sourceTitle": "Robinhood joins crypto firms seeking US national bank charters"
-    },
-    {
-      "id": "2e0aef771acb104c",
-      "headline": "Trump family's crypto holdings lose nearly $4 billion in 2026",
-      "summary": "The Trump family's crypto holdings have fallen by almost $4 billion this year, with the WLFI token dropping sharply. Rising borrowing costs and scrutiny of bitcoin transfers were also cited.",
-      "category": "Markets",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/crypto-news/trump-familys-crypto-fortune-down-nearly-4-billion-2026-cnbc/",
-      "published": "2026-12-16T19:35:00.000Z",
-      "image": "https://static.news.bitcoin.com/Analysis%20Finds%20Trump%20Family%E2%80%99s%20Crypto%20Fortune%20Down%20Nearly%20%244%20Billion%20in%202026.webp",
-      "sourceTitle": "Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC"
-    },
-    {
-      "id": "317ab64f03db622a",
-      "headline": "Robinhood applies for OCC national trust bank charter",
-      "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services. The move concerns how it would hold crypto assets for clients.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-      "published": "2026-12-16T19:21:42.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
-      "sourceTitle": "Robinhood seeks OCC national trust bank charter to provide crypto custody"
-    },
-    {
-      "id": "f893b742fd7c88c5",
-      "headline": "Mosta Expands Stablecoin Business Cards to 160 Countries via Reap",
-      "summary": "Mosta is extending its stablecoin business cards to 160 countries, using a network that Kraken's parent Payward acquired this year. The firm will also help design cards for AI agents.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-      "published": "2026-12-16T15:00:00.000Z",
-      "image": "",
-      "sourceTitle": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap"
     }
   ]
 }
