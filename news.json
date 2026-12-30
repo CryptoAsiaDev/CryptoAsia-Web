@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-30T03:13:01.042Z",
+  "updated": "2026-12-30T18:21:43.561Z",
   "skipped": [
+    "eb4052e39889265b",
+    "89850f3e96b2bf7e",
+    "27b9ca2c79eed135",
+    "8b601db536d09eeb",
+    "4f0c71f555d0b118",
     "1444302ae3f1e02c",
     "8b1da04a71ad8235",
     "8b0f611d550ea3b2",
@@ -295,14 +300,69 @@
     "bf0f33c65937258e",
     "6c405e1c9493a33d",
     "c09fc8367b1afad1",
-    "890a510869060526",
-    "ae6f236ad3177dda",
-    "af00e3fdb3a2e090",
-    "6138b9b26525c2d1",
-    "47bd12795da1f18f",
-    "b6566f4315430173"
+    "890a510869060526"
   ],
   "items": [
+    {
+      "id": "bcd91e2254a2fc24",
+      "headline": "New York regulator updates stablecoin rules to match GENIUS Act",
+      "summary": "New York's top financial regulator is aligning its stablecoin regulation with the GENIUS Act, a federal law enacted last year. The excerpt does not give further details.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "published": "2026-12-30T17:22:18.000Z",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1333624652-594x594-1.jpg",
+      "sourceTitle": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout"
+    },
+    {
+      "id": "0c9601f123cea7b9",
+      "headline": "Bitcoin.Tax Reports Breach of Customer Data Backups",
+      "summary": "Crypto tax service Bitcoin.Tax disclosed a breach affecting copies of customer data. Users were urged to revoke exchange API keys and reset two-factor authentication, and the company could not yet confirm which files were copied.",
+      "category": "Other",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/bitcoin-tax-discloses-breach-of-customer-data-backups",
+      "published": "2026-12-30T16:51:39.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/90451e9adbe0408e3d52e0f2d5704274fc21cdd0-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Bitcoin.Tax Discloses Breach of Customer Data Backups"
+    },
+    {
+      "id": "d9b56945a7a02921",
+      "headline": "New York says its stablecoin rules align with federal law",
+      "summary": "New York is seeking certification that its stablecoin issuer guidance complies with the federal GENIUS Act, which takes effect in 19 days.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "published": "2026-12-30T16:47:55.000Z",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c2139b7674a59fe930af251fac55d7854178a153-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "sourceTitle": "New York says new stablecoin regime meets GENIUS Act standards"
+    },
+    {
+      "id": "c1e10876a42da885",
+      "headline": "CME Asks Court to Classify Some Crypto Perpetuals as Swaps",
+      "summary": "CME is asking a court to treat certain crypto perpetual contracts as swaps. Coinbase's clearing partner Nodal Clear is licensed for futures rather than swaps, which could affect Coinbase's perpetuals clearing.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/converge/regulation/when-coinbase-could-need-a-new-bitcoin-perps-clearer",
+      "published": "2026-12-30T16:41:34.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ce1422b07f0e695c515d556e49496d8c2a28ba2d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "When Coinbase Could Need a New Bitcoin Perps Clearer"
+    },
+    {
+      "id": "bb843092359382e6",
+      "headline": "Coinbase Says Christmas Day Breach Cost $87.5 Million",
+      "summary": "Coinbase has confirmed a Christmas Day incident cost it $87.5 million, which it attributes to a flaw in its Solana deposit software that an attacker used to withdraw funds.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "published": "2026-12-30T16:36:58.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase-phone-decrypt-style-01-gID_7.png",
+      "sourceTitle": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
+    },
     {
       "id": "e2a6e4c58d3215ae",
       "headline": "Aave limits Chainlink deposits while raising capacity for wrapped Bitcoin",
@@ -1202,66 +1262,6 @@
       "published": "2026-12-17T22:59:41.000Z",
       "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
       "sourceTitle": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor"
-    },
-    {
-      "id": "b8cd048d5ee9b11a",
-      "headline": "SEC Staff Eases Securities Rules Clarity for Onchain Lending Pools",
-      "summary": "SEC staff has clarified how securities rules apply to onchain lending pools. A legal expert cautions that enforcement risks and limits remain for DeFi and tokenized assets.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/regulation-and-legal/sec-staff-clarifies-securities-rules-onchain-lending-pools-legal-risks-remain/",
-      "published": "2026-12-17T22:45:00.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/sec5-1-768x432.jpg",
-      "sourceTitle": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain"
-    },
-    {
-      "id": "2bccd3f9a6351778",
-      "headline": "Proposed Solana inflation changes could trim staking rewards over three years",
-      "summary": "A proposed issuance schedule for Solana would reduce staking rewards for delegators and lessen dilution for holders who do not stake. The change has not yet been activated.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
-      "published": "2026-12-17T22:40:30.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
-      "sourceTitle": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years"
-    },
-    {
-      "id": "e40e0c45265afc97",
-      "headline": "Binance Announces Timeline for Quantum-Resistant Security Upgrades",
-      "summary": "Binance plans to complete selected system upgrades by Jan. 31. The exchange has also committed at least $10 million to help blockchains get ready for quantum threats.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
-      "published": "2026-12-17T16:50:28.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/7fb6f68b9d8183d92a2dcd0876b1e5893d051972-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "sourceTitle": "Binance Sets Dates for Post-Quantum Security Upgrades"
-    },
-    {
-      "id": "e5b7c994bd199568",
-      "headline": "S&P Global rates Ethereum highest in blockchain risk report",
-      "summary": "A new S&P Global blockchain risk assessment gave Ethereum the top score among the networks reviewed, placing it ahead of Solana, Arbitrum and Base.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "published": "2026-12-17T16:28:17.000Z",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
-      "sourceTitle": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last"
-    },
-    {
-      "id": "a25f580859d51a21",
-      "headline": "G20 Miami Declaration Omits Crypto Mandate",
-      "summary": "The G20 leaders' declaration from the Miami summit did not give regulators or standard-setters a new crypto mandate, despite the US presidency placing digital assets on its finance agenda.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-      "published": "2026-12-17T02:12:58.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/85ca22d1ffc0f922853419a45479fa95520efce7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "sourceTitle": "G20 Leaders’ Miami Declaration Leaves Out Crypto"
     }
   ]
 }
