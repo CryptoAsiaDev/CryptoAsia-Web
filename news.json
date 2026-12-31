@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-31T03:20:39.615Z",
+  "updated": "2026-12-31T18:34:11.886Z",
   "skipped": [
+    "6f4ee247a03f57cd",
+    "c0f9328930afb507",
+    "0d51aae9e84fe4e5",
+    "49a9b42618b20b34",
     "754c70b95582a808",
     "6da92fb8a87540cd",
     "2d56ae93bff1f947",
@@ -296,13 +300,33 @@
     "cba1c52db66d704e",
     "6f3f956ffa71f411",
     "e46f5230ec4cd18b",
-    "92219d4d4689ac9f",
-    "d56f4accd3fc8a22",
-    "69c129cac72266d7",
-    "51639d903aabab1a",
-    "8e7f947c44259871"
+    "92219d4d4689ac9f"
   ],
   "items": [
+    {
+      "id": "ee98f8c452ebeb08",
+      "headline": "Bitcoin gives back most of its year-end gains near $50,000",
+      "summary": "Bitcoin's price slid sharply on Bitstamp, a move about five times its typical hourly swing over the prior 30 hours. The drop has erased most of its New Year's Eve rally.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
+      "published": "2026-12-31T18:15:01.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-descending-weight.webp",
+      "sourceTitle": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding"
+    },
+    {
+      "id": "4ff0f9dbeaa6cb7a",
+      "headline": "Bitcoin hovers near $50K as US stocks slide on final session",
+      "summary": "Bitcoin was trying to end the year above a key psychological price level while US stocks fell during the last Wall Street trading day of 2026.",
+      "category": "Markets",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2026-12-31T17:32:01.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
+      "sourceTitle": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session"
+    },
     {
       "id": "bcd91e2254a2fc24",
       "headline": "New York regulator updates stablecoin rules to match GENIUS Act",
@@ -1238,30 +1262,6 @@
       "published": "2026-12-17T23:50:43.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-exit-clock.webp",
       "sourceTitle": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens"
-    },
-    {
-      "id": "8eba55581fe32cd0",
-      "headline": "FBI flags North Korean job scam aimed at crypto workers",
-      "summary": "The FBI has warned about a suspected North Korean job scam targeting crypto staff. It named four domains linked to a fake company, CITA Lab, and asked people who had contact with it to come forward.",
-      "category": "Regulation",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
-      "published": "2026-12-17T23:46:29.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dfd625aaaf2ea6075a4765979a3c39056a2248a-2048x1152.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
-      "sourceTitle": "FBI Warns of North Korean Job Scam Targeting Crypto Staff"
-    },
-    {
-      "id": "0eef05ff37579c99",
-      "headline": "Ledger Data Exposed Again Via Reviews Vendor Breach",
-      "summary": "Ledger says a breach at a product reviews provider may have exposed which hardware wallet customers made purchases and when. The exposure could let scammers more convincingly impersonate the company's support staff.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "published": "2026-12-17T22:59:41.000Z",
-      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
-      "sourceTitle": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor"
     }
   ]
 }
