@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-31T18:34:11.886Z",
+  "updated": "2027-01-01T03:28:26.694Z",
   "skipped": [
+    "817221694ac6851f",
+    "78749f00dedcec33",
+    "8abea071dc08a2c2",
+    "8b7f37f06891d87e",
     "6f4ee247a03f57cd",
     "c0f9328930afb507",
     "0d51aae9e84fe4e5",
@@ -296,13 +300,21 @@
     "f0297c5a3360c45b",
     "4334322a3bceead2",
     "ec2f26609670495e",
-    "131b986f1c30490f",
-    "cba1c52db66d704e",
-    "6f3f956ffa71f411",
-    "e46f5230ec4cd18b",
-    "92219d4d4689ac9f"
+    "131b986f1c30490f"
   ],
   "items": [
+    {
+      "id": "c0267770ab11fb7a",
+      "headline": "New York loosens stablecoin listing rules in place since 2023",
+      "summary": "New York is easing restrictions on stablecoin listings that have applied since 2023. Exchanges with approved policies must still review each qualifying coin and give regulators at least 10 business days' written notice before listing it.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+      "published": "2027-01-01T02:10:39.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/new-york-selective-wicket.webp",
+      "sourceTitle": "New York eases stablecoin listing restrictions that have been in place since 2023"
+    },
     {
       "id": "ee98f8c452ebeb08",
       "headline": "Bitcoin gives back most of its year-end gains near $50,000",
@@ -1250,18 +1262,6 @@
       "published": "2026-12-18T01:00:00.000Z",
       "image": "https://assets.beincrypto.com/img/KfjBNvEvJYartqARYz9TbFNQP8g=/smart/c8740c4b5c964b49aed72fe17ad724d2",
       "sourceTitle": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack"
-    },
-    {
-      "id": "23cae1bd348cea94",
-      "headline": "Uphold's new XRP yield product may delay token recovery by days",
-      "summary": "Uphold has launched an XRP yield product, and users may have to wait days to get their tokens back. The timing depends on how fast the vault releases assets and how quickly Flare converts FXRP back to native XRP.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
-      "published": "2026-12-17T23:50:43.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-exit-clock.webp",
-      "sourceTitle": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens"
     }
   ]
 }
