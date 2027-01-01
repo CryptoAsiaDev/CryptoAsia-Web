@@ -1,6 +1,9 @@
 {
-  "updated": "2027-01-01T03:28:26.694Z",
+  "updated": "2027-01-01T18:47:59.887Z",
   "skipped": [
+    "8ac5feb0a4aa7047",
+    "03956437d98572bf",
+    "d41372e0792a4769",
     "817221694ac6851f",
     "78749f00dedcec33",
     "8abea071dc08a2c2",
@@ -297,12 +300,57 @@
     "afea339fc0e3752f",
     "bee3ad8ecc66fa35",
     "392c5d4b889e1689",
-    "f0297c5a3360c45b",
-    "4334322a3bceead2",
-    "ec2f26609670495e",
-    "131b986f1c30490f"
+    "f0297c5a3360c45b"
   ],
   "items": [
+    {
+      "id": "b663f9008b9aab58",
+      "headline": "Dormant Satoshi-Era Bitcoin Wallets Move Coins in 2026",
+      "summary": "Some of Bitcoin's oldest coins moved at an unusual pace in 2026, including a large batch of 2009 mining rewards. The report also covers who was behind the transfers.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "published": "2027-01-01T18:01:03.000Z",
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/satoshi-nakamoto-decrypt-style-02-gID_7.jpg",
+      "sourceTitle": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026"
+    },
+    {
+      "id": "756041099eaa6c39",
+      "headline": "Bitcoin options traders see little relief after jobs and inflation data",
+      "summary": "An analysis using SignalPlus data puts the expected January 15–22 move at $3,724, only $81 below the prior week's estimate. The piece links options sentiment to recent US economic reports.",
+      "category": "Markets",
+      "chain": "",
+      "source": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+      "published": "2027-01-01T17:30:03.000Z",
+      "image": "https://cryptoslate.com/wp-content/uploads/2027/01/bitcoin-weekly-spring-tension.webp",
+      "sourceTitle": "Bitcoin options show little relief in sight after US jobs and inflation reports"
+    },
+    {
+      "id": "0e1e3c0ad2c792aa",
+      "headline": "Bitcoin mining difficulty records its first yearly decline",
+      "summary": "Lower mining difficulty lets operators earn more bitcoin from the same hardware. Expected dollar revenue per unit of mining power, however, remains well below year-earlier levels.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+      "published": "2027-01-01T16:32:55.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/db6da64ca77b04b7c34b989ed2edde7480b28969-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Bitcoin Mining Difficulty Posts Its First Annual Drop"
+    },
+    {
+      "id": "4ac7635909cbca5f",
+      "headline": "Bitcoin mining difficulty records first yearly drop amid AI shift",
+      "summary": "Bitcoin's mining difficulty has fallen over the year, easing pressure on remaining miners. Long-term AI hosting contracts could make it harder for network hashrate to recover.",
+      "category": "Bitcoin",
+      "chain": "",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "2027-01-01T16:14:13.000Z",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg",
+      "sourceTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
+    },
     {
       "id": "c0267770ab11fb7a",
       "headline": "New York loosens stablecoin listing rules in place since 2023",
@@ -1214,54 +1262,6 @@
       "published": "2026-12-18T15:00:02.000Z",
       "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-mining-budget-squeeze.webp",
       "sourceTitle": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs"
-    },
-    {
-      "id": "5ed343c9fd3be63f",
-      "headline": "USD.AI Switches Cross-Chain Infrastructure From LayerZero to Chainlink",
-      "summary": "GPU lending platform USD.AI plans to move its cross-chain setup to Chainlink CCIP, with USDai and sUSDai expected on five chains by year-end. It has not said how pending LayerZero transfers will be handled.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip",
-      "published": "2026-12-18T14:40:25.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/d75701c634f9c7de071f4b288a2c3b0bfcbd692d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "sourceTitle": "USD.AI Moves to Replace LayerZero With Chainlink CCIP"
-    },
-    {
-      "id": "243ce6ee2551e42d",
-      "headline": "S&P Global Rates Ethereum Least Risky Among Four Blockchains",
-      "summary": "S&P Global ranks Ethereum as the lowest-risk blockchain of the four assessed, with Solana and Arbitrum following. Coinbase's Base received the weakest assessment.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/blockchain/sp-global-ranks-ethereum-lowest-risk-among-4-major-blockchains/",
-      "published": "2026-12-18T01:15:00.000Z",
-      "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/sp-global-buys-openzeppelin-in-a-big-bet-on-onchain-finance-768x432.png",
-      "sourceTitle": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains"
-    },
-    {
-      "id": "aa4f4650b6d05f54",
-      "headline": "Zcash adds opt-in quantum protection for its public pool",
-      "summary": "Zcash has activated an optional quantum-resistant safeguard for its public pool, which requires users to have a compatible wallet and generate a new address. ZEC also gained about 11% over the past day.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
-      "published": "2026-12-18T01:10:45.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
-      "sourceTitle": "Zcash activates an opt-in quantum defense for its $8 billion public pool"
-    },
-    {
-      "id": "443b83fece7a0feb",
-      "headline": "Brazilian exchange Mercado Bitcoin restores crypto withdrawals after hack",
-      "summary": "Mercado Bitcoin, Brazil's largest crypto exchange, has resumed outbound crypto withdrawals 45 days after a hack that froze transfers. The freeze followed attackers draining funds from the platform.",
-      "category": "Exchanges",
-      "chain": "",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/",
-      "published": "2026-12-18T01:00:00.000Z",
-      "image": "https://assets.beincrypto.com/img/KfjBNvEvJYartqARYz9TbFNQP8g=/smart/c8740c4b5c964b49aed72fe17ad724d2",
-      "sourceTitle": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack"
     }
   ]
 }
