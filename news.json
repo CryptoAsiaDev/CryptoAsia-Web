@@ -1,6 +1,9 @@
 {
-  "updated": "2027-01-01T18:47:59.887Z",
+  "updated": "2027-01-02T03:02:46.925Z",
   "skipped": [
+    "0972dc634482fb06",
+    "105bf3d28cfb2604",
+    "a390aa439ea0bf12",
     "8ac5feb0a4aa7047",
     "03956437d98572bf",
     "d41372e0792a4769",
@@ -297,12 +300,45 @@
     "8929d058d8c302f9",
     "47f40b64bea21768",
     "7ae7fa8774589470",
-    "afea339fc0e3752f",
-    "bee3ad8ecc66fa35",
-    "392c5d4b889e1689",
-    "f0297c5a3360c45b"
+    "afea339fc0e3752f"
   ],
   "items": [
+    {
+      "id": "c38fbe915e7ddcae",
+      "headline": "Ripple speeds up XRP quantum-resistance work after earlier US deadline",
+      "summary": "The US has brought forward its deadline for the cryptography protecting XRP wallets to 2027 from 2035. Ripple is aiming to get new signature code to validators by the end of the first quarter.",
+      "category": "Regulation",
+      "chain": "",
+      "source": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/",
+      "published": "2027-01-02T01:30:00.000Z",
+      "image": "https://static.news.bitcoin.com/Ripple%204.webp",
+      "sourceTitle": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years"
+    },
+    {
+      "id": "b3719ed96da212ee",
+      "headline": "Relay Bridge Reports About $12 Million Loss From Security Incident",
+      "summary": "Cross-chain bridge Relay paused transfers on all supported networks on Friday and has restored service on most of them. Binance Wallet also suspended its Relay route.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+      "published": "2027-01-01T23:41:13.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/054ca55864f5f9b8d4a899d66b342f6b54af6601-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Relay Bridge Estimates $12 Million Loss in Security Incident"
+    },
+    {
+      "id": "6465935b3493df71",
+      "headline": "Relay Estimates Roughly $12 Million Lost in Bridge Incident",
+      "summary": "Cross-chain service Relay says most of the losses came from funds used to fill swaps. It has restored service on all networks except three.",
+      "category": "Exchanges",
+      "chain": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+      "published": "2027-01-01T23:35:31.000Z",
+      "image": "https://cdn.sanity.io/images/6oftkxoa/production/087c540296fe3c9866b445e08ef9fa9613418112-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+      "sourceTitle": "Relay Puts Losses at About $12 Million After Bridge Incident"
+    },
     {
       "id": "b663f9008b9aab58",
       "headline": "Dormant Satoshi-Era Bitcoin Wallets Move Coins in 2026",
@@ -1226,42 +1262,6 @@
       "published": "2026-12-18T16:32:27.000Z",
       "image": "https://cdn.sanity.io/images/6oftkxoa/production/9b6e88d9906a9c05f0ace5b132b7f2f8e83e050e-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
       "sourceTitle": "Ethereum Schedules Post-Quantum Account Migration for Hegotá"
-    },
-    {
-      "id": "eabe5b902aa82813",
-      "headline": "DWS Gets Luxembourg Nod for Tokenized Fund Structure",
-      "summary": "Asset manager DWS plans to issue shares of its first tokenized money market fund on the Canton and Stellar networks for eligible institutions. The fund has not launched yet.",
-      "category": "Tech",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
-      "published": "2026-12-18T15:35:46.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/0dc6af62fd40a5ed474584b07f6282c978100ef8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "sourceTitle": "DWS Says Luxembourg Approved Its Tokenized Fund Structure"
-    },
-    {
-      "id": "f02f1938920b1c36",
-      "headline": "Circle's USDC now natively live on Canton Network",
-      "summary": "Circle is issuing USDC directly on the Canton network, letting eligible institutions deposit and withdraw the stablecoin through Circle Mint. The launch targets private settlement use cases.",
-      "category": "Altcoins",
-      "chain": "",
-      "source": "The Defiant",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/native-usdc-goes-live-on-canton-for-private-settlement",
-      "published": "2026-12-18T15:05:27.000Z",
-      "image": "https://cdn.sanity.io/images/6oftkxoa/production/ddb4cf326067478ddfa266a6e8632489ac754e11-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
-      "sourceTitle": "Native USDC Goes Live on Canton for Private Settlement"
-    },
-    {
-      "id": "dafd59d329f7858f",
-      "headline": "Efficient Bitcoin miners need about $45,250 BTC to cover power costs",
-      "summary": "A mining rig rated at 15 J/TH with electricity at 6 cents per kilowatt-hour would need Bitcoin near $45,250 to break even, assuming current fees and difficulty hold. The figure reflects mining revenue as of Dec. 18.",
-      "category": "Bitcoin",
-      "chain": "",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
-      "published": "2026-12-18T15:00:02.000Z",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-mining-budget-squeeze.webp",
-      "sourceTitle": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs"
     }
   ]
 }
